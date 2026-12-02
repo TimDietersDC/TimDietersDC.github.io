@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-11-30 18:01",
+ "opgehaald": "2026-12-02 00:57",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3851,6 +3851,31 @@
    }
   },
   {
+   "id": "avw-rode-rio",
+   "url": "https://aquariumvissenwinkel.nl/product/rode-rio",
+   "naam": "Rode Rio",
+   "categorie": "Tetra's",
+   "beschrijving": "Zilverig voorlijf, vuurrood naar achteren en twee donkere streepjes achter de kieuw. De Rode Rio is zeer vreedzaam in een groep van minstens 8, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Rio.jpg"
+   ],
+   "prijs": "1.70",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hyphessobrycon flammeus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-luipaard-danio",
    "url": "https://aquariumvissenwinkel.nl/product/luipaard-danio",
    "naam": "Luipaard Danio",
@@ -3923,31 +3948,6 @@
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 10 samen"
-   }
-  },
-  {
-   "id": "avw-rode-rio",
-   "url": "https://aquariumvissenwinkel.nl/product/rode-rio",
-   "naam": "Rode Rio",
-   "categorie": "Tetra's",
-   "beschrijving": "Zilverig voorlijf, vuurrood naar achteren en twee donkere streepjes achter de kieuw. De Rode Rio is zeer vreedzaam in een groep van minstens 8, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Rio.jpg"
-   ],
-   "prijs": "1.70",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hyphessobrycon flammeus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -4443,6 +4443,31 @@
    }
   },
   {
+   "id": "avw-kersenbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel",
+   "naam": "Kersenbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Mannetjes van deze kersenbarbeel kleuren kersenrood, vrouwtjes blijven bruiner. Zeer vreedzaam en graag in een groep, in een beplant aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sherry-barbeel.jpg"
+   ],
+   "prijs": "2.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-citroen-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/citroen-tetra",
    "naam": "Citroentetra",
@@ -4514,31 +4539,6 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-kersenbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel",
-   "naam": "Kersenbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Mannetjes van deze kersenbarbeel kleuren kersenrood, vrouwtjes blijven bruiner. Zeer vreedzaam en graag in een groep, in een beplant aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sherry-barbeel.jpg"
-   ],
-   "prijs": "2.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5351,6 +5351,31 @@
    }
   },
   {
+   "id": "avw-vijfstreepbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
+   "naam": "Vijfstreepbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Vijf donkere dwarsbanden op een goudkleurig lijf. Deze rustige barbeel zwemt in een groep net boven de planten en past bij zacht water in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Vijfstreepbarbeel.jpg"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Desmopuntius pentazona",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "5.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-neontetra-blue-eye-gold",
    "url": "https://aquariumvissenwinkel.nl/product/neontetra-blue-eye-gold",
    "naam": "Neon Tetra Blue Eye Gold",
@@ -5835,31 +5860,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 2 samen"
-   }
-  },
-  {
-   "id": "avw-vijfstreepbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
-   "naam": "Vijfstreepbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Vijf donkere dwarsbanden op een goudkleurig lijf. Deze rustige barbeel zwemt in een groep net boven de planten en past bij zacht water in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Vijfstreepbarbeel.jpg"
-   ],
-   "prijs": "3.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Desmopuntius pentazona",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "5.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -6348,6 +6348,30 @@
     "Voeding": "Diepvriesvoer",
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter"
+   }
+  },
+  {
+   "id": "avw-neon-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
+   "naam": "Neon Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
+   ],
+   "prijs": "12.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon innesi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -7395,30 +7419,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-neon-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
-   "naam": "Neon Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
-   ],
-   "prijs": "12.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon innesi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -12049,7 +12049,7 @@
   }
  ],
  "gd_opgehaald": "2026-11-30 17:25",
- "avw_opgehaald": "2026-11-30 18:01",
+ "avw_opgehaald": "2026-12-02 00:57",
  "logboek": [
   {
    "datum": "2026-11-30 17:25",
