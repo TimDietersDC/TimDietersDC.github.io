@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-03 06:10",
+ "opgehaald": "2026-12-04 07:01",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3566,6 +3566,31 @@
    }
   },
   {
+   "id": "avw-roodkopzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/roodkopzalm",
+   "naam": "Roodkopzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Een rode kop, een zwart-wit gestreepte staart en strak scholend gedrag. Deze vreedzame zalm hoort in een flinke groep, in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roodkopzalm-1.jpg"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Petitella bleheri",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-koperzalm",
    "url": "https://aquariumvissenwinkel.nl/product/koperzalm",
    "naam": "Koperzalm",
@@ -3612,31 +3637,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-roodkopzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/roodkopzalm",
-   "naam": "Roodkopzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Een rode kop, een zwart-wit gestreepte staart en strak scholend gedrag. Deze vreedzame zalm hoort in een flinke groep, in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roodkopzalm-1.jpg"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Petitella bleheri",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
    }
   },
@@ -4973,6 +4973,31 @@
    }
   },
   {
+   "id": "avw-pauwooggrondel",
+   "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
+   "naam": "Pauwooggrondel",
+   "categorie": "Gobies",
+   "beschrijving": "Herkenbaar aan de donkere oogvlek op de staartwortel en een blauwpaars lijf met rode stippen. Houd minstens 2 van deze rustige grondels samen in een bak vanaf 60 cm met deksel.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/pauwoog-gobio.jpg"
+   ],
+   "prijs": "6.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Tateurndina ocellicauda",
+    "Herkomst": "Oceanië",
+    "Familie": "Eleotridae",
+    "Lengte": "7.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 2 samen"
+   }
+  },
+  {
    "id": "avw-guppy-man-israel-metallic-blue-neon",
    "url": "https://aquariumvissenwinkel.nl/product/guppy-man-israel-metallic-blue-neon",
    "naam": "Guppy Man Israel Metallic Blue Neon",
@@ -5093,31 +5118,6 @@
    }
   },
   {
-   "id": "avw-pauwooggrondel",
-   "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
-   "naam": "Pauwooggrondel",
-   "categorie": "Gobies",
-   "beschrijving": "Herkenbaar aan de donkere oogvlek op de staartwortel en een blauwpaars lijf met rode stippen. Houd minstens 2 van deze rustige grondels samen in een bak vanaf 60 cm met deksel.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/pauwoog-gobio.jpg"
-   ],
-   "prijs": "6.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Tateurndina ocellicauda",
-    "Herkomst": "Oceanië",
-    "Familie": "Eleotridae",
-    "Lengte": "7.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 2 samen"
-   }
-  },
-  {
    "id": "avw-black-molly-sluier",
    "url": "https://aquariumvissenwinkel.nl/product/black-molly-sluier",
    "naam": "Black Molly Sluier",
@@ -5163,6 +5163,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-net-botia",
+   "url": "https://aquariumvissenwinkel.nl/product/net-botia",
+   "naam": "Netbotia",
+   "categorie": "Botia's",
+   "beschrijving": "Een donker netpatroon op een lichte basis maakt deze botia herkenbaar. Sociale, actieve bodemvis voor een groep, met schuilplekken en een dekruit, vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Net-Botia.png"
+   ],
+   "prijs": "9.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Botia lohachata",
+    "Herkomst": "Azië",
+    "Familie": "Botiidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25,5 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "120 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5213,31 +5238,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 3 samen"
-   }
-  },
-  {
-   "id": "avw-net-botia",
-   "url": "https://aquariumvissenwinkel.nl/product/net-botia",
-   "naam": "Netbotia",
-   "categorie": "Botia's",
-   "beschrijving": "Een donker netpatroon op een lichte basis maakt deze botia herkenbaar. Sociale, actieve bodemvis voor een groep, met schuilplekken en een dekruit, vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Net-Botia.png"
-   ],
-   "prijs": "9.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Botia lohachata",
-    "Herkomst": "Azië",
-    "Familie": "Botiidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25,5 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "120 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5585,6 +5585,31 @@
    }
   },
   {
+   "id": "avw-slakkenetende-slak",
+   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
+   "naam": "Slakkenetende Slak",
+   "categorie": "Slakken",
+   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
+   ],
+   "prijs": "4.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Anentome helena",
+    "Herkomst": "Azië",
+    "Familie": "Nassariidae",
+    "Lengte": "2 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "40 cm of groter",
+    "Groep": "Minstens 3 samen"
+   }
+  },
+  {
    "id": "avw-platy-dalmatier",
    "url": "https://aquariumvissenwinkel.nl/product/platy-dalmatier",
    "naam": "Platy Dalmatier",
@@ -5872,31 +5897,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-slakkenetende-slak",
-   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
-   "naam": "Slakkenetende Slak",
-   "categorie": "Slakken",
-   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
-   ],
-   "prijs": "4.10",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Anentome helena",
-    "Herkomst": "Azië",
-    "Familie": "Nassariidae",
-    "Lengte": "2 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "40 cm of groter",
-    "Groep": "Minstens 3 samen"
    }
   },
   {
@@ -6266,6 +6266,31 @@
    }
   },
   {
+   "id": "avw-lamprologus-leleupi-orange",
+   "url": "https://aquariumvissenwinkel.nl/product/lamprologus-leleupi-orange",
+   "naam": "Lamprologus Leleupi Orange",
+   "categorie": "Cichliden",
+   "beschrijving": "Feloranje van kop tot staart en thuis in rotsspleten. Tegen soortgenoten is de leleupi fel territoriaal, dus houd één paar in een Tanganyikabak vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/lamprologus-leleupi-orange.png"
+   ],
+   "prijs": "9.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Neolamprologus leleupi",
+    "Herkomst": "Afrika",
+    "Familie": "Cichlidae",
+    "Lengte": "10 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.8 – 9.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 2 samen"
+   }
+  },
+  {
    "id": "avw-platy-koraal",
    "url": "https://aquariumvissenwinkel.nl/product/platy-koraal",
    "naam": "Platy Koraal",
@@ -6458,31 +6483,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-lamprologus-leleupi-orange",
-   "url": "https://aquariumvissenwinkel.nl/product/lamprologus-leleupi-orange",
-   "naam": "Lamprologus Leleupi Orange",
-   "categorie": "Cichliden",
-   "beschrijving": "Feloranje van kop tot staart en thuis in rotsspleten. Tegen soortgenoten is de leleupi fel territoriaal, dus houd één paar in een Tanganyikabak vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/lamprologus-leleupi-orange.png"
-   ],
-   "prijs": "9.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Neolamprologus leleupi",
-    "Herkomst": "Afrika",
-    "Familie": "Cichlidae",
-    "Lengte": "10 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.8 – 9.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 2 samen"
    }
   },
   {
@@ -6750,6 +6750,30 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "100 cm of groter"
+   }
+  },
+  {
+   "id": "avw-vedervin-meerval",
+   "url": "https://aquariumvissenwinkel.nl/product/vedervin-meerval",
+   "naam": "Vedervin Meerval",
+   "categorie": "Overige vissen",
+   "beschrijving": "Deze Synodontis dankt zijn naam aan de hoge rugvin met lange, vederachtige stralen en zwemt soms ondersteboven. Een robuuste nachtmeerval voor een aquarium vanaf 150 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/vedervin-meerval.jpg"
+   ],
+   "prijs": "8.45",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Synodontis eupterus",
+    "Herkomst": "Afrika",
+    "Familie": "Mochokidae",
+    "Lengte": "30 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -7043,30 +7067,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-vedervin-meerval",
-   "url": "https://aquariumvissenwinkel.nl/product/vedervin-meerval",
-   "naam": "Vedervin Meerval",
-   "categorie": "Overige vissen",
-   "beschrijving": "Deze Synodontis dankt zijn naam aan de hoge rugvin met lange, vederachtige stralen en zwemt soms ondersteboven. Een robuuste nachtmeerval voor een aquarium vanaf 150 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/vedervin-meerval.jpg"
-   ],
-   "prijs": "8.45",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Synodontis eupterus",
-    "Herkomst": "Afrika",
-    "Familie": "Mochokidae",
-    "Lengte": "30 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -8281,6 +8281,30 @@
    }
   },
   {
+   "id": "avw-dolfijncichlide",
+   "url": "https://aquariumvissenwinkel.nl/product/dolfijncichlide",
+   "naam": "Dolfijn Cichlide",
+   "categorie": "Cichliden",
+   "beschrijving": "Blauw, met een opvallende bult op het voorhoofd en een rustig karakter. Houd een man met meerdere vrouwtjes, niet bij mbuna, in een aquarium vanaf 150 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dolfijncichlide.png"
+   ],
+   "prijs": "15.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Cyrtocara moorii",
+    "Herkomst": "Afrika",
+    "Familie": "Cichlidae",
+    "Lengte": "20 cm",
+    "Temperatuur": "27 °C",
+    "PH-waarde": "7.5 – 8.8",
+    "Dieet": "Carnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-siamese-kempvis-vrouw",
    "url": "https://aquariumvissenwinkel.nl/product/siamese-kempvis-vrouw",
    "naam": "Siamese Kempvis Vrouw",
@@ -8696,30 +8720,6 @@
     "Samenstelling": "Gemengd",
     "Merk": "Sera",
     "Inhoud": "50 ml"
-   }
-  },
-  {
-   "id": "avw-dolfijncichlide",
-   "url": "https://aquariumvissenwinkel.nl/product/dolfijncichlide",
-   "naam": "Dolfijn Cichlide",
-   "categorie": "Cichliden",
-   "beschrijving": "Blauw, met een opvallende bult op het voorhoofd en een rustig karakter. Houd een man met meerdere vrouwtjes, niet bij mbuna, in een aquarium vanaf 150 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dolfijncichlide-scaled.jpg"
-   ],
-   "prijs": "15.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Cyrtocara moorii",
-    "Herkomst": "Afrika",
-    "Familie": "Cichlidae",
-    "Lengte": "20 cm",
-    "Temperatuur": "27 °C",
-    "PH-waarde": "7.5 – 8.8",
-    "Dieet": "Carnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -12037,7 +12037,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-02 19:33",
- "avw_opgehaald": "2026-12-03 06:10",
+ "avw_opgehaald": "2026-12-04 07:01",
  "logboek": [
   {
    "datum": "2026-12-02 19:33",
