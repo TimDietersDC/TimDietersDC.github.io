@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-04 22:36",
+ "opgehaald": "2026-12-05 15:27",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4052,6 +4052,31 @@
    }
   },
   {
+   "id": "avw-sewellia-lineolata-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/sewellia-lineolata-algeneter",
+   "naam": "Sewellia Lineolata Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Plat als een vlinder zuigt deze Saigon-algeneter zich vast op stenen in de stroming. Houd een groep van minstens 6 in een ingedraaid, zuurstofrijk aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Algeneter-Saigon.png"
+   ],
+   "prijs": "15.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Sewellia lineolata",
+    "Herkomst": "Azië",
+    "Familie": "Gastromyzontidae",
+    "Lengte": "6.5 cm",
+    "Temperatuur": "22,5 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-zebra-danio",
    "url": "https://aquariumvissenwinkel.nl/product/zebra-danio",
    "naam": "Zebra Danio",
@@ -4147,31 +4172,6 @@
     "Dieet": "Omnivoor",
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-sewellia-lineolata-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/sewellia-lineolata-algeneter",
-   "naam": "Sewellia Lineolata Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Plat als een vlinder zuigt deze Saigon-algeneter zich vast op stenen in de stroming. Houd een groep van minstens 6 in een ingedraaid, zuurstofrijk aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Algeneter-Saigon.png"
-   ],
-   "prijs": "15.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Sewellia lineolata",
-    "Herkomst": "Azië",
-    "Familie": "Gastromyzontidae",
-    "Lengte": "6.5 cm",
-    "Temperatuur": "22,5 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -7613,7 +7613,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/0_0_0_0_333_262_csupload_55690097_1.jpg"
    ],
-   "prijs": "13.00",
+   "prijs": "16.35",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Mikrogeophagus ramirezi",
@@ -11375,7 +11375,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-04 22:36",
- "avw_opgehaald": "2026-12-04 22:36",
+ "avw_opgehaald": "2026-12-05 15:27",
  "logboek": [
   {
    "datum": "2026-12-04 22:36",
