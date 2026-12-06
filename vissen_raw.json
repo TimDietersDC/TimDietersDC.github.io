@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-06 01:41",
+ "opgehaald": "2026-12-06 15:29",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3515,31 +3515,6 @@
    }
   },
   {
-   "id": "avw-chinese-danio",
-   "url": "https://aquariumvissenwinkel.nl/product/chinese-danio",
-   "naam": "Chinese Danio",
-   "categorie": "Danio's",
-   "beschrijving": "Klein, vreedzaam en gemaakt voor koeler water: dit danio’tje heeft meestal geen verwarming nodig. In een groep van minstens 10 komt hij het best tot zijn recht, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/chinese-danio.png"
-   ],
-   "prijs": "2.85",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Tanichthys albonubes",
-    "Herkomst": "Azië",
-    "Familie": "Tanichthyidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "21,5 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 10 samen"
-   }
-  },
-  {
    "id": "avw-vuurneon",
    "url": "https://aquariumvissenwinkel.nl/product/vuurneon",
    "naam": "Vuurneon",
@@ -3562,6 +3537,31 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-chinese-danio",
+   "url": "https://aquariumvissenwinkel.nl/product/chinese-danio",
+   "naam": "Chinese Danio",
+   "categorie": "Danio's",
+   "beschrijving": "Klein, vreedzaam en gemaakt voor koeler water: dit danio’tje heeft meestal geen verwarming nodig. In een groep van minstens 10 komt hij het best tot zijn recht, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/chinese-danio.png"
+   ],
+   "prijs": "2.85",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Tanichthys albonubes",
+    "Herkomst": "Azië",
+    "Familie": "Tanichthyidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "21,5 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 10 samen"
    }
   },
   {
@@ -3860,6 +3860,31 @@
    }
   },
   {
+   "id": "avw-zebra-danio",
+   "url": "https://aquariumvissenwinkel.nl/product/zebra-danio",
+   "naam": "Zebra Danio",
+   "categorie": "Danio's",
+   "beschrijving": "Blauw-goud gestreept en altijd in beweging. Deze stevige scholenvis zwemt graag met een groep door open water, in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zebra-danio.jpg"
+   ],
+   "prijs": "2.25",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Danio rerio",
+    "Herkomst": "Azië",
+    "Familie": "Danionidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "21,5 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-diamant-neon-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/diamant-neon-tetra",
    "naam": "Diamant Neon Tetra",
@@ -4006,31 +4031,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-zebra-danio",
-   "url": "https://aquariumvissenwinkel.nl/product/zebra-danio",
-   "naam": "Zebra Danio",
-   "categorie": "Danio's",
-   "beschrijving": "Blauw-goud gestreept en altijd in beweging. Deze stevige scholenvis zwemt graag met een groep door open water, in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zebra-danio.jpg"
-   ],
-   "prijs": "2.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Danio rerio",
-    "Herkomst": "Azië",
-    "Familie": "Danionidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "21,5 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
-    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -4356,6 +4356,31 @@
    }
   },
   {
+   "id": "avw-corydoras-paleatus",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
+   "naam": "Corydoras Paleatus",
+   "categorie": "Corydoras",
+   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
+   ],
+   "prijs": "4.70",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-stervlekzalm",
    "url": "https://aquariumvissenwinkel.nl/product/stervlekzalm",
    "naam": "Stervlekzalm",
@@ -4476,31 +4501,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "150 cm of groter"
-   }
-  },
-  {
-   "id": "avw-corydoras-paleatus",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
-   "naam": "Corydoras Paleatus",
-   "categorie": "Corydoras",
-   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
-   ],
-   "prijs": "4.70",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5655,6 +5655,31 @@
    }
   },
   {
+   "id": "avw-regenboogvis-praecox",
+   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
+   "naam": "Regenboogvis Praecox",
+   "categorie": "Regenboogvissen",
+   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
+   ],
+   "prijs": "6.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Melanotaenia praecox",
+    "Herkomst": "Oceanië",
+    "Familie": "Melanotaeniidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "27 °C",
+    "PH-waarde": "6.8 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-colisa-lalia",
    "url": "https://aquariumvissenwinkel.nl/product/colisa-lalia",
    "naam": "Dwerg Gourami",
@@ -6116,31 +6141,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-regenboogvis-praecox",
-   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
-   "naam": "Regenboogvis Praecox",
-   "categorie": "Regenboogvissen",
-   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
-   ],
-   "prijs": "6.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Melanotaenia praecox",
-    "Herkomst": "Oceanië",
-    "Familie": "Melanotaeniidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "27 °C",
-    "PH-waarde": "6.8 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -11307,7 +11307,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-06 01:41",
- "avw_opgehaald": "2026-12-06 01:41",
+ "avw_opgehaald": "2026-12-06 15:29",
  "logboek": [
   {
    "datum": "2026-12-06 01:41",
