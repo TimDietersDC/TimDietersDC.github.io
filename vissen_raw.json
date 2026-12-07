@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-07 00:02",
+ "opgehaald": "2026-12-07 18:09",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3490,31 +3490,6 @@
    }
   },
   {
-   "id": "avw-rouw-tetra",
-   "url": "https://aquariumvissenwinkel.nl/product/rouw-tetra",
-   "naam": "Rouwtetra",
-   "categorie": "Tetra's",
-   "beschrijving": "Zilvergrijs met zwarte dwarsbanden en een donkere achterhelft. In een groep van minstens 12 blijft deze stevige tetra vreedzaam, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rouw-tetra.jpg"
-   ],
-   "prijs": "1.75",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Gymnocorymbus ternetzi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 12 samen"
-   }
-  },
-  {
    "id": "avw-vuurneon",
    "url": "https://aquariumvissenwinkel.nl/product/vuurneon",
    "naam": "Vuurneon",
@@ -3537,6 +3512,31 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-rouw-tetra",
+   "url": "https://aquariumvissenwinkel.nl/product/rouw-tetra",
+   "naam": "Rouwtetra",
+   "categorie": "Tetra's",
+   "beschrijving": "Zilvergrijs met zwarte dwarsbanden en een donkere achterhelft. In een groep van minstens 12 blijft deze stevige tetra vreedzaam, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rouw-tetra.jpg"
+   ],
+   "prijs": "1.75",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Gymnocorymbus ternetzi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 12 samen"
    }
   },
   {
@@ -3739,6 +3739,30 @@
    }
   },
   {
+   "id": "avw-dwerg-kogelvis",
+   "url": "https://aquariumvissenwinkel.nl/product/dwerg-kogelvis",
+   "naam": "Dwerg Kogelvis",
+   "categorie": "Overige vissen",
+   "beschrijving": "Piepkleine kogelvis met beweeglijke ogen die slakjes jaagt en in vinnen bijt. Hoort in een eigen, dichtbeplante bak vanaf 60 cm, met levend of diepvriesvoer.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/dwerg-kogelvis.jpg"
+   ],
+   "prijs": "6.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Carinotetraodon travancoricus",
+    "Herkomst": "Azië",
+    "Familie": "Tetraodontidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "7 – 8",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-chinese-danio-lf",
    "url": "https://aquariumvissenwinkel.nl/product/chinese-danio-lf",
    "naam": "Chinese Danio Lf",
@@ -3761,30 +3785,6 @@
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 10 samen"
-   }
-  },
-  {
-   "id": "avw-dwerg-kogelvis",
-   "url": "https://aquariumvissenwinkel.nl/product/dwerg-kogelvis",
-   "naam": "Dwerg Kogelvis",
-   "categorie": "Overige vissen",
-   "beschrijving": "Piepkleine kogelvis met beweeglijke ogen die slakjes jaagt en in vinnen bijt. Hoort in een eigen, dichtbeplante bak vanaf 60 cm, met levend of diepvriesvoer.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/dwerg-kogelvis.jpg"
-   ],
-   "prijs": "6.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Carinotetraodon travancoricus",
-    "Herkomst": "Azië",
-    "Familie": "Tetraodontidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "7 – 8",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -4034,6 +4034,31 @@
    }
   },
   {
+   "id": "avw-otocinclus",
+   "url": "https://aquariumvissenwinkel.nl/product/otocinclus",
+   "naam": "Otocinclus",
+   "categorie": "Algeneters",
+   "beschrijving": "Deze kleine zuigmeerval, bekend als Otocinclus, graast algen van ruiten, stenen en bladeren. Houd een groep van minstens 5 in een ingedraaid aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/otocinclus_affinis.png"
+   ],
+   "prijs": "6.69",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Otocinclus affinis",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Granulaat, Planten",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-rode-minor",
    "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
    "naam": "Rode Minor",
@@ -4104,31 +4129,6 @@
     "Dieet": "Omnivoor",
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-otocinclus",
-   "url": "https://aquariumvissenwinkel.nl/product/otocinclus",
-   "naam": "Otocinclus",
-   "categorie": "Algeneters",
-   "beschrijving": "Deze kleine zuigmeerval, bekend als Otocinclus, graast algen van ruiten, stenen en bladeren. Houd een groep van minstens 5 in een ingedraaid aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/otocinclus_affinis.png"
-   ],
-   "prijs": "6.69",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Otocinclus affinis",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Granulaat, Planten",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 5 samen"
    }
   },
   {
@@ -4798,6 +4798,31 @@
    }
   },
   {
+   "id": "avw-vijfstreepbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
+   "naam": "Vijfstreepbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Vijf donkere dwarsbanden op een goudkleurig lijf. Deze rustige barbeel zwemt in een groep net boven de planten en past bij zacht water in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Vijfstreepbarbeel.jpg"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Desmopuntius pentazona",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "5.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-pauwooggrondel",
    "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
    "naam": "Pauwooggrondel",
@@ -5115,6 +5140,31 @@
    }
   },
   {
+   "id": "avw-slakkenetende-slak",
+   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
+   "naam": "Slakkenetende Slak",
+   "categorie": "Slakken",
+   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
+   ],
+   "prijs": "4.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Anentome helena",
+    "Herkomst": "Azië",
+    "Familie": "Nassariidae",
+    "Lengte": "2 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "40 cm of groter",
+    "Groep": "Minstens 3 samen"
+   }
+  },
+  {
    "id": "avw-knor-gourami",
    "url": "https://aquariumvissenwinkel.nl/product/knor-gourami",
    "naam": "Knorgourami",
@@ -5161,31 +5211,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "100 cm of groter"
-   }
-  },
-  {
-   "id": "avw-vijfstreepbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
-   "naam": "Vijfstreepbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Vijf donkere dwarsbanden op een goudkleurig lijf. Deze rustige barbeel zwemt in een groep net boven de planten en past bij zacht water in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Vijfstreepbarbeel.jpg"
-   ],
-   "prijs": "3.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Desmopuntius pentazona",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "5.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5410,31 +5435,6 @@
    }
   },
   {
-   "id": "avw-slakkenetende-slak",
-   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
-   "naam": "Slakkenetende Slak",
-   "categorie": "Slakken",
-   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
-   ],
-   "prijs": "4.10",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Anentome helena",
-    "Herkomst": "Azië",
-    "Familie": "Nassariidae",
-    "Lengte": "2 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "40 cm of groter",
-    "Groep": "Minstens 3 samen"
-   }
-  },
-  {
    "id": "avw-platy-dalmatier",
    "url": "https://aquariumvissenwinkel.nl/product/platy-dalmatier",
    "naam": "Platy Dalmatier",
@@ -5506,6 +5506,31 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 4 samen"
+   }
+  },
+  {
+   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
+   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
+   ],
+   "prijs": "20.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon axelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -5627,31 +5652,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
-   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
-   ],
-   "prijs": "20.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon axelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -11307,7 +11307,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-07 00:02",
- "avw_opgehaald": "2026-12-07 00:02",
+ "avw_opgehaald": "2026-12-07 18:09",
  "logboek": [
   {
    "datum": "2026-12-06 01:41",
