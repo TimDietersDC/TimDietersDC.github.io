@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-12 14:10",
+ "opgehaald": "2026-12-12 21:50",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4098,6 +4098,31 @@
    }
   },
   {
+   "id": "avw-galaxy-rasbora",
+   "url": "https://aquariumvissenwinkel.nl/product/galaxy-rasbora",
+   "naam": "Galaxy Rasbora",
+   "categorie": "Danio's",
+   "beschrijving": "Parelwitte stippen op een donker lijf en oranje vinnen met zwarte strepen: een schuw nanovisje. Houd ze in een groep in een beplante bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/rasboragalaxy.png"
+   ],
+   "prijs": "6.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Danio margaritatus",
+    "Herkomst": "Azië",
+    "Familie": "Danionidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 10 samen"
+   }
+  },
+  {
    "id": "avw-rode-rio",
    "url": "https://aquariumvissenwinkel.nl/product/rode-rio",
    "naam": "Rode Rio",
@@ -4169,31 +4194,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-galaxy-rasbora",
-   "url": "https://aquariumvissenwinkel.nl/product/galaxy-rasbora",
-   "naam": "Galaxy Rasbora",
-   "categorie": "Danio's",
-   "beschrijving": "Parelwitte stippen op een donker lijf en oranje vinnen met zwarte strepen: een schuw nanovisje. Houd ze in een groep in een beplante bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/rasboragalaxy.png"
-   ],
-   "prijs": "6.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Danio margaritatus",
-    "Herkomst": "Azië",
-    "Familie": "Danionidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 10 samen"
    }
   },
   {
@@ -11741,7 +11741,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-12 14:10",
- "avw_opgehaald": "2026-12-12 14:10",
+ "avw_opgehaald": "2026-12-12 21:50",
  "logboek": [
   {
    "datum": "2026-12-11 19:26",
