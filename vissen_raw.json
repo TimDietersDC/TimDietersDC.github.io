@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-12 21:50",
+ "opgehaald": "2026-12-13 15:43",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3900,30 +3900,6 @@
    }
   },
   {
-   "id": "avw-siamese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
-   "naam": "Siamese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
-   ],
-   "prijs": "3.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Crossocheilus langei",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-vuurneon",
    "url": "https://aquariumvissenwinkel.nl/product/vuurneon",
    "naam": "Vuurneon",
@@ -3946,6 +3922,30 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-siamese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
+   "naam": "Siamese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+   ],
+   "prijs": "3.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Crossocheilus langei",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -4468,31 +4468,6 @@
    }
   },
   {
-   "id": "avw-vuurzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/vuurzalm",
-   "naam": "Vuurzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Een gloeiend oranje nanovisje van 3,5 cm dat mooi afsteekt tegen groene planten. Heel vreedzaam, in een groep van minstens 8, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Vuurzalm-1.jpg"
-   ],
-   "prijs": "3.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hyphessobrycon amandae",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-sewellia-lineolata-algeneter",
    "url": "https://aquariumvissenwinkel.nl/product/sewellia-lineolata-algeneter",
    "naam": "Sewellia Lineolata Algeneter",
@@ -4515,6 +4490,31 @@
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-vuurzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/vuurzalm",
+   "naam": "Vuurzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Een gloeiend oranje nanovisje van 3,5 cm dat mooi afsteekt tegen groene planten. Heel vreedzaam, in een groep van minstens 8, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Vuurzalm-1.jpg"
+   ],
+   "prijs": "3.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hyphessobrycon amandae",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -4963,6 +4963,56 @@
    }
   },
   {
+   "id": "avw-zwarte-neon",
+   "url": "https://aquariumvissenwinkel.nl/product/zwarte-neon",
+   "naam": "Zwarte Neon",
+   "categorie": "Tetra's",
+   "beschrijving": "Een zwarte lengteband met daarboven een heldere lichte streep. Deze vreedzame neon voelt zich thuis in een groep van minstens 8 in licht zuur water, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Zwarte-Neon.jpg"
+   ],
+   "prijs": "2.20",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hyphessobrycon herbertaxelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "3 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "5.5 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
+   "id": "avw-otocinclus-arnoldi",
+   "url": "https://aquariumvissenwinkel.nl/product/otocinclus-arnoldi",
+   "naam": "Otocinclus Arnoldi",
+   "categorie": "Algeneters",
+   "beschrijving": "Kleine, vreedzame harnasmeerval die algen van bladeren, glas en hout graast. Houd minstens zes samen in een rijp, goed beplant aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/otocinclus-arnoldi.png"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Otocinclus arnoldi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "22,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Planten, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-zwaarddrager-red-wagtail",
    "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-red-wagtail",
    "naam": "Zwaarddrager Red Wagtail",
@@ -5007,31 +5057,6 @@
     "Voeding": "Algen, Levend voer",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-zwarte-neon",
-   "url": "https://aquariumvissenwinkel.nl/product/zwarte-neon",
-   "naam": "Zwarte Neon",
-   "categorie": "Tetra's",
-   "beschrijving": "Een zwarte lengteband met daarboven een heldere lichte streep. Deze vreedzame neon voelt zich thuis in een groep van minstens 8 in licht zuur water, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Zwarte-Neon.jpg"
-   ],
-   "prijs": "2.20",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hyphessobrycon herbertaxelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "3 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "5.5 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -5081,31 +5106,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "100 cm of groter"
-   }
-  },
-  {
-   "id": "avw-otocinclus-arnoldi",
-   "url": "https://aquariumvissenwinkel.nl/product/otocinclus-arnoldi",
-   "naam": "Otocinclus Arnoldi",
-   "categorie": "Algeneters",
-   "beschrijving": "Kleine, vreedzame harnasmeerval die algen van bladeren, glas en hout graast. Houd minstens zes samen in een rijp, goed beplant aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/otocinclus-arnoldi.png"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Otocinclus arnoldi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "22,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Planten, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5379,6 +5379,30 @@
    }
   },
   {
+   "id": "avw-platy-rainbow",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
+   "naam": "Platy Rainbow",
+   "categorie": "Platies",
+   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-slakkenetende-slak",
    "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
    "naam": "Slakkenetende Slak",
@@ -5523,30 +5547,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "120 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-platy-rainbow",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
-   "naam": "Platy Rainbow",
-   "categorie": "Platies",
-   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5747,6 +5747,31 @@
    }
   },
   {
+   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
+   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
+   ],
+   "prijs": "20.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon axelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
    "id": "avw-platy-wagtail",
    "url": "https://aquariumvissenwinkel.nl/product/platy-wagtail",
    "naam": "Platy Wagtail",
@@ -5867,31 +5892,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "180 cm of groter",
     "Groep": "Minstens 5 samen"
-   }
-  },
-  {
-   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
-   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
-   ],
-   "prijs": "20.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon axelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -6334,6 +6334,30 @@
    }
   },
   {
+   "id": "avw-platy-koraal",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-koraal",
+   "naam": "Platy Koraal",
+   "categorie": "Platies",
+   "beschrijving": "Een warmrode platy in koraaltint, vreedzaam en makkelijk te houden. Ook voor beginners een goede keuze, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-koraal.jpg"
+   ],
+   "prijs": "5.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-knipstaart",
    "url": "https://aquariumvissenwinkel.nl/product/knipstaart",
    "naam": "Knipstaart",
@@ -6623,30 +6647,6 @@
     "Dieet": "Omnivoor",
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-platy-koraal",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-koraal",
-   "naam": "Platy Koraal",
-   "categorie": "Platies",
-   "beschrijving": "Een warmrode platy in koraaltint, vreedzaam en makkelijk te houden. Ook voor beginners een goede keuze, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-koraal.jpg"
-   ],
-   "prijs": "5.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -8981,6 +8981,21 @@
    }
   },
   {
+   "id": "avw-esha-2000",
+   "url": "https://aquariumvissenwinkel.nl/product/esha-2000",
+   "naam": "eSHa 2000",
+   "categorie": "Vismedicijnen",
+   "beschrijving": "Breed middel van eSHa tegen schimmel, vinrot, bacteriële huidinfecties en huid- en kieuwparasieten in zoetwater.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/esha_2000.jpg"
+   ],
+   "prijs": "9.49",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Merk": "eSHa"
+   }
+  },
+  {
    "id": "avw-hikari-cichlid-staple-mini-57-g",
    "url": "https://aquariumvissenwinkel.nl/product/hikari-cichlid-staple-mini-57-g",
    "naam": "Hikari Cichlid Staple Mini 57 g",
@@ -9338,21 +9353,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven",
     "Waterlaag": "Middenonder",
     "Aquarium": "200 cm of groter"
-   }
-  },
-  {
-   "id": "avw-esha-2000",
-   "url": "https://aquariumvissenwinkel.nl/product/esha-2000",
-   "naam": "eSHa 2000",
-   "categorie": "Vismedicijnen",
-   "beschrijving": "Breed middel van eSHa tegen schimmel, vinrot, bacteriële huidinfecties en huid- en kieuwparasieten in zoetwater.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/esha_2000.jpg"
-   ],
-   "prijs": "9.49",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Merk": "eSHa"
    }
   },
   {
@@ -11740,8 +11740,8 @@
    }
   }
  ],
- "gd_opgehaald": "2026-12-12 14:10",
- "avw_opgehaald": "2026-12-12 21:50",
+ "gd_opgehaald": "2026-12-13 15:43",
+ "avw_opgehaald": "2026-12-13 15:43",
  "logboek": [
   {
    "datum": "2026-12-11 19:26",
