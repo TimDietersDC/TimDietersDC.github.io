@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-14 14:52",
+ "opgehaald": "2026-12-14 23:50",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3820,7 +3820,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Rasbora-espei.png"
    ],
-   "prijs": "3.20",
+   "prijs": "2.70",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Trigonostigma espei",
@@ -4035,31 +4035,6 @@
    }
   },
   {
-   "id": "avw-corydoras-albino",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-albino",
-   "naam": "Corydoras Albino",
-   "categorie": "Corydoras",
-   "beschrijving": "Witroze met rode ogen: de albinovorm van de bronzen pantsermeerval. Zoekt samen met minstens 6 soortgenoten de bodem af, in een bak vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Corydoras-Albino.png"
-   ],
-   "prijs": "3.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Osteogaster aenea, voorheen Corydoras aeneus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "7 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-half-gestreepte-modderkruiper",
    "url": "https://aquariumvissenwinkel.nl/product/half-gestreepte-modderkruiper",
    "naam": "Half Gestreepte Modderkruiper",
@@ -4085,6 +4060,31 @@
    }
   },
   {
+   "id": "avw-corydoras-albino",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-albino",
+   "naam": "Corydoras Albino",
+   "categorie": "Corydoras",
+   "beschrijving": "Witroze met rode ogen: de albinovorm van de bronzen pantsermeerval. Zoekt samen met minstens 6 soortgenoten de bodem af, in een bak vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Corydoras-Albino.png"
+   ],
+   "prijs": "3.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Osteogaster aenea, voorheen Corydoras aeneus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "7 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-galaxy-rasbora",
    "url": "https://aquariumvissenwinkel.nl/product/galaxy-rasbora",
    "naam": "Galaxy Rasbora",
@@ -4093,7 +4093,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/rasboragalaxy.png"
    ],
-   "prijs": "6.80",
+   "prijs": "4.80",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Danio margaritatus",
@@ -4143,7 +4143,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/dwerg-kogelvis.jpg"
    ],
-   "prijs": "6.50",
+   "prijs": "5.60",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Carinotetraodon travancoricus",
@@ -4217,7 +4217,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Slak-zebra.jpg"
    ],
-   "prijs": "3.65",
+   "prijs": "2.40",
    "voorraad": "OutOfStock",
    "eigenschappen": {
     "Latijnse naam": "Vittina natalensis",
@@ -4257,6 +4257,30 @@
    }
   },
   {
+   "id": "avw-borstel-harnasmeerval-goud",
+   "url": "https://aquariumvissenwinkel.nl/product/borstel-harnasmeerval-goud",
+   "naam": "Borstel Harnasmeerval Goud",
+   "categorie": "Algeneters",
+   "beschrijving": "Goudgele antennemeerval; vooral mannetjes dragen opvallende borsteltjes op de kop. Raspt algen van hout en ruit; houd er één of een kweekpaar, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/img_8095.jpg"
+   ],
+   "prijs": "7.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Ancistrus sp.",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-zebra-danio",
    "url": "https://aquariumvissenwinkel.nl/product/zebra-danio",
    "naam": "Zebra Danio",
@@ -4279,30 +4303,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-borstel-harnasmeerval-goud",
-   "url": "https://aquariumvissenwinkel.nl/product/borstel-harnasmeerval-goud",
-   "naam": "Borstel Harnasmeerval Goud",
-   "categorie": "Algeneters",
-   "beschrijving": "Goudgele antennemeerval; vooral mannetjes dragen opvallende borsteltjes op de kop. Raspt algen van hout en ruit; houd er één of een kweekpaar, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/img_8095.jpg"
-   ],
-   "prijs": "7.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Ancistrus sp.",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -4390,7 +4390,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/58a.jpg"
    ],
-   "prijs": "2.60",
+   "prijs": "2.20",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Boraras maculatus",
@@ -4463,7 +4463,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Algeneter-Saigon.png"
    ],
-   "prijs": "15.60",
+   "prijs": "11.20",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Sewellia lineolata",
@@ -4735,7 +4735,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/afrikaans-blauwoogje.png"
    ],
-   "prijs": "3.25",
+   "prijs": "2.55",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poropanchax normani",
@@ -4760,7 +4760,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Sterbai.png"
    ],
-   "prijs": "13.25",
+   "prijs": "9.55",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hoplisoma sterbai, voorheen Corydoras sterbai",
@@ -4785,7 +4785,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
    ],
-   "prijs": "4.70",
+   "prijs": "4.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
@@ -4885,7 +4885,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Julii.png"
    ],
-   "prijs": "9.00",
+   "prijs": "6.35",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hoplisoma julii, voorheen Corydoras julii",
@@ -4934,7 +4934,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter-goud-Gyrinocheilus-aymonieri-gold.jpg"
    ],
-   "prijs": "4.30",
+   "prijs": "4.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Gyrinocheilus aymonieri",
@@ -5055,7 +5055,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sumatraan.jpg"
    ],
-   "prijs": "4.70",
+   "prijs": "3.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Puntigrus tetrazona",
@@ -5203,7 +5203,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/diamant-gourami-pair.png"
    ],
-   "prijs": "8.40",
+   "prijs": "5.60",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Trichopodus leerii",
@@ -5216,6 +5216,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "90 cm of groter"
+   }
+  },
+  {
+   "id": "avw-pauwooggrondel",
+   "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
+   "naam": "Pauwooggrondel",
+   "categorie": "Gobies",
+   "beschrijving": "Herkenbaar aan de donkere oogvlek op de staartwortel en een blauwpaars lijf met rode stippen. Houd minstens 2 van deze rustige grondels samen in een bak vanaf 60 cm met deksel.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/pauwoog-gobio.jpg"
+   ],
+   "prijs": "6.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Tateurndina ocellicauda",
+    "Herkomst": "Oceanië",
+    "Familie": "Eleotridae",
+    "Lengte": "7.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 2 samen"
    }
   },
   {
@@ -5266,31 +5291,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-pauwooggrondel",
-   "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
-   "naam": "Pauwooggrondel",
-   "categorie": "Gobies",
-   "beschrijving": "Herkenbaar aan de donkere oogvlek op de staartwortel en een blauwpaars lijf met rode stippen. Houd minstens 2 van deze rustige grondels samen in een bak vanaf 60 cm met deksel.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/pauwoog-gobio.jpg"
-   ],
-   "prijs": "6.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Tateurndina ocellicauda",
-    "Herkomst": "Oceanië",
-    "Familie": "Eleotridae",
-    "Lengte": "7.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 2 samen"
    }
   },
   {
@@ -5350,7 +5350,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/cambarellus_patzcuarensis_sp._orange_2.jpg"
    ],
-   "prijs": "13.20",
+   "prijs": "9.45",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Cambarellus patzcuarensis",
@@ -5447,7 +5447,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-israel-green-cobra-1.png"
    ],
-   "prijs": "4.25",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -5460,6 +5460,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-net-botia",
+   "url": "https://aquariumvissenwinkel.nl/product/net-botia",
+   "naam": "Netbotia",
+   "categorie": "Botia's",
+   "beschrijving": "Een donker netpatroon op een lichte basis maakt deze botia herkenbaar. Sociale, actieve bodemvis voor een groep, met schuilplekken en een dekruit, vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Net-Botia.png"
+   ],
+   "prijs": "9.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Botia lohachata",
+    "Herkomst": "Azië",
+    "Familie": "Botiidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25,5 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "120 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5508,31 +5533,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-net-botia",
-   "url": "https://aquariumvissenwinkel.nl/product/net-botia",
-   "naam": "Netbotia",
-   "categorie": "Botia's",
-   "beschrijving": "Een donker netpatroon op een lichte basis maakt deze botia herkenbaar. Sociale, actieve bodemvis voor een groep, met schuilplekken en een dekruit, vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Net-Botia.png"
-   ],
-   "prijs": "9.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Botia lohachata",
-    "Herkomst": "Azië",
-    "Familie": "Botiidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25,5 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "120 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5890,7 +5890,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter-Gyrinocheilus-aymonieri.jpg"
    ],
-   "prijs": "4.05",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Gyrinocheilus aymonieri",
@@ -5988,7 +5988,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-tuxedo-1.jpg"
    ],
-   "prijs": "3.35",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -6329,7 +6329,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-koraal.jpg"
    ],
-   "prijs": "5.35",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -6622,7 +6622,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-red-cobra.jpeg"
    ],
-   "prijs": "4.35",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -6646,7 +6646,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_green_cobra.jpg"
    ],
-   "prijs": "4.25",
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -7158,7 +7158,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sumatraan-groen.jpg"
    ],
-   "prijs": "5.00",
+   "prijs": "4.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Puntigrus tetrazona",
@@ -7172,6 +7172,30 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 8 samen"
+   }
+  },
+  {
+   "id": "avw-siamese-kempvis-man-super-delta",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-kempvis-man-super-delta",
+   "naam": "Siamese Kempvis Man Super Delta",
+   "categorie": "Labyrintvissen",
+   "beschrijving": "Een wijd uitwaaierende staart in felle kleuren maakt deze betta meteen herkenbaar. Kempvismannen houd je alleen, nooit twee samen, in een rustige bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Siamese-kempvis-man-super-delta.jpg"
+   ],
+   "prijs": "16.65",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Betta splendens",
+    "Herkomst": "Azië",
+    "Familie": "Osphronemidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -7294,30 +7318,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-siamese-kempvis-man-super-delta",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-kempvis-man-super-delta",
-   "naam": "Siamese Kempvis Man Super Delta",
-   "categorie": "Labyrintvissen",
-   "beschrijving": "Een wijd uitwaaierende staart in felle kleuren maakt deze betta meteen herkenbaar. Kempvismannen houd je alleen, nooit twee samen, in een rustige bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Siamese-kempvis-man-super-delta.jpg"
-   ],
-   "prijs": "16.65",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Betta splendens",
-    "Herkomst": "Azië",
-    "Familie": "Osphronemidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -7746,7 +7746,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel-red-L.png"
    ],
-   "prijs": "5.25",
+   "prijs": "3.15",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus hellerii",
@@ -7942,7 +7942,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Waaierhand-rotsgarnaal.jpg"
    ],
-   "prijs": "19.95",
+   "prijs": "11.15",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Atyopsis moluccensis",
@@ -8234,7 +8234,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/apistogramma-macmasteri.png"
    ],
-   "prijs": "18.50",
+   "prijs": "15.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Apistogramma macmasteri",
@@ -8548,7 +8548,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/l_betta_20splendens_20female.jpg"
    ],
-   "prijs": "4.15",
+   "prijs": "3.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Betta splendens",
@@ -8613,6 +8613,30 @@
    }
   },
   {
+   "id": "avw-nannacara-anomala",
+   "url": "https://aquariumvissenwinkel.nl/product/nannacara-anomala",
+   "naam": "Nannacara Anomala",
+   "categorie": "Dwergcichliden",
+   "beschrijving": "Kleine Zuid-Amerikaanse cichlide. Mannetje tot zo’n 7 cm, vrouwtje kleiner en geel met dambordpatroon tijdens de broedzorg.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/nannacara-anomala.png"
+   ],
+   "prijs": "7.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Nannacara anomala",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "7 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "5.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "50 cm of groter"
+   }
+  },
+  {
    "id": "avw-gastromyzon-viriosus",
    "url": "https://aquariumvissenwinkel.nl/product/gastromyzon-viriosus",
    "naam": "Gastromyzon Viriosus",
@@ -8659,6 +8683,30 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter"
+   }
+  },
+  {
+   "id": "avw-hoogvinkarper-zilver-sluier",
+   "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-zilver-sluier",
+   "naam": "Hoogvinkarper Zilver Sluier",
+   "categorie": "Molly's",
+   "beschrijving": "Lange sluiervinnen maken deze zilveren zeilvinmolly extra sierlijk. Vreedzaam, maar wel voor middelhard tot hard water; houd per man meerdere vrouwtjes in een bak vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/poecilia_velifera_silver.png"
+   ],
+   "prijs": "4.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia velifera",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "90 cm of groter"
    }
   },
   {
@@ -8794,6 +8842,30 @@
     "Voeding": "Granulaat",
     "Waterlaag": "Midden",
     "Aquarium": "150 cm of groter"
+   }
+  },
+  {
+   "id": "avw-rode-zweepstaartmeerval",
+   "url": "https://aquariumvissenwinkel.nl/product/rode-zweepstaartmeerval",
+   "naam": "Rode Zweepstaartmeerval",
+   "categorie": "Algeneters",
+   "beschrijving": "Slanke, rode zweepstaartmeerval van ongeveer 11 cm. Vreedzaam, vooral ’s avonds actief op de bodem. Onbeschreven soort, alleen als nakweek bekend.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/rode-zweepstaartmeerval.png"
+   ],
+   "prijs": "20.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Rineloricaria sp. (L010a)",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "11 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Granulaat, Diepvriesvoer, Levend voer, Rode muggenlarven, Algen",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -9029,54 +9101,6 @@
    }
   },
   {
-   "id": "avw-rode-zweepstaartmeerval",
-   "url": "https://aquariumvissenwinkel.nl/product/rode-zweepstaartmeerval",
-   "naam": "Rode Zweepstaartmeerval",
-   "categorie": "Algeneters",
-   "beschrijving": "Slanke, rode zweepstaartmeerval van ongeveer 11 cm. Vreedzaam, vooral ’s avonds actief op de bodem. Onbeschreven soort, alleen als nakweek bekend.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/rode-zweepstaartmeerval.png"
-   ],
-   "prijs": "20.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Rineloricaria sp. (L010a)",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "11 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Granulaat, Diepvriesvoer, Levend voer, Rode muggenlarven, Algen",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-nannacara-anomala",
-   "url": "https://aquariumvissenwinkel.nl/product/nannacara-anomala",
-   "naam": "Nannacara Anomala",
-   "categorie": "Dwergcichliden",
-   "beschrijving": "Kleine Zuid-Amerikaanse cichlide. Mannetje tot zo’n 7 cm, vrouwtje kleiner en geel met dambordpatroon tijdens de broedzorg.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/nannacara-anomala.png"
-   ],
-   "prijs": "7.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Nannacara anomala",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "7 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "5.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "50 cm of groter"
-   }
-  },
-  {
    "id": "avw-regenboogcichlide-herotilapia-multispinosa",
    "url": "https://aquariumvissenwinkel.nl/product/regenboogcichlide-herotilapia-multispinosa",
    "naam": "Regenboogcichlide",
@@ -9243,30 +9267,6 @@
     "Dieet": "Herbivoor",
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
-    "Aquarium": "90 cm of groter"
-   }
-  },
-  {
-   "id": "avw-hoogvinkarper-zilver-sluier",
-   "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-zilver-sluier",
-   "naam": "Hoogvinkarper Zilver Sluier",
-   "categorie": "Molly's",
-   "beschrijving": "Lange sluiervinnen maken deze zilveren zeilvinmolly extra sierlijk. Vreedzaam, maar wel voor middelhard tot hard water; houd per man meerdere vrouwtjes in een bak vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/poecilia_velifera_silver.png"
-   ],
-   "prijs": "4.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia velifera",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
     "Aquarium": "90 cm of groter"
    }
   },
@@ -11728,7 +11728,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-14 14:52",
- "avw_opgehaald": "2026-12-14 14:52",
+ "avw_opgehaald": "2026-12-14 23:50",
  "logboek": [
   {
    "datum": "2026-12-14 14:52",
