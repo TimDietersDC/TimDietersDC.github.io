@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-16 17:03",
+ "opgehaald": "2026-12-17 12:44",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3951,6 +3951,31 @@
    }
   },
   {
+   "id": "avw-half-gestreepte-modderkruiper",
+   "url": "https://aquariumvissenwinkel.nl/product/half-gestreepte-modderkruiper",
+   "naam": "Half Gestreepte Modderkruiper",
+   "categorie": "Modderkruipers",
+   "beschrijving": "Oranje met donkere halve banden en vooral ’s nachts actief: deze Half Gestreepte Modderkruiper graaft graag en wil een groep van minstens 5 op een zachte zandbodem.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/acanthophthalmus-semicinctus-pangio-kuhlii-kuhli-loach.png"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Pangio semicincta",
+    "Herkomst": "Azië",
+    "Familie": "Cobitidae",
+    "Lengte": "8 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "5.5 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-chinese-danio",
    "url": "https://aquariumvissenwinkel.nl/product/chinese-danio",
    "naam": "Chinese Danio",
@@ -4025,31 +4050,6 @@
    }
   },
   {
-   "id": "avw-half-gestreepte-modderkruiper",
-   "url": "https://aquariumvissenwinkel.nl/product/half-gestreepte-modderkruiper",
-   "naam": "Half Gestreepte Modderkruiper",
-   "categorie": "Modderkruipers",
-   "beschrijving": "Oranje met donkere halve banden en vooral ’s nachts actief: deze Half Gestreepte Modderkruiper graaft graag en wil een groep van minstens 5 op een zachte zandbodem.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/acanthophthalmus-semicinctus-pangio-kuhlii-kuhli-loach.png"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Pangio semicincta",
-    "Herkomst": "Azië",
-    "Familie": "Cobitidae",
-    "Lengte": "8 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "5.5 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 5 samen"
-   }
-  },
-  {
    "id": "avw-corydoras-albino",
    "url": "https://aquariumvissenwinkel.nl/product/corydoras-albino",
    "naam": "Corydoras Albino",
@@ -4075,31 +4075,6 @@
    }
   },
   {
-   "id": "avw-galaxy-rasbora",
-   "url": "https://aquariumvissenwinkel.nl/product/galaxy-rasbora",
-   "naam": "Galaxy Rasbora",
-   "categorie": "Danio's",
-   "beschrijving": "Parelwitte stippen op een donker lijf en oranje vinnen met zwarte strepen: een schuw nanovisje. Houd ze in een groep in een beplante bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/rasboragalaxy.png"
-   ],
-   "prijs": "4.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Danio margaritatus",
-    "Herkomst": "Azië",
-    "Familie": "Danionidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 10 samen"
-   }
-  },
-  {
    "id": "avw-rode-rio",
    "url": "https://aquariumvissenwinkel.nl/product/rode-rio",
    "naam": "Rode Rio",
@@ -4122,6 +4097,31 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 8 samen"
+   }
+  },
+  {
+   "id": "avw-galaxy-rasbora",
+   "url": "https://aquariumvissenwinkel.nl/product/galaxy-rasbora",
+   "naam": "Galaxy Rasbora",
+   "categorie": "Danio's",
+   "beschrijving": "Parelwitte stippen op een donker lijf en oranje vinnen met zwarte strepen: een schuw nanovisje. Houd ze in een groep in een beplante bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/rasboragalaxy.png"
+   ],
+   "prijs": "4.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Danio margaritatus",
+    "Herkomst": "Azië",
+    "Familie": "Danionidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 10 samen"
    }
   },
   {
@@ -4199,30 +4199,6 @@
    }
   },
   {
-   "id": "avw-slak-zebra",
-   "url": "https://aquariumvissenwinkel.nl/product/slak-zebra",
-   "naam": "Slak Zebra",
-   "categorie": "Slakken",
-   "beschrijving": "Een geel huisje met zwarte zigzagstrepen en een flinke eetlust voor algen. De Slak Zebra laat planten met rust en plant zich in zoet water niet voort.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Slak-zebra.jpg"
-   ],
-   "prijs": "2.40",
-   "voorraad": "OutOfStock",
-   "eigenschappen": {
-    "Latijnse naam": "Vittina natalensis",
-    "Herkomst": "Afrika",
-    "Familie": "Neritidae",
-    "Lengte": "2.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "7.2 – 8.2",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Bodemvuil, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
    "id": "avw-gupman-israel-mix",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-mix",
    "naam": "Guppy Man Israel Mix",
@@ -4243,6 +4219,30 @@
     "Dieet": "Omnivoor",
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-slak-zebra",
+   "url": "https://aquariumvissenwinkel.nl/product/slak-zebra",
+   "naam": "Slak Zebra",
+   "categorie": "Slakken",
+   "beschrijving": "Een geel huisje met zwarte zigzagstrepen en een flinke eetlust voor algen. De Slak Zebra laat planten met rust en plant zich in zoet water niet voort.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Slak-zebra.jpg"
+   ],
+   "prijs": "2.40",
+   "voorraad": "OutOfStock",
+   "eigenschappen": {
+    "Latijnse naam": "Vittina natalensis",
+    "Herkomst": "Afrika",
+    "Familie": "Neritidae",
+    "Lengte": "2.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "7.2 – 8.2",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Bodemvuil, Granulaat",
+    "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -4470,6 +4470,29 @@
    }
   },
   {
+   "id": "avw-platy-red-2",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-red-2",
+   "naam": "Platy Red",
+   "categorie": "Platies",
+   "beschrijving": "Deze rode platy is felrood van kop tot staart en zeer vreedzaam. Houd meer vrouwtjes dan mannetjes; ze passen al in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-red.jpg"
+   ],
+   "prijs": "3.75",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-vuurzalm",
    "url": "https://aquariumvissenwinkel.nl/product/vuurzalm",
    "naam": "Vuurzalm",
@@ -4492,29 +4515,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-platy-red-2",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-red-2",
-   "naam": "Platy Red",
-   "categorie": "Platies",
-   "beschrijving": "Deze rode platy is felrood van kop tot staart en zeer vreedzaam. Houd meer vrouwtjes dan mannetjes; ze passen al in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-red.jpg"
-   ],
-   "prijs": "3.75",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -4613,6 +4613,31 @@
     "PH-waarde": "6.0 – 7.0",
     "Dieet": "Omnivoor",
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-keizer-tetra",
+   "url": "https://aquariumvissenwinkel.nl/product/keizer-tetra",
+   "naam": "Keizertetra",
+   "categorie": "Tetra's",
+   "beschrijving": "Brede zwarte lengteband en bij mannetjes een drietandige staart. De keizertetra is vreedzaam en gedijt in een groep van minstens 6, in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/keizertetra_1.jpg"
+   ],
+   "prijs": "2.90",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Nematobrycon palmeri",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 6 samen"
@@ -4842,31 +4867,6 @@
    }
   },
   {
-   "id": "avw-keizer-tetra",
-   "url": "https://aquariumvissenwinkel.nl/product/keizer-tetra",
-   "naam": "Keizertetra",
-   "categorie": "Tetra's",
-   "beschrijving": "Brede zwarte lengteband en bij mannetjes een drietandige staart. De keizertetra is vreedzaam en gedijt in een groep van minstens 6, in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/keizertetra_1.jpg"
-   ],
-   "prijs": "2.90",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Nematobrycon palmeri",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-roodneus-garnaal",
    "url": "https://aquariumvissenwinkel.nl/product/roodneus-garnaal",
    "naam": "Roodneus Garnaal",
@@ -4990,6 +4990,29 @@
    }
   },
   {
+   "id": "avw-zwaarddrager-red-wagtail",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-red-wagtail",
+   "naam": "Zwaarddrager Red Wagtail",
+   "categorie": "Zwaarddragers",
+   "beschrijving": "Rood lijf met zwarte vinnen: het wagtail-patroon maakt deze zwaarddrager goed herkenbaar. Geen scholenvis, wel graag met soortgenoten, in een aquarium vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-red-wagtail.png"
+   ],
+   "prijs": "4.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus hellerii",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "14 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "120 cm of groter"
+   }
+  },
+  {
    "id": "avw-otocinclus-arnoldi",
    "url": "https://aquariumvissenwinkel.nl/product/otocinclus-arnoldi",
    "naam": "Otocinclus Arnoldi",
@@ -5012,29 +5035,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-zwaarddrager-red-wagtail",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-red-wagtail",
-   "naam": "Zwaarddrager Red Wagtail",
-   "categorie": "Zwaarddragers",
-   "beschrijving": "Rood lijf met zwarte vinnen: het wagtail-patroon maakt deze zwaarddrager goed herkenbaar. Geen scholenvis, wel graag met soortgenoten, in een aquarium vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-red-wagtail.png"
-   ],
-   "prijs": "4.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus hellerii",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "14 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "120 cm of groter"
    }
   },
   {
@@ -5234,6 +5234,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-israel-metallic-blue-neon",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-israel-metallic-blue-neon",
+   "naam": "Guppy Man Israel Metallic Blue Neon",
+   "categorie": "Guppen",
+   "beschrijving": "Een metallic blauwe glans die onder de aquariumverlichting oplicht. Deze guppyman uit Israëlische kweek is vreedzaam en hoort bij soortgenoten, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/guppy-man-israel-metallic-blue-neon.png"
+   ],
+   "prijs": "4.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-vijfstreepbarbeel",
    "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
    "naam": "Vijfstreepbarbeel",
@@ -5305,30 +5329,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-israel-metallic-blue-neon",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-israel-metallic-blue-neon",
-   "naam": "Guppy Man Israel Metallic Blue Neon",
-   "categorie": "Guppen",
-   "beschrijving": "Een metallic blauwe glans die onder de aquariumverlichting oplicht. Deze guppyman uit Israëlische kweek is vreedzaam en hoort bij soortgenoten, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/guppy-man-israel-metallic-blue-neon.png"
-   ],
-   "prijs": "4.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5405,15 +5405,40 @@
    }
   },
   {
-   "id": "avw-gupman-mix",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-mix",
-   "naam": "Guppy Man Mix",
-   "categorie": "Guppen",
-   "beschrijving": "Geen twee hetzelfde: een gemengde selectie guppymannen in allerlei kleuren. Een mannengroep is vreedzaam, makkelijk en geeft geen jongen, in een aquarium vanaf 60 cm.",
+   "id": "avw-zwarte-fantoomzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
+   "naam": "Zwarte Fantoomzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_male_mix.jpg"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
    ],
-   "prijs": "3.70",
+   "prijs": "3.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus megalopterus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-gupman-israel-green-cobra",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-green-cobra",
+   "naam": "Guppy Man Israel Green Cobra",
+   "categorie": "Guppen",
+   "beschrijving": "Uit Israëlische kweek, met een groen slangenhuidpatroon over lijf en staart. Deze guppyman is makkelijk, vreedzaam en voelt zich thuis bij soortgenoten, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-israel-green-cobra-1.png"
+   ],
+   "prijs": "2.85",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -5429,15 +5454,15 @@
    }
   },
   {
-   "id": "avw-gupman-israel-green-cobra",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-green-cobra",
-   "naam": "Guppy Man Israel Green Cobra",
+   "id": "avw-gupman-mix",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-mix",
+   "naam": "Guppy Man Mix",
    "categorie": "Guppen",
-   "beschrijving": "Uit Israëlische kweek, met een groen slangenhuidpatroon over lijf en staart. Deze guppyman is makkelijk, vreedzaam en voelt zich thuis bij soortgenoten, vanaf 60 cm.",
+   "beschrijving": "Geen twee hetzelfde: een gemengde selectie guppymannen in allerlei kleuren. Een mannengroep is vreedzaam, makkelijk en geeft geen jongen, in een aquarium vanaf 60 cm.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-israel-green-cobra-1.png"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_male_mix.jpg"
    ],
-   "prijs": "2.85",
+   "prijs": "3.70",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -5601,6 +5626,31 @@
    }
   },
   {
+   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
+   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
+   ],
+   "prijs": "20.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon axelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
    "id": "avw-knor-gourami",
    "url": "https://aquariumvissenwinkel.nl/product/knor-gourami",
    "naam": "Knorgourami",
@@ -5696,56 +5746,6 @@
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-zwarte-fantoomzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
-   "naam": "Zwarte Fantoomzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
-   ],
-   "prijs": "3.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus megalopterus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
-   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
-   ],
-   "prijs": "20.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon axelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -6075,7 +6075,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/51895efd-3823-4940-84d9-cab4448eb6e6.png"
    ],
-   "prijs": "4.65",
+   "prijs": "2.90",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Brachygobius doriae",
@@ -6112,6 +6112,30 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-zwaarddrager-israel",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel",
+   "naam": "Zwaarddrager Israel Mix Lyretail",
+   "categorie": "Zwaarddragers",
+   "beschrijving": "Levendig en opvallend gekleurd, met het typische zwaard aan de staartvin van de mannetjes. Deze zwaarddrager komt uit Israëlische kweek en wil een aquarium vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel.png"
+   ],
+   "prijs": "5.65",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus hellerii",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "14 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "120 cm of groter"
    }
   },
   {
@@ -6234,30 +6258,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-zwaarddrager-israel",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel",
-   "naam": "Zwaarddrager Israel Mix Lyretail",
-   "categorie": "Zwaarddragers",
-   "beschrijving": "Levendig en opvallend gekleurd, met het typische zwaard aan de staartvin van de mannetjes. Deze zwaarddrager komt uit Israëlische kweek en wil een aquarium vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel.png"
-   ],
-   "prijs": "5.65",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus hellerii",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "14 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "120 cm of groter"
    }
   },
   {
@@ -6603,6 +6603,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-sunset",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-sunset",
+   "naam": "Guppy Man Sunset",
+   "categorie": "Guppen",
+   "beschrijving": "Lichtgekleurd lijf dat naar achteren toe opbouwt in warm oranje, met een oranje staart. Bovenzwemmer voor een bak vanaf 60 cm die graag soortgenoten om zich heen heeft.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-sunset.png"
+   ],
+   "prijs": "3.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-hockeystick",
    "url": "https://aquariumvissenwinkel.nl/product/hockeystick",
    "naam": "Hockeystick",
@@ -6637,30 +6661,6 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-red-cobra.jpeg"
    ],
    "prijs": "2.85",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-sunset",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-sunset",
-   "naam": "Guppy Man Sunset",
-   "categorie": "Guppen",
-   "beschrijving": "Lichtgekleurd lijf dat naar achteren toe opbouwt in warm oranje, met een oranje staart. Bovenzwemmer voor een bak vanaf 60 cm die graag soortgenoten om zich heen heeft.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-sunset.png"
-   ],
-   "prijs": "3.60",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -7189,6 +7189,30 @@
    }
   },
   {
+   "id": "avw-zwaarddrager-neon",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-neon",
+   "naam": "Zwaarddrager Neon",
+   "categorie": "Zwaarddragers",
+   "beschrijving": "Een glanzende neongloed over het lijf, en bij de mannetjes een lang zwaard aan de staart. Deze zwaarddrager is levendig en vreedzaam, in een aquarium vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zwaarddrager-Neon.jpg"
+   ],
+   "prijs": "5.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus hellerii",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "120 cm of groter"
+   }
+  },
+  {
    "id": "avw-apistogramma-cacatuoides",
    "url": "https://aquariumvissenwinkel.nl/product/apistogramma-cacatuoides",
    "naam": "Apistogramma Cacatuoides",
@@ -7677,30 +7701,6 @@
    }
   },
   {
-   "id": "avw-zwaarddrager-neon",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-neon",
-   "naam": "Zwaarddrager Neon",
-   "categorie": "Zwaarddragers",
-   "beschrijving": "Een glanzende neongloed over het lijf, en bij de mannetjes een lang zwaard aan de staart. Deze zwaarddrager is levendig en vreedzaam, in een aquarium vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zwaarddrager-Neon.jpg"
-   ],
-   "prijs": "5.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus hellerii",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "120 cm of groter"
-   }
-  },
-  {
    "id": "avw-witte-vlek-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/witte-vlek-tetra",
    "naam": "Witte Vlek Tetra",
@@ -7945,6 +7945,31 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat",
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-kersenbarbeel-sluier",
+   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel-sluier",
+   "naam": "Kersenbarbeel Sluier",
+   "categorie": "Barbelen",
+   "beschrijving": "Kweekvorm van de kersenbarbeel met lange, sluierachtige vinnen. Rustige schoolvis uit Sri Lanka voor een beplante bak vanaf 60 cm, in een groep van minstens 6.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/kersenbarbeel-sluier.png"
+   ],
+   "prijs": "5.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven, Algen",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -9317,7 +9342,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/amerikaanse-mesvis-1.png"
    ],
-   "prijs": "18.10",
+   "prijs": "13.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Apteronotus albifrons",
@@ -10012,7 +10037,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/zwarte-indische-modderkruiper.png"
    ],
-   "prijs": "3.20",
+   "prijs": "2.25",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pangio oblonga",
@@ -10125,31 +10150,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-kersenbarbeel-sluier",
-   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel-sluier",
-   "naam": "Kersenbarbeel Sluier",
-   "categorie": "Barbelen",
-   "beschrijving": "Kweekvorm van de kersenbarbeel met lange, sluierachtige vinnen. Rustige schoolvis uit Sri Lanka voor een beplante bak vanaf 60 cm, in een groep van minstens 6.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/kersenbarbeel-sluier.png"
-   ],
-   "prijs": "5.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven, Algen",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-16 16:47",
- "avw_opgehaald": "2026-12-16 17:03",
+ "avw_opgehaald": "2026-12-17 12:44",
  "logboek": [
   {
    "datum": "2026-12-15 17:16",
