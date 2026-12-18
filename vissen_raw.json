@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-17 13:48",
+ "opgehaald": "2026-12-18 12:25",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4247,6 +4247,31 @@
    }
   },
   {
+   "id": "avw-corydoras-aeneus",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-aeneus",
+   "naam": "Corydoras Aeneus",
+   "categorie": "Corydoras",
+   "beschrijving": "Deze metaalpantsermeerval glanst brons-groen en woelt het liefst met een groep van minstens 6 door zachte zandbodem. Geschikt voor een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Corydoras_Aeneus.png"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Osteogaster aenea, voorheen Corydoras aeneus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "7 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-borstel-harnasmeerval-goud",
    "url": "https://aquariumvissenwinkel.nl/product/borstel-harnasmeerval-goud",
    "naam": "Borstel Harnasmeerval Goud",
@@ -4321,31 +4346,6 @@
    }
   },
   {
-   "id": "avw-corydoras-aeneus",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-aeneus",
-   "naam": "Corydoras Aeneus",
-   "categorie": "Corydoras",
-   "beschrijving": "Deze metaalpantsermeerval glanst brons-groen en woelt het liefst met een groep van minstens 6 door zachte zandbodem. Geschikt voor een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Corydoras_Aeneus.png"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Osteogaster aenea, voorheen Corydoras aeneus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "7 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-diamant-neon-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/diamant-neon-tetra",
    "naam": "Diamant Neon Tetra",
@@ -4405,7 +4405,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/prachtvin-algeneter.png"
    ],
-   "prijs": "8.70",
+   "prijs": "6.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Epalzeorhynchos kalopterum",
@@ -4717,6 +4717,31 @@
    }
   },
   {
+   "id": "avw-corydoras-paleatus",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
+   "naam": "Corydoras Paleatus",
+   "categorie": "Corydoras",
+   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-corydoras-julii",
    "url": "https://aquariumvissenwinkel.nl/product/corydoras-julii",
    "naam": "Corydoras Julii",
@@ -4813,31 +4838,6 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-corydoras-paleatus",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
-   "naam": "Corydoras Paleatus",
-   "categorie": "Corydoras",
-   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5118,7 +5118,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/odessa-barbeel.jpg"
    ],
-   "prijs": "6.75",
+   "prijs": "5.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pethia padamya",
@@ -5206,6 +5206,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "90 cm of groter"
+   }
+  },
+  {
+   "id": "avw-zwarte-fantoomzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
+   "naam": "Zwarte Fantoomzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
+   ],
+   "prijs": "3.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus megalopterus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5308,6 +5333,31 @@
    }
   },
   {
+   "id": "avw-regenboogvis-praecox",
+   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
+   "naam": "Regenboogvis Praecox",
+   "categorie": "Regenboogvissen",
+   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
+   ],
+   "prijs": "6.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Melanotaenia praecox",
+    "Herkomst": "Oceanië",
+    "Familie": "Melanotaeniidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "27 °C",
+    "PH-waarde": "6.8 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-black-molly",
    "url": "https://aquariumvissenwinkel.nl/product/black-molly",
    "naam": "Black Molly",
@@ -5316,7 +5366,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/black_molly_1.png"
    ],
-   "prijs": "3.70",
+   "prijs": "2.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia sphenops",
@@ -5402,31 +5452,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "40 cm of groter",
     "Groep": "Minstens 3 samen"
-   }
-  },
-  {
-   "id": "avw-zwarte-fantoomzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
-   "naam": "Zwarte Fantoomzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
-   ],
-   "prijs": "3.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus megalopterus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5749,6 +5774,31 @@
    }
   },
   {
+   "id": "avw-potloodvisje",
+   "url": "https://aquariumvissenwinkel.nl/product/potloodvisje",
+   "naam": "Nannostomus Beckfordi Rood",
+   "categorie": "Zalmen",
+   "beschrijving": "Deze rode vorm van de gouden potloodvis zwemt rustig horizontaal tussen de planten. Mannetjes kibbelen onderling, dus houd ze in een groep, in een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/rood_potloodvisje_beckfordi.jpg"
+   ],
+   "prijs": "3.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Nannostomus beckfordi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Lebiasinidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "27 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-platy-wagtail",
    "url": "https://aquariumvissenwinkel.nl/product/platy-wagtail",
    "naam": "Platy Wagtail",
@@ -5970,6 +6020,31 @@
    }
   },
   {
+   "id": "avw-colisa-lalia",
+   "url": "https://aquariumvissenwinkel.nl/product/colisa-lalia",
+   "naam": "Dwerg Gourami",
+   "categorie": "Gourami",
+   "beschrijving": "Mannetjes van de dwerggoerami tonen rood-blauwe dwarsstrepen. Schuw maar territoriaal: houd één man, eventueel met een vrouwtje, in een beplante bak vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dwerggourami.jpg"
+   ],
+   "prijs": "8.70",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Trichogaster lalius",
+    "Herkomst": "Azië",
+    "Familie": "Osphronemidae",
+    "Lengte": "9 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 2 samen"
+   }
+  },
+  {
    "id": "avw-platy-tuxedo",
    "url": "https://aquariumvissenwinkel.nl/product/platy-tuxedo",
    "naam": "Platy Tuxedo",
@@ -6160,56 +6235,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter"
-   }
-  },
-  {
-   "id": "avw-regenboogvis-praecox",
-   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
-   "naam": "Regenboogvis Praecox",
-   "categorie": "Regenboogvissen",
-   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
-   ],
-   "prijs": "6.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Melanotaenia praecox",
-    "Herkomst": "Oceanië",
-    "Familie": "Melanotaeniidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "27 °C",
-    "PH-waarde": "6.8 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-colisa-lalia",
-   "url": "https://aquariumvissenwinkel.nl/product/colisa-lalia",
-   "naam": "Dwerg Gourami",
-   "categorie": "Gourami",
-   "beschrijving": "Mannetjes van de dwerggoerami tonen rood-blauwe dwarsstrepen. Schuw maar territoriaal: houd één man, eventueel met een vrouwtje, in een beplante bak vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dwerggourami.jpg"
-   ],
-   "prijs": "8.70",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Trichogaster lalius",
-    "Herkomst": "Azië",
-    "Familie": "Osphronemidae",
-    "Lengte": "9 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 2 samen"
    }
   },
   {
@@ -6482,6 +6507,30 @@
    }
   },
   {
+   "id": "avw-zwaarddrager-israel-red-large",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel-red-large",
+   "naam": "Zwaarddrager Israel Red Large",
+   "categorie": "Zwaarddragers",
+   "beschrijving": "Een felrode zwaarddrager uit Israëlische kweek, het mannetje met een zwaard aan de staart. Houd meer vrouwtjes dan mannetjes, in een aquarium vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel-red-L.png"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus hellerii",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "120 cm of groter"
+   }
+  },
+  {
    "id": "avw-platy-blauw",
    "url": "https://aquariumvissenwinkel.nl/product/platy-blauw",
    "naam": "Platy Blauw",
@@ -6562,7 +6611,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/lamprologus-leleupi-orange.png"
    ],
-   "prijs": "9.00",
+   "prijs": "8.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Neolamprologus leleupi",
@@ -6673,6 +6722,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-yellow-cherry-garnaal",
+   "url": "https://aquariumvissenwinkel.nl/product/yellow-cherry-garnaal",
+   "naam": "Yellow Cherry Garnaal",
+   "categorie": "Garnalen",
+   "beschrijving": "Gele kweekvorm van de kersgarnaal (Neocaridina davidi): klein, vredig en makkelijk te kweken. Houd ze in een groep, liefst zonder andere kleurvormen.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/yellow-cherry-garnaal.png"
+   ],
+   "prijs": "5.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Neocaridina davidi, voorheen Neocaridina heteropoda",
+    "Herkomst": "Azië",
+    "Familie": "Atyidae",
+    "Lengte": "2.5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Granulaat, Algen, Bodemvuil",
+    "Waterlaag": "Bodem",
+    "Aquarium": "40 cm of groter",
+    "Groep": "Minstens 5 samen"
    }
   },
   {
@@ -6918,31 +6992,6 @@
    }
   },
   {
-   "id": "avw-potloodvisje",
-   "url": "https://aquariumvissenwinkel.nl/product/potloodvisje",
-   "naam": "Nannostomus Beckfordi Rood",
-   "categorie": "Zalmen",
-   "beschrijving": "Deze rode vorm van de gouden potloodvis zwemt rustig horizontaal tussen de planten. Mannetjes kibbelen onderling, dus houd ze in een groep, in een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/rood_potloodvisje_beckfordi.jpg"
-   ],
-   "prijs": "3.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Nannostomus beckfordi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Lebiasinidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "27 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-gupman-german-yellow",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-german-yellow",
    "naam": "Guppy Man German Yellow",
@@ -7016,6 +7065,31 @@
    }
   },
   {
+   "id": "avw-aardbei-rasbora",
+   "url": "https://aquariumvissenwinkel.nl/product/aardbei-rasbora",
+   "naam": "Aardbei Rasbora",
+   "categorie": "Rasbora",
+   "beschrijving": "Piepklein visje van 2 cm met donkere vlekken op het lijf. Houd er minstens tien in een rustige, beplante bak vanaf 50 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/aardbei-rasbora.png"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Boraras naevus",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "2 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Levend voer, Granulaat",
+    "Waterlaag": "Midden",
+    "Aquarium": "50 cm of groter",
+    "Groep": "Minstens 10 samen"
+   }
+  },
+  {
    "id": "avw-marmer-gourami",
    "url": "https://aquariumvissenwinkel.nl/product/marmer-gourami",
    "naam": "Marmer Gourami",
@@ -7048,7 +7122,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/barbeel_denisonii_1_1.jpg"
    ],
-   "prijs": "10.90",
+   "prijs": "9.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Sahyadria denisonii, voorheen Puntius denisonii",
@@ -7335,40 +7409,15 @@
    }
   },
   {
-   "id": "avw-yellow-cherry-garnaal",
-   "url": "https://aquariumvissenwinkel.nl/product/yellow-cherry-garnaal",
-   "naam": "Yellow Cherry Garnaal",
-   "categorie": "Garnalen",
-   "beschrijving": "Gele kweekvorm van de kersgarnaal (Neocaridina davidi): klein, vredig en makkelijk te kweken. Houd ze in een groep, liefst zonder andere kleurvormen.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/yellow-cherry-garnaal.png"
-   ],
-   "prijs": "5.10",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Neocaridina davidi, voorheen Neocaridina heteropoda",
-    "Herkomst": "Azië",
-    "Familie": "Atyidae",
-    "Lengte": "2.5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Granulaat, Algen, Bodemvuil",
-    "Waterlaag": "Bodem",
-    "Aquarium": "40 cm of groter",
-    "Groep": "Minstens 5 samen"
-   }
-  },
-  {
-   "id": "avw-zwaarddrager-israel-red-large",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel-red-large",
-   "naam": "Zwaarddrager Israel Red Large",
+   "id": "avw-zwaarddrager-pineapple",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-pineapple",
+   "naam": "Zwaarddrager Pineapple",
    "categorie": "Zwaarddragers",
-   "beschrijving": "Een felrode zwaarddrager uit Israëlische kweek, het mannetje met een zwaard aan de staart. Houd meer vrouwtjes dan mannetjes, in een aquarium vanaf 120 cm.",
+   "beschrijving": "Geel tot oranje met een zachte glans: de pineapple-kleurvorm van de zwaarddrager. Mannetjes dragen het zwaard. Actief en vreedzaam, voor een bak vanaf 120 cm.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel-red-L.png"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zwaarddrager-Pinapple.jpg"
    ],
-   "prijs": "3.15",
+   "prijs": "5.25",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus hellerii",
@@ -7379,7 +7428,7 @@
     "PH-waarde": "7.0 – 8.0",
     "Dieet": "Omnivoor",
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
+    "Waterlaag": "Midden",
     "Aquarium": "120 cm of groter"
    }
   },
@@ -7416,7 +7465,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Sleutelgatcichlide.jpg"
    ],
-   "prijs": "7.65",
+   "prijs": "6.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Cleithracara maronii",
@@ -7440,7 +7489,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/eiland_barbeel_3.png"
    ],
-   "prijs": "3.15",
+   "prijs": "2.70",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Oliotius oligolepis",
@@ -7552,30 +7601,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-zwaarddrager-pineapple",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-pineapple",
-   "naam": "Zwaarddrager Pineapple",
-   "categorie": "Zwaarddragers",
-   "beschrijving": "Geel tot oranje met een zachte glans: de pineapple-kleurvorm van de zwaarddrager. Mannetjes dragen het zwaard. Actief en vreedzaam, voor een bak vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Zwaarddrager-Pinapple.jpg"
-   ],
-   "prijs": "5.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus hellerii",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "120 cm of groter"
    }
   },
   {
@@ -7784,7 +7809,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/regenboogvis-lacustris.png"
    ],
-   "prijs": "9.50",
+   "prijs": "7.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Melanotaenia lacustris",
@@ -8733,7 +8758,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/crabro.jpg"
    ],
-   "prijs": "14.80",
+   "prijs": "11.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pseudotropheus crabro",
@@ -8796,7 +8821,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dwerg_klauw.png"
    ],
-   "prijs": "6.80",
+   "prijs": "5.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hymenochirus boettgeri",
@@ -8868,7 +8893,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/rode-zweepstaartmeerval.png"
    ],
-   "prijs": "20.50",
+   "prijs": "13.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Rineloricaria sp. (L010a)",
@@ -9115,28 +9140,24 @@
    }
   },
   {
-   "id": "avw-aardbei-rasbora",
-   "url": "https://aquariumvissenwinkel.nl/product/aardbei-rasbora",
-   "naam": "Aardbei Rasbora",
-   "categorie": "Rasbora",
-   "beschrijving": "Piepklein visje van 2 cm met donkere vlekken op het lijf. Houd er minstens tien in een rustige, beplante bak vanaf 50 cm.",
+   "id": "avw-sera-shrimp-granules-100-ml",
+   "url": "https://aquariumvissenwinkel.nl/product/sera-shrimp-granules-100-ml",
+   "naam": "Sera Shrimp Granules 100 ml",
+   "categorie": "Visvoer",
+   "beschrijving": "Zinkend, waterstabiel granulaat als hoofdvoer voor alle garnalen in zoet- en zeewater.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/aardbei-rasbora.png"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/sera-shrimp-granules-100ml.jpg"
    ],
-   "prijs": "3.15",
+   "prijs": "5.89",
    "voorraad": "InStock",
    "eigenschappen": {
-    "Latijnse naam": "Boraras naevus",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "2 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Levend voer, Granulaat",
-    "Waterlaag": "Midden",
-    "Aquarium": "50 cm of groter",
-    "Groep": "Minstens 10 samen"
+    "Voor": "Garnalen",
+    "Vorm": "Granulaat",
+    "Zinkt of drijft": "Zinkend",
+    "Soort voer": "Hoofdvoer",
+    "Samenstelling": "Gemengd",
+    "Merk": "Sera",
+    "Inhoud": "100 ml"
    }
   },
   {
@@ -9270,7 +9291,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/acei.png"
    ],
-   "prijs": "13.35",
+   "prijs": "10.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pseudotropheus sp. 'acei'",
@@ -9379,24 +9400,24 @@
    }
   },
   {
-   "id": "avw-sera-shrimp-granules-100-ml",
-   "url": "https://aquariumvissenwinkel.nl/product/sera-shrimp-granules-100-ml",
-   "naam": "Sera Shrimp Granules 100 ml",
+   "id": "avw-sera-spirulina-tabs-24-tabletten",
+   "url": "https://aquariumvissenwinkel.nl/product/sera-spirulina-tabs-24-tabletten",
+   "naam": "Sera Spirulina Tabs 24 tabletten",
    "categorie": "Visvoer",
-   "beschrijving": "Zinkend, waterstabiel granulaat als hoofdvoer voor alle garnalen in zoet- en zeewater.",
+   "beschrijving": "Zinkende tabletten met 25% spirulina voor plantenetende bodemvissen en ongewervelden zoals garnalen.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/sera-shrimp-granules-100ml.jpg"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/sera-spirulina-tabs-24-tabletten.jpg"
    ],
-   "prijs": "5.89",
+   "prijs": "4.29",
    "voorraad": "InStock",
    "eigenschappen": {
-    "Voor": "Garnalen",
-    "Vorm": "Granulaat",
+    "Voor": "Algeneters en L-nummers, Bodemvissen en meervallen, Garnalen",
+    "Vorm": "Tabletten",
     "Zinkt of drijft": "Zinkend",
     "Soort voer": "Hoofdvoer",
     "Samenstelling": "Gemengd",
     "Merk": "Sera",
-    "Inhoud": "100 ml"
+    "Inhoud": "24 tabletten"
    }
   },
   {
@@ -9446,6 +9467,30 @@
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-olifantvis",
+   "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
+   "naam": "Olifantvis",
+   "categorie": "Overige vissen",
+   "beschrijving": "De Olifantvis heeft een beweeglijke kinaanhangsel waarmee hij de bodem aftast, en oriënteert zich met een zwak elektrisch veld.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
+   ],
+   "prijs": "32.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Gnathonemus petersii",
+    "Herkomst": "Afrika",
+    "Familie": "Mormyridae",
+    "Lengte": "35 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -9530,7 +9575,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/malawicichlide_-_nimbochromis_venustus.png"
    ],
-   "prijs": "12.65",
+   "prijs": "10.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Nimbochromis venustus",
@@ -9962,27 +10007,6 @@
    }
   },
   {
-   "id": "avw-sera-spirulina-tabs-24-tabletten",
-   "url": "https://aquariumvissenwinkel.nl/product/sera-spirulina-tabs-24-tabletten",
-   "naam": "Sera Spirulina Tabs 24 tabletten",
-   "categorie": "Visvoer",
-   "beschrijving": "Zinkende tabletten met 25% spirulina voor plantenetende bodemvissen en ongewervelden zoals garnalen.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/sera-spirulina-tabs-24-tabletten.jpg"
-   ],
-   "prijs": "4.29",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Voor": "Algeneters en L-nummers, Bodemvissen en meervallen, Garnalen",
-    "Vorm": "Tabletten",
-    "Zinkt of drijft": "Zinkend",
-    "Soort voer": "Hoofdvoer",
-    "Samenstelling": "Gemengd",
-    "Merk": "Sera",
-    "Inhoud": "24 tabletten"
-   }
-  },
-  {
    "id": "avw-sera-viformo-pleco-tabs-100-ml",
    "url": "https://aquariumvissenwinkel.nl/product/sera-viformo-pleco-tabs-100-ml",
    "naam": "Sera Viformo Pleco Tabs 100 ml",
@@ -10012,7 +10036,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/pseudotropheus-demasoni.png"
    ],
-   "prijs": "18.50",
+   "prijs": "15.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Chindongo demasoni, voorheen Pseudotropheus demasoni",
@@ -10616,30 +10640,6 @@
     "Voeding": "Levend voer, Diepvriesvoer",
     "Waterlaag": "Boven",
     "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-olifantvis",
-   "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
-   "naam": "Olifantvis",
-   "categorie": "Overige vissen",
-   "beschrijving": "De Olifantvis heeft een beweeglijke kinaanhangsel waarmee hij de bodem aftast, en oriënteert zich met een zwak elektrisch veld.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
-   ],
-   "prijs": "32.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Gnathonemus petersii",
-    "Herkomst": "Afrika",
-    "Familie": "Mormyridae",
-    "Lengte": "35 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -11629,7 +11629,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/cyan.maingano.png"
    ],
-   "prijs": "16.15",
+   "prijs": "12.50",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pseudotropheus cyaneorhabdos",
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-17 13:48",
- "avw_opgehaald": "2026-12-17 13:48",
+ "avw_opgehaald": "2026-12-18 12:25",
  "logboek": [
   {
    "datum": "2026-12-15 17:16",
