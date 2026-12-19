@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-18 15:56",
+ "opgehaald": "2026-12-19 11:50",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4518,6 +4518,31 @@
    }
   },
   {
+   "id": "avw-keizertetra-blauw",
+   "url": "https://aquariumvissenwinkel.nl/product/keizertetra-blauw",
+   "naam": "Keizertetra Blauw",
+   "categorie": "Tetra's",
+   "beschrijving": "Blauwpaars glanzend met een donkere lengteband; mannetjes hebben iets langere rug- en aarsvinnen. Vreedzaam in een groep van minstens 6, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/keizertetra-blauw.png"
+   ],
+   "prijs": "2.90",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Inpaichthys kerri",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-rode-minor",
    "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
    "naam": "Rode Minor",
@@ -4565,31 +4590,6 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-keizertetra-blauw",
-   "url": "https://aquariumvissenwinkel.nl/product/keizertetra-blauw",
-   "naam": "Keizertetra Blauw",
-   "categorie": "Tetra's",
-   "beschrijving": "Blauwpaars glanzend met een donkere lengteband; mannetjes hebben iets langere rug- en aarsvinnen. Vreedzaam in een groep van minstens 6, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/keizertetra-blauw.png"
-   ],
-   "prijs": "2.90",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Inpaichthys kerri",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -4702,7 +4702,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
    ],
    "prijs": "8.50",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Mikrogeophagus ramirezi",
     "Herkomst": "Zuid-Amerika",
@@ -4876,7 +4876,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Roodneus-garnaal.jpg"
    ],
    "prijs": "4.95",
-   "voorraad": "InStock",
+   "voorraad": "OutOfStock",
    "eigenschappen": {
     "Latijnse naam": "Caridina gracilirostris",
     "Herkomst": "Azië",
@@ -6142,6 +6142,30 @@
    }
   },
   {
+   "id": "avw-gupman-micariff-yellow",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-micariff-yellow",
+   "naam": "Guppy Man Micariff Yellow",
+   "categorie": "Guppen",
+   "beschrijving": "Knalgeel en goed zichtbaar tussen het groen. Deze guppyman is vreedzaam en makkelijk; houd hem bij andere mannen of met meerdere vrouwtjes, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-micariff-yellow-1.jpeg"
+   ],
+   "prijs": "3.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-bijtje",
    "url": "https://aquariumvissenwinkel.nl/product/bijtje",
    "naam": "Bijtje",
@@ -6308,30 +6332,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-gupman-micariff-yellow",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-micariff-yellow",
-   "naam": "Guppy Man Micariff Yellow",
-   "categorie": "Guppen",
-   "beschrijving": "Knalgeel en goed zichtbaar tussen het groen. Deze guppyman is vreedzaam en makkelijk; houd hem bij andere mannen of met meerdere vrouwtjes, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-micariff-yellow-1.jpeg"
-   ],
-   "prijs": "3.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -6579,6 +6579,30 @@
    }
   },
   {
+   "id": "avw-gupman-red-cobra",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-red-cobra",
+   "naam": "Guppy Man Red Cobra",
+   "categorie": "Guppen",
+   "beschrijving": "Rood-oranje met een slangenhuidtekening tot in de staart. Guppy’s horen niet alleen, dus zet deze man bij soortgenoten in een vreedzaam aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-red-cobra.jpeg"
+   ],
+   "prijs": "2.85",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-endler-pairs",
    "url": "https://aquariumvissenwinkel.nl/product/endler-pairs",
    "naam": "Endler Guppen",
@@ -6701,30 +6725,6 @@
    }
   },
   {
-   "id": "avw-gupman-red-cobra",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-red-cobra",
-   "naam": "Guppy Man Red Cobra",
-   "categorie": "Guppen",
-   "beschrijving": "Rood-oranje met een slangenhuidtekening tot in de staart. Guppy’s horen niet alleen, dus zet deze man bij soortgenoten in een vreedzaam aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-red-cobra.jpeg"
-   ],
-   "prijs": "2.85",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
    "id": "avw-yellow-cherry-garnaal",
    "url": "https://aquariumvissenwinkel.nl/product/yellow-cherry-garnaal",
    "naam": "Yellow Cherry Garnaal",
@@ -6759,6 +6759,30 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_green_cobra.jpg"
    ],
    "prijs": "2.85",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-gupman-german-yellow",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-german-yellow",
+   "naam": "Guppy Man German Yellow",
+   "categorie": "Guppen",
+   "beschrijving": "Klassiek geel van kop tot staart. Zoals elke guppyman zit de German Yellow vrouwtjes graag achterna: houd meerdere vrouwtjes per man of een mannengroep, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-german-yellow.png"
+   ],
+   "prijs": "4.25",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia reticulata",
@@ -6988,30 +7012,6 @@
     "Dieet": "Omnivoor",
     "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-gupman-german-yellow",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-german-yellow",
-   "naam": "Guppy Man German Yellow",
-   "categorie": "Guppen",
-   "beschrijving": "Klassiek geel van kop tot staart. Zoals elke guppyman zit de German Yellow vrouwtjes graag achterna: houd meerdere vrouwtjes per man of een mannengroep, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-german-yellow.png"
-   ],
-   "prijs": "4.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -8241,6 +8241,30 @@
    }
   },
   {
+   "id": "avw-vuurkeel-cichlide",
+   "url": "https://aquariumvissenwinkel.nl/product/vuurkeel-cichlide",
+   "naam": "Vuurkeel Cichlide",
+   "categorie": "Cichliden",
+   "beschrijving": "Bij het imponeren zet de Vuurkeel Cichlide zijn felrode keel op. Een pittige cichlide van zo’n 12 cm voor een ruim aquarium vanaf 150 cm met schuilplekken.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/thorichthys_meeki_02.jpg"
+   ],
+   "prijs": "10.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Thorichthys meeki",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Granulaat",
+    "Waterlaag": "Midden",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-sumatraan-2",
    "url": "https://aquariumvissenwinkel.nl/product/sumatraan-2",
    "naam": "Sumatraan Albino",
@@ -8861,30 +8885,6 @@
    }
   },
   {
-   "id": "avw-vuurkeel-cichlide",
-   "url": "https://aquariumvissenwinkel.nl/product/vuurkeel-cichlide",
-   "naam": "Vuurkeel Cichlide",
-   "categorie": "Cichliden",
-   "beschrijving": "Bij het imponeren zet de Vuurkeel Cichlide zijn felrode keel op. Een pittige cichlide van zo’n 12 cm voor een ruim aquarium vanaf 150 cm met schuilplekken.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/thorichthys_meeki_02.jpg"
-   ],
-   "prijs": "10.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Thorichthys meeki",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Granulaat",
-    "Waterlaag": "Midden",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-rode-zweepstaartmeerval",
    "url": "https://aquariumvissenwinkel.nl/product/rode-zweepstaartmeerval",
    "naam": "Rode Zweepstaartmeerval",
@@ -9209,6 +9209,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-flame",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-flame",
+   "naam": "Guppy Man Flame",
+   "categorie": "Guppen",
+   "beschrijving": "Oranjerode staart die naar de kop toe overloopt in geel, als een vlam. Actieve bovenzwemmer voor een aquarium vanaf 60 cm, die zich tussen soortgenoten het beste houdt.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-flame.jpg"
+   ],
+   "prijs": "4.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-boliviaanse-vlinderbaars",
    "url": "https://aquariumvissenwinkel.nl/product/boliviaanse-vlinderbaars",
    "naam": "Boliviaanse Vlinderbaars",
@@ -9231,6 +9255,30 @@
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter",
     "Groep": "Minstens 2 samen"
+   }
+  },
+  {
+   "id": "avw-olifantvis",
+   "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
+   "naam": "Olifantvis",
+   "categorie": "Overige vissen",
+   "beschrijving": "De Olifantvis heeft een beweeglijke kinaanhangsel waarmee hij de bodem aftast, en oriënteert zich met een zwak elektrisch veld.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
+   ],
+   "prijs": "32.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Gnathonemus petersii",
+    "Herkomst": "Afrika",
+    "Familie": "Mormyridae",
+    "Lengte": "35 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -9470,30 +9518,6 @@
    }
   },
   {
-   "id": "avw-olifantvis",
-   "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
-   "naam": "Olifantvis",
-   "categorie": "Overige vissen",
-   "beschrijving": "De Olifantvis heeft een beweeglijke kinaanhangsel waarmee hij de bodem aftast, en oriënteert zich met een zwak elektrisch veld.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
-   ],
-   "prijs": "32.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Gnathonemus petersii",
-    "Herkomst": "Afrika",
-    "Familie": "Mormyridae",
-    "Lengte": "35 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-zwaarddrager-red-tuxedo",
    "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-red-tuxedo",
    "naam": "Zwaarddrager Red Tuxedo",
@@ -9564,6 +9588,30 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter"
+   }
+  },
+  {
+   "id": "avw-hoogvinkarper-mix-red-leopard",
+   "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-mix-red-leopard",
+   "naam": "Hoogvinkarper Mix Red Leopard",
+   "categorie": "Molly's",
+   "beschrijving": "Rood gevlekt en met een hoge zeilvin: deze zeilvinmolly’s worden als mix geleverd. Houd ze in hard water, met meer vrouwtjes dan mannetjes, in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/poecilia-velifera-red-leopard-sailfin-molly-002.jpg"
+   ],
+   "prijs": "10.05",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia velifera",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "90 cm of groter"
    }
   },
   {
@@ -10491,30 +10539,6 @@
     "Dieet": "Omnivoor",
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-flame",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-flame",
-   "naam": "Guppy Man Flame",
-   "categorie": "Guppen",
-   "beschrijving": "Oranjerode staart die naar de kop toe overloopt in geel, als een vlam. Actieve bovenzwemmer voor een aquarium vanaf 60 cm, die zich tussen soortgenoten het beste houdt.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-flame.jpg"
-   ],
-   "prijs": "4.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -11669,30 +11693,6 @@
    }
   },
   {
-   "id": "avw-hoogvinkarper-mix-red-leopard",
-   "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-mix-red-leopard",
-   "naam": "Hoogvinkarper Mix Red Leopard",
-   "categorie": "Molly's",
-   "beschrijving": "Rood gevlekt en met een hoge zeilvin: deze zeilvinmolly’s worden als mix geleverd. Houd ze in hard water, met meer vrouwtjes dan mannetjes, in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/poecilia-velifera-red-leopard-sailfin-molly-002.jpg"
-   ],
-   "prijs": "10.05",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia velifera",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "90 cm of groter"
-   }
-  },
-  {
    "id": "avw-weeraal",
    "url": "https://aquariumvissenwinkel.nl/product/weeraal",
    "naam": "Weeraal Goud",
@@ -11718,8 +11718,36 @@
   }
  ],
  "gd_opgehaald": "2026-12-18 15:56",
- "avw_opgehaald": "2026-12-18 15:56",
+ "avw_opgehaald": "2026-12-19 11:50",
  "logboek": [
+  {
+   "datum": "2026-12-19 11:50",
+   "vorige": "2026-12-18 15:56",
+   "nieuw": [],
+   "verwijderd": [],
+   "uitverkocht": [
+    {
+     "id": "avw-roodneus-garnaal",
+     "naam": "Roodneus Garnaal",
+     "latijn": "Caridina gracilirostris",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/roodneus-garnaal",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2FRoodneus-garnaal.jpg&w=640&q=75",
+     "prijs": 4.95
+    }
+   ],
+   "terug": [
+    {
+     "id": "avw-antennebaarsje",
+     "naam": "Antennebaarsje",
+     "latijn": "Mikrogeophagus ramirezi",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2Fantennebaarsje.jpeg&w=640&q=75",
+     "prijs": 8.5
+    }
+   ]
+  },
   {
    "datum": "2026-12-15 17:16",
    "vorige": "2026-12-14 23:50",
