@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-19 11:50",
+ "opgehaald": "2026-12-20 11:54",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4867,6 +4867,31 @@
    }
   },
   {
+   "id": "avw-otocinclus-arnoldi",
+   "url": "https://aquariumvissenwinkel.nl/product/otocinclus-arnoldi",
+   "naam": "Otocinclus Arnoldi",
+   "categorie": "Algeneters",
+   "beschrijving": "Kleine, vreedzame harnasmeerval die algen van bladeren, glas en hout graast. Houd minstens zes samen in een rijp, goed beplant aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/otocinclus-arnoldi.png"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Otocinclus arnoldi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "22,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Planten, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-roodneus-garnaal",
    "url": "https://aquariumvissenwinkel.nl/product/roodneus-garnaal",
    "naam": "Roodneus Garnaal",
@@ -5010,31 +5035,6 @@
     "Dieet": "Omnivoor",
     "Waterlaag": "Middenboven",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-otocinclus-arnoldi",
-   "url": "https://aquariumvissenwinkel.nl/product/otocinclus-arnoldi",
-   "naam": "Otocinclus Arnoldi",
-   "categorie": "Algeneters",
-   "beschrijving": "Kleine, vreedzame harnasmeerval die algen van bladeren, glas en hout graast. Houd minstens zes samen in een rijp, goed beplant aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/otocinclus-arnoldi.png"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Otocinclus arnoldi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "22,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Planten, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -9267,7 +9267,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
    ],
    "prijs": "32.50",
-   "voorraad": "InStock",
+   "voorraad": "OutOfStock",
    "eigenschappen": {
     "Latijnse naam": "Gnathonemus petersii",
     "Herkomst": "Afrika",
@@ -11718,8 +11718,26 @@
   }
  ],
  "gd_opgehaald": "2026-12-18 15:56",
- "avw_opgehaald": "2026-12-19 11:50",
+ "avw_opgehaald": "2026-12-20 11:54",
  "logboek": [
+  {
+   "datum": "2026-12-20 11:54",
+   "vorige": "2026-12-19 11:50",
+   "nieuw": [],
+   "verwijderd": [],
+   "uitverkocht": [
+    {
+     "id": "avw-olifantvis",
+     "naam": "Olifantvis",
+     "latijn": "Gnathonemus petersii",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F11%2FZwart-mesvisje-in-beplant-aquarium.png&w=640&q=75",
+     "prijs": 32.5
+    }
+   ],
+   "terug": []
+  },
   {
    "datum": "2026-12-19 11:50",
    "vorige": "2026-12-18 15:56",
