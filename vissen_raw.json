@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-20 22:51",
+ "opgehaald": "2026-12-21 14:07",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4464,6 +4464,31 @@
    }
   },
   {
+   "id": "avw-rode-minor",
+   "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
+   "naam": "Rode Minor",
+   "categorie": "Tetra's",
+   "beschrijving": "Felrood en energiek, met een pittig randje: in een te kleine groep bijt hij aan vinnen. Kies een grote groep met stevige, snelle medebewoners, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Minor.jpg"
+   ],
+   "prijs": "2.30",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus eques",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-gupman-endler-cobra",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-endler-cobra",
    "naam": "Guppy Man Endler Cobra",
@@ -4561,6 +4586,31 @@
    }
   },
   {
+   "id": "avw-roze-tetra",
+   "url": "https://aquariumvissenwinkel.nl/product/roze-tetra",
+   "naam": "Roze Tetra",
+   "categorie": "Tetra's",
+   "beschrijving": "Roze getint, met een witte punt aan de rugvin. Deze zeer vreedzame zalm hoort in een groep en komt het best tot zijn recht in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roze-Tetra.jpg"
+   ],
+   "prijs": "2.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus bentosi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-keizertetra-blauw",
    "url": "https://aquariumvissenwinkel.nl/product/keizertetra-blauw",
    "naam": "Keizertetra Blauw",
@@ -4586,31 +4636,6 @@
    }
   },
   {
-   "id": "avw-rode-minor",
-   "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
-   "naam": "Rode Minor",
-   "categorie": "Tetra's",
-   "beschrijving": "Felrood en energiek, met een pittig randje: in een te kleine groep bijt hij aan vinnen. Kies een grote groep met stevige, snelle medebewoners, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Minor.jpg"
-   ],
-   "prijs": "2.30",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus eques",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-corydoras-panda",
    "url": "https://aquariumvissenwinkel.nl/product/corydoras-panda",
    "naam": "Corydoras Panda",
@@ -4633,31 +4658,6 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-roze-tetra",
-   "url": "https://aquariumvissenwinkel.nl/product/roze-tetra",
-   "naam": "Roze Tetra",
-   "categorie": "Tetra's",
-   "beschrijving": "Roze getint, met een witte punt aan de rugvin. Deze zeer vreedzame zalm hoort in een groep en komt het best tot zijn recht in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roze-Tetra.jpg"
-   ],
-   "prijs": "2.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus bentosi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5669,31 +5669,6 @@
    }
   },
   {
-   "id": "avw-marmerbijlzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/marmerbijlzalm",
-   "naam": "Marmerbijlzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Bijlvormig lijf met een gemarmerd patroon van donkere lijnen. Leeft aan het oppervlak in een groep van minstens 10 en springt, dus afdekken; bak vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/marmer_bijlzalm.jpg"
-   ],
-   "prijs": "5.00",
-   "voorraad": "OutOfStock",
-   "eigenschappen": {
-    "Latijnse naam": "Carnegiella strigata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Gasteropelecidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 10 samen"
-   }
-  },
-  {
    "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
    "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
    "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
@@ -5716,6 +5691,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter"
+   }
+  },
+  {
+   "id": "avw-marmerbijlzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/marmerbijlzalm",
+   "naam": "Marmerbijlzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Bijlvormig lijf met een gemarmerd patroon van donkere lijnen. Leeft aan het oppervlak in een groep van minstens 10 en springt, dus afdekken; bak vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/marmer_bijlzalm.jpg"
+   ],
+   "prijs": "5.00",
+   "voorraad": "OutOfStock",
+   "eigenschappen": {
+    "Latijnse naam": "Carnegiella strigata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Gasteropelecidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 10 samen"
    }
   },
   {
@@ -6793,6 +6793,30 @@
    }
   },
   {
+   "id": "avw-garnaal-crystal-red",
+   "url": "https://aquariumvissenwinkel.nl/product/garnaal-crystal-red",
+   "naam": "Garnaal Crystal Red",
+   "categorie": "Garnalen",
+   "beschrijving": "Rood-witte banden maken de Crystal Red een van de bekendste bijengarnalen. Hij vraagt zacht, stabiel water en past niet bij vissen die garnalen eten; vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neocaridina_sp.cristal_red_a-grade.png"
+   ],
+   "prijs": "10.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Caridina cantonensis",
+    "Herkomst": "Azië",
+    "Familie": "Atyidae",
+    "Lengte": "3 cm",
+    "Temperatuur": "22,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-gupman-green-cobra",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-green-cobra",
    "naam": "Guppy Man Green Cobra",
@@ -7032,30 +7056,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-garnaal-crystal-red",
-   "url": "https://aquariumvissenwinkel.nl/product/garnaal-crystal-red",
-   "naam": "Garnaal Crystal Red",
-   "categorie": "Garnalen",
-   "beschrijving": "Rood-witte banden maken de Crystal Red een van de bekendste bijengarnalen. Hij vraagt zacht, stabiel water en past niet bij vissen die garnalen eten; vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neocaridina_sp.cristal_red_a-grade.png"
-   ],
-   "prijs": "10.10",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Caridina cantonensis",
-    "Herkomst": "Azië",
-    "Familie": "Atyidae",
-    "Lengte": "3 cm",
-    "Temperatuur": "22,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -7644,6 +7644,31 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-meloenbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/meloenbarbeel",
+   "naam": "Meloenbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Vreedzame barbeel uit Zuid-India met donkere dwarsbanden op een rossige tot paarse ondergrond. Houd hem in een groep van minstens acht in een beplante bak.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/meloenbarbeel.png"
+   ],
+   "prijs": "7.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Haludaria fasciata, voorheen Puntius fasciatus",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "7 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Algen",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -10243,31 +10268,6 @@
    }
   },
   {
-   "id": "avw-meloenbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/meloenbarbeel",
-   "naam": "Meloenbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Vreedzame barbeel uit Zuid-India met donkere dwarsbanden op een rossige tot paarse ondergrond. Houd hem in een groep van minstens acht in een beplante bak.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/meloenbarbeel.png"
-   ],
-   "prijs": "7.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Haludaria fasciata, voorheen Puntius fasciatus",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "7 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Algen",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-blue-jack-dempsey",
    "url": "https://aquariumvissenwinkel.nl/product/blue-jack-dempsey",
    "naam": "Blue Jack Dempsey",
@@ -11761,7 +11761,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-20 22:51",
- "avw_opgehaald": "2026-12-20 22:51",
+ "avw_opgehaald": "2026-12-21 14:07",
  "logboek": [
   {
    "datum": "2026-12-20 19:04",
