@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-23 00:35",
+ "opgehaald": "2026-12-23 13:25",
  "gd": [
   {
    "id": "gd-87913619",
@@ -5110,6 +5110,30 @@
    }
   },
   {
+   "id": "avw-diamant-gourami-pair",
+   "url": "https://aquariumvissenwinkel.nl/product/diamant-gourami-pair",
+   "naam": "Diamant Gourami",
+   "categorie": "Labyrintvissen",
+   "beschrijving": "Een parelmoerglans van talloze lichte stippen maakt deze goerami bijzonder. Een van de vreedzaamste goerami’s, voor een beplant aquarium vanaf 90 cm met schuilplekken.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/diamant-gourami-pair.png"
+   ],
+   "prijs": "5.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Trichopodus leerii",
+    "Herkomst": "Azië",
+    "Familie": "Osphronemidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "90 cm of groter"
+   }
+  },
+  {
    "id": "avw-odessabarbeel",
    "url": "https://aquariumvissenwinkel.nl/product/odessabarbeel",
    "naam": "Odessa Barbeel",
@@ -5157,30 +5181,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "100 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-diamant-gourami-pair",
-   "url": "https://aquariumvissenwinkel.nl/product/diamant-gourami-pair",
-   "naam": "Diamant Gourami",
-   "categorie": "Labyrintvissen",
-   "beschrijving": "Een parelmoerglans van talloze lichte stippen maakt deze goerami bijzonder. Een van de vreedzaamste goerami’s, voor een beplant aquarium vanaf 90 cm met schuilplekken.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/diamant-gourami-pair.png"
-   ],
-   "prijs": "5.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Trichopodus leerii",
-    "Herkomst": "Azië",
-    "Familie": "Osphronemidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "90 cm of groter"
    }
   },
   {
@@ -5233,31 +5233,6 @@
    }
   },
   {
-   "id": "avw-zwarte-fantoomzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
-   "naam": "Zwarte Fantoomzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
-   ],
-   "prijs": "3.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus megalopterus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-pauwooggrondel",
    "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
    "naam": "Pauwooggrondel",
@@ -5280,6 +5255,31 @@
     "Waterlaag": "Middenonder",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 2 samen"
+   }
+  },
+  {
+   "id": "avw-zwarte-fantoomzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
+   "naam": "Zwarte Fantoomzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Zilvergrijs met een grote zwarte schoudervlek en donkere vinnen. Deze rustige fantoomzalm voelt zich pas echt thuis in een groep, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Zwarte-fantoomzalm-1.jpg"
+   ],
+   "prijs": "3.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus megalopterus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -7066,6 +7066,30 @@
    }
   },
   {
+   "id": "avw-siamese-kempvis-man-super-delta",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-kempvis-man-super-delta",
+   "naam": "Siamese Kempvis Man Super Delta",
+   "categorie": "Labyrintvissen",
+   "beschrijving": "Een wijd uitwaaierende staart in felle kleuren maakt deze betta meteen herkenbaar. Kempvismannen houd je alleen, nooit twee samen, in een rustige bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Siamese-kempvis-man-super-delta.jpg"
+   ],
+   "prijs": "16.65",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Betta splendens",
+    "Herkomst": "Azië",
+    "Familie": "Osphronemidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-zwaarddrager-green",
    "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-green",
    "naam": "Zwaarddrager Green",
@@ -7261,30 +7285,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-siamese-kempvis-man-super-delta",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-kempvis-man-super-delta",
-   "naam": "Siamese Kempvis Man Super Delta",
-   "categorie": "Labyrintvissen",
-   "beschrijving": "Een wijd uitwaaierende staart in felle kleuren maakt deze betta meteen herkenbaar. Kempvismannen houd je alleen, nooit twee samen, in een rustige bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Siamese-kempvis-man-super-delta.jpg"
-   ],
-   "prijs": "16.65",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Betta splendens",
-    "Herkomst": "Azië",
-    "Familie": "Osphronemidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -9102,6 +9102,30 @@
    }
   },
   {
+   "id": "avw-amerikaanse-mesvis",
+   "url": "https://aquariumvissenwinkel.nl/product/amerikaanse-mesvis",
+   "naam": "Amerikaanse Mesvis",
+   "categorie": "Overige vissen",
+   "beschrijving": "Fluweelzwart met witte ringen op de staart, en hij zwemt net zo makkelijk achteruit als vooruit. Nachtactief en territoriaal: één per aquarium, vanaf 200 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/amerikaanse-mesvis-1.png"
+   ],
+   "prijs": "13.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Apteronotus albifrons",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Apteronotidae",
+    "Lengte": "50 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "200 cm of groter"
+   }
+  },
+  {
    "id": "avw-zwaarddrager-black",
    "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-black",
    "naam": "Zwaarddrager Black",
@@ -9425,30 +9449,6 @@
     "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-amerikaanse-mesvis",
-   "url": "https://aquariumvissenwinkel.nl/product/amerikaanse-mesvis",
-   "naam": "Amerikaanse Mesvis",
-   "categorie": "Overige vissen",
-   "beschrijving": "Fluweelzwart met witte ringen op de staart, en hij zwemt net zo makkelijk achteruit als vooruit. Nachtactief en territoriaal: één per aquarium, vanaf 200 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/amerikaanse-mesvis-1.png"
-   ],
-   "prijs": "13.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Apteronotus albifrons",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Apteronotidae",
-    "Lengte": "50 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "200 cm of groter"
    }
   },
   {
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-23 00:35",
- "avw_opgehaald": "2026-12-23 00:35",
+ "avw_opgehaald": "2026-12-23 13:25",
  "logboek": [
   {
    "datum": "2026-12-23 00:35",
