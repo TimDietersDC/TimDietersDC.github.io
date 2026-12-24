@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-23 19:10",
+ "opgehaald": "2026-12-24 13:34",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4619,6 +4619,30 @@
    }
   },
   {
+   "id": "avw-antennebaarsje",
+   "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
+   "naam": "Antennebaarsje",
+   "categorie": "Dwergcichliden",
+   "beschrijving": "Blauwe glans, een zwarte vlek op de flank en rode ogen: het Antennebaarsje, ook vlinderbaars genoemd, is klein maar kleurrijk. Houd ze als paar in warm, zacht water vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
+   ],
+   "prijs": "8.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Mikrogeophagus ramirezi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "28 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-keizer-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/keizer-tetra",
    "naam": "Keizertetra",
@@ -4690,30 +4714,6 @@
     "Waterlaag": "Middenonder",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-antennebaarsje",
-   "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
-   "naam": "Antennebaarsje",
-   "categorie": "Dwergcichliden",
-   "beschrijving": "Blauwe glans, een zwarte vlek op de flank en rode ogen: het Antennebaarsje, ook vlinderbaars genoemd, is klein maar kleurrijk. Houd ze als paar in warm, zacht water vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
-   ],
-   "prijs": "8.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Mikrogeophagus ramirezi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "28 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5209,6 +5209,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-israel-metallic-blue-neon",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-israel-metallic-blue-neon",
+   "naam": "Guppy Man Israel Metallic Blue Neon",
+   "categorie": "Guppen",
+   "beschrijving": "Een metallic blauwe glans die onder de aquariumverlichting oplicht. Deze guppyman uit Israëlische kweek is vreedzaam en hoort bij soortgenoten, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/guppy-man-israel-metallic-blue-neon.png"
+   ],
+   "prijs": "4.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-platy-rainbow",
    "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
    "naam": "Platy Rainbow",
@@ -5280,30 +5304,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-guppy-man-israel-metallic-blue-neon",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-israel-metallic-blue-neon",
-   "naam": "Guppy Man Israel Metallic Blue Neon",
-   "categorie": "Guppen",
-   "beschrijving": "Een metallic blauwe glans die onder de aquariumverlichting oplicht. Deze guppyman uit Israëlische kweek is vreedzaam en hoort bij soortgenoten, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/guppy-man-israel-metallic-blue-neon.png"
-   ],
-   "prijs": "4.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5455,6 +5455,30 @@
    }
   },
   {
+   "id": "avw-gupman-israel-green-cobra",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-green-cobra",
+   "naam": "Guppy Man Israel Green Cobra",
+   "categorie": "Guppen",
+   "beschrijving": "Uit Israëlische kweek, met een groen slangenhuidpatroon over lijf en staart. Deze guppyman is makkelijk, vreedzaam en voelt zich thuis bij soortgenoten, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-israel-green-cobra-1.png"
+   ],
+   "prijs": "2.85",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
    "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
    "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
@@ -5477,30 +5501,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter"
-   }
-  },
-  {
-   "id": "avw-gupman-israel-green-cobra",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-green-cobra",
-   "naam": "Guppy Man Israel Green Cobra",
-   "categorie": "Guppen",
-   "beschrijving": "Uit Israëlische kweek, met een groen slangenhuidpatroon over lijf en staart. Deze guppyman is makkelijk, vreedzaam en voelt zich thuis bij soortgenoten, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-israel-green-cobra-1.png"
-   ],
-   "prijs": "2.85",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -8751,6 +8751,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-half-black-yellow-delta",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-half-black-yellow-delta",
+   "naam": "Guppy Man Half Black Yellow Delta",
+   "categorie": "Guppen",
+   "beschrijving": "Guppy met een gitzwarte achterhelft en een brede gele deltastaart. Een levendige bovenzwemmer voor een bak vanaf 60 cm, die zich tussen soortgenoten het prettigst voelt.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-half-black-yellow-delta.png"
+   ],
+   "prijs": "3.25",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-maanvis-gold-diamond",
    "url": "https://aquariumvissenwinkel.nl/product/maanvis-gold-diamond",
    "naam": "Maanvis Gold Diamond",
@@ -9231,30 +9255,6 @@
     "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Algen",
     "Waterlaag": "Midden",
     "Aquarium": "100 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-half-black-yellow-delta",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-half-black-yellow-delta",
-   "naam": "Guppy Man Half Black Yellow Delta",
-   "categorie": "Guppen",
-   "beschrijving": "Guppy met een gitzwarte achterhelft en een brede gele deltastaart. Een levendige bovenzwemmer voor een bak vanaf 60 cm, die zich tussen soortgenoten het prettigst voelt.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-half-black-yellow-delta.png"
-   ],
-   "prijs": "3.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-23 19:10",
- "avw_opgehaald": "2026-12-23 19:10",
+ "avw_opgehaald": "2026-12-24 13:34",
  "logboek": [
   {
    "datum": "2026-12-23 00:35",
