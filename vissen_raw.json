@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-24 23:04",
+ "opgehaald": "2026-12-25 13:20",
  "gd": [
   {
    "id": "gd-87913619",
@@ -5086,6 +5086,30 @@
    }
   },
   {
+   "id": "avw-platy-rainbow",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
+   "naam": "Platy Rainbow",
+   "categorie": "Platies",
+   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
+   ],
+   "prijs": "3.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-tandkarper",
    "url": "https://aquariumvissenwinkel.nl/product/tandkarper",
    "naam": "Tandkarper Gardneri",
@@ -5229,30 +5253,6 @@
     "Dieet": "Omnivoor",
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-platy-rainbow",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
-   "naam": "Platy Rainbow",
-   "categorie": "Platies",
-   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
-   ],
-   "prijs": "3.40",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -5676,6 +5676,30 @@
    }
   },
   {
+   "id": "avw-platy-dalmatier",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-dalmatier",
+   "naam": "Platy Dalmatier",
+   "categorie": "Platies",
+   "beschrijving": "Wit met zwarte vlekken, net een dalmatiër. Deze vreedzame platy past goed bij guppen, molly’s en corydoras, in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Xiphophorus-maculatus-dalmatier-Platy-dalmatier.png"
+   ],
+   "prijs": "4.30",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-knor-gourami",
    "url": "https://aquariumvissenwinkel.nl/product/knor-gourami",
    "naam": "Knorgourami",
@@ -5943,30 +5967,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "150 cm of groter"
-   }
-  },
-  {
-   "id": "avw-platy-dalmatier",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-dalmatier",
-   "naam": "Platy Dalmatier",
-   "categorie": "Platies",
-   "beschrijving": "Wit met zwarte vlekken, net een dalmatiër. Deze vreedzame platy past goed bij guppen, molly’s en corydoras, in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Xiphophorus-maculatus-dalmatier-Platy-dalmatier.png"
-   ],
-   "prijs": "4.30",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -6457,6 +6457,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-sunset",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-sunset",
+   "naam": "Guppy Man Sunset",
+   "categorie": "Guppen",
+   "beschrijving": "Lichtgekleurd lijf dat naar achteren toe opbouwt in warm oranje, met een oranje staart. Bovenzwemmer voor een bak vanaf 60 cm die graag soortgenoten om zich heen heeft.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-sunset.png"
+   ],
+   "prijs": "3.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-malawi-cichlide-saulosi",
    "url": "https://aquariumvissenwinkel.nl/product/malawi-cichlide-saulosi",
    "naam": "Malawi Cichlide Saulosi",
@@ -6672,30 +6696,6 @@
     "Dieet": "Omnivoor",
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-sunset",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-sunset",
-   "naam": "Guppy Man Sunset",
-   "categorie": "Guppen",
-   "beschrijving": "Lichtgekleurd lijf dat naar achteren toe opbouwt in warm oranje, met een oranje staart. Bovenzwemmer voor een bak vanaf 60 cm die graag soortgenoten om zich heen heeft.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-sunset.png"
-   ],
-   "prijs": "3.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
    }
   },
@@ -7506,6 +7506,30 @@
    }
   },
   {
+   "id": "avw-gupman-lyretail",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-lyretail",
+   "naam": "Guppy Man Lyretail",
+   "categorie": "Guppen",
+   "beschrijving": "Bij dit guppymannetje lopen de boven- en onderkant van de staart uit in punten, als een lier. Een actieve, vreedzame vis voor een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_israel_lyretail.png"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-sleutelgatcichlide",
    "url": "https://aquariumvissenwinkel.nl/product/sleutelgatcichlide",
    "naam": "Sleutelgatcichlide",
@@ -7675,30 +7699,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-gupman-lyretail",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-lyretail",
-   "naam": "Guppy Man Lyretail",
-   "categorie": "Guppen",
-   "beschrijving": "Bij dit guppymannetje lopen de boven- en onderkant van de staart uit in punten, als een lier. Een actieve, vreedzame vis voor een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_israel_lyretail.png"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -8414,6 +8414,30 @@
    }
   },
   {
+   "id": "avw-guppy-man-koi-tuxedo",
+   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-koi-tuxedo",
+   "naam": "Guppy Man Koi Tuxedo",
+   "categorie": "Guppen",
+   "beschrijving": "Witte voorkant, rode achterkant en een donkere tuxedo-vlek op de flank. Actieve bovenzwemmer voor een aquarium vanaf 60 cm, die het best tot zijn recht komt met soortgenoten.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-koi-tuxedo.jpg"
+   ],
+   "prijs": "4.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-apistogramma-hongsloi-red",
    "url": "https://aquariumvissenwinkel.nl/product/apistogramma-hongsloi-red",
    "naam": "Apistogramma hongsloi red",
@@ -9000,30 +9024,6 @@
     "Voeding": "Algen, Planten, Granulaat, Diepvriesvoer, Rode muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "200 cm of groter"
-   }
-  },
-  {
-   "id": "avw-guppy-man-koi-tuxedo",
-   "url": "https://aquariumvissenwinkel.nl/product/guppy-man-koi-tuxedo",
-   "naam": "Guppy Man Koi Tuxedo",
-   "categorie": "Guppen",
-   "beschrijving": "Witte voorkant, rode achterkant en een donkere tuxedo-vlek op de flank. Actieve bovenzwemmer voor een aquarium vanaf 60 cm, die het best tot zijn recht komt met soortgenoten.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/guppy-man-koi-tuxedo.jpg"
-   ],
-   "prijs": "4.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-24 23:04",
- "avw_opgehaald": "2026-12-24 23:04",
+ "avw_opgehaald": "2026-12-25 13:20",
  "logboek": [
   {
    "datum": "2026-12-23 00:35",
