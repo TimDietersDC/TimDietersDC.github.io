@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-25 13:20",
+ "opgehaald": "2026-12-26 12:45",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4619,6 +4619,31 @@
    }
   },
   {
+   "id": "avw-stervlekzalm",
+   "url": "https://aquariumvissenwinkel.nl/product/stervlekzalm",
+   "naam": "Stervlekzalm",
+   "categorie": "Zalmen",
+   "beschrijving": "Een bijna doorzichtig lijf en een rugvin in geel, zwart en wit maken de Stervlekzalm, ook wel röntgenzalm, herkenbaar. Een vreedzame scholenvis voor een groep, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Stervlekzalm.jpg"
+   ],
+   "prijs": "1.80",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Pristella maxillaris",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-antennebaarsje",
    "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
    "naam": "Antennebaarsje",
@@ -4838,31 +4863,6 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Bodem",
     "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-stervlekzalm",
-   "url": "https://aquariumvissenwinkel.nl/product/stervlekzalm",
-   "naam": "Stervlekzalm",
-   "categorie": "Zalmen",
-   "beschrijving": "Een bijna doorzichtig lijf en een rugvin in geel, zwart en wit maken de Stervlekzalm, ook wel röntgenzalm, herkenbaar. Een vreedzame scholenvis voor een groep, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Stervlekzalm.jpg"
-   ],
-   "prijs": "1.80",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Pristella maxillaris",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
    }
   },
@@ -5504,6 +5504,31 @@
    }
   },
   {
+   "id": "avw-neontetra-blue-eye-gold",
+   "url": "https://aquariumvissenwinkel.nl/product/neontetra-blue-eye-gold",
+   "naam": "Neon Tetra Blue Eye Gold",
+   "categorie": "Tetra's",
+   "beschrijving": "Deze kweekvorm van de neontetra heeft een goudgeel lijf en blauwe ogen. Hij komt het best tot zijn recht in een groep van minstens 8, in een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/blue_eye_gold_neon_tetra_1.jpg"
+   ],
+   "prijs": "2.25",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon innesi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-gupman-mix",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-mix",
    "naam": "Guppy Man Mix",
@@ -5773,31 +5798,6 @@
    }
   },
   {
-   "id": "avw-neontetra-blue-eye-gold",
-   "url": "https://aquariumvissenwinkel.nl/product/neontetra-blue-eye-gold",
-   "naam": "Neon Tetra Blue Eye Gold",
-   "categorie": "Tetra's",
-   "beschrijving": "Deze kweekvorm van de neontetra heeft een goudgeel lijf en blauwe ogen. Hij komt het best tot zijn recht in een groep van minstens 8, in een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/blue_eye_gold_neon_tetra_1.jpg"
-   ],
-   "prijs": "2.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon innesi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-potloodvisje",
    "url": "https://aquariumvissenwinkel.nl/product/potloodvisje",
    "naam": "Nannostomus Beckfordi Rood",
@@ -6045,6 +6045,30 @@
    }
   },
   {
+   "id": "avw-neon-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
+   "naam": "Neon Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
+   ],
+   "prijs": "12.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon innesi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
    "id": "avw-platy-tuxedo",
    "url": "https://aquariumvissenwinkel.nl/product/platy-tuxedo",
    "naam": "Platy Tuxedo",
@@ -6283,30 +6307,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-neon-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
-   "naam": "Neon Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
-   ],
-   "prijs": "12.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon innesi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -6847,6 +6847,30 @@
    }
   },
   {
+   "id": "avw-roodstaart-labeo",
+   "url": "https://aquariumvissenwinkel.nl/product/roodstaart-labeo",
+   "naam": "Roodstaart Labeo",
+   "categorie": "Barbelen",
+   "beschrijving": "Fluweelzwart met een vuurrode staart, dat contrast valt direct op. Hij wordt met de leeftijd territorialer: houd er één, zonder andere bodembewoners, vanaf 100 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roodstaart-Labeo.jpg"
+   ],
+   "prijs": "5.90",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Epalzeorhynchos bicolor",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "100 cm of groter"
+   }
+  },
+  {
    "id": "avw-malawicichlide",
    "url": "https://aquariumvissenwinkel.nl/product/malawicichlide",
    "naam": "Malawi Cichlide Afra",
@@ -6939,30 +6963,6 @@
     "PH-waarde": "6.5 – 7.5",
     "Dieet": "Omnivoor",
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "100 cm of groter"
-   }
-  },
-  {
-   "id": "avw-roodstaart-labeo",
-   "url": "https://aquariumvissenwinkel.nl/product/roodstaart-labeo",
-   "naam": "Roodstaart Labeo",
-   "categorie": "Barbelen",
-   "beschrijving": "Fluweelzwart met een vuurrode staart, dat contrast valt direct op. Hij wordt met de leeftijd territorialer: houd er één, zonder andere bodembewoners, vanaf 100 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Roodstaart-Labeo.jpg"
-   ],
-   "prijs": "5.90",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Epalzeorhynchos bicolor",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "100 cm of groter"
    }
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-24 23:04",
- "avw_opgehaald": "2026-12-25 13:20",
+ "avw_opgehaald": "2026-12-26 12:45",
  "logboek": [
   {
    "datum": "2026-12-23 00:35",
