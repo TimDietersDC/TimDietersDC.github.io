@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-27 00:08",
+ "opgehaald": "2026-12-27 12:52",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4149,6 +4149,30 @@
    }
   },
   {
+   "id": "avw-gupman-israel-mix",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-mix",
+   "naam": "Guppy Man Israel Mix",
+   "categorie": "Guppen",
+   "beschrijving": "Een kleurrijke mix van guppymannen uit Israëlische kweek, elk net iets anders getekend. Met alleen mannen in de bak krijg je geen jongen; geschikt vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_israel_male_mix_2.png"
+   ],
+   "prijs": "3.70",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-luipaard-danio",
    "url": "https://aquariumvissenwinkel.nl/product/luipaard-danio",
    "naam": "Luipaard Danio",
@@ -4171,30 +4195,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-gupman-israel-mix",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-mix",
-   "naam": "Guppy Man Israel Mix",
-   "categorie": "Guppen",
-   "beschrijving": "Een kleurrijke mix van guppymannen uit Israëlische kweek, elk net iets anders getekend. Met alleen mannen in de bak krijg je geen jongen; geschikt vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman_israel_male_mix_2.png"
-   ],
-   "prijs": "3.70",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5282,6 +5282,31 @@
    }
   },
   {
+   "id": "avw-regenboogvis-praecox",
+   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
+   "naam": "Regenboogvis Praecox",
+   "categorie": "Regenboogvissen",
+   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
+   ],
+   "prijs": "6.35",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Melanotaenia praecox",
+    "Herkomst": "Oceanië",
+    "Familie": "Melanotaeniidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "27 °C",
+    "PH-waarde": "6.8 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-zwarte-fantoomzalm",
    "url": "https://aquariumvissenwinkel.nl/product/zwarte-fantoomzalm",
    "naam": "Zwarte Fantoomzalm",
@@ -5354,31 +5379,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-regenboogvis-praecox",
-   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-praecox",
-   "naam": "Regenboogvis Praecox",
-   "categorie": "Regenboogvissen",
-   "beschrijving": "Neonblauwe schubben en bij mannetjes rode vinnen: de Regenboogzalm Praecox is een kleine, zeer vreedzame regenboogvis. Wat schrikachtig, dus het best in een groep, vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-praecox.jpg"
-   ],
-   "prijs": "6.35",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Melanotaenia praecox",
-    "Herkomst": "Oceanië",
-    "Familie": "Melanotaeniidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "27 °C",
-    "PH-waarde": "6.8 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -5970,6 +5970,30 @@
    }
   },
   {
+   "id": "avw-neon-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
+   "naam": "Neon Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
+   ],
+   "prijs": "12.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon innesi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
    "id": "avw-kersenbuikcichlide",
    "url": "https://aquariumvissenwinkel.nl/product/kersenbuikcichlide",
    "naam": "Kersenbuikcichlide",
@@ -6042,30 +6066,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 2 samen"
-   }
-  },
-  {
-   "id": "avw-neon-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
-   "naam": "Neon Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "Een blauwe lichtstreep met rood op de achterste helft: de neontetra is een van de bekendste scholenvissen. Met deze voordeelset heb je meteen een complete groep, voor een aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/neon-tetra-innesi.png"
-   ],
-   "prijs": "12.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon innesi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -7530,6 +7530,30 @@
    }
   },
   {
+   "id": "avw-hypostomus-plecostomus-gold",
+   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus-gold",
+   "naam": "Hypostomus Plecostomus Gold",
+   "categorie": "Algeneters",
+   "beschrijving": "Een goudkleurige pleco die flink doorgroeit, tot 35 cm. Jong nog bescheiden, volwassen woelt hij de bak om; niet met andere harnasmeervallen, vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/hypostomus-plecostomus-gold.jpeg"
+   ],
+   "prijs": "8.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hypostomus plecostomus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "35 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-sleutelgatcichlide",
    "url": "https://aquariumvissenwinkel.nl/product/sleutelgatcichlide",
    "naam": "Sleutelgatcichlide",
@@ -7604,27 +7628,28 @@
    }
   },
   {
-   "id": "avw-hypostomus-plecostomus-gold",
-   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus-gold",
-   "naam": "Hypostomus Plecostomus Gold",
-   "categorie": "Algeneters",
-   "beschrijving": "Een goudkleurige pleco die flink doorgroeit, tot 35 cm. Jong nog bescheiden, volwassen woelt hij de bak om; niet met andere harnasmeervallen, vanaf 120 cm.",
+   "id": "avw-regenboogvis-lacustris",
+   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-lacustris",
+   "naam": "Regenboogvis Lacustris",
+   "categorie": "Regenboogvissen",
+   "beschrijving": "Turquoiseblauw met een glans die meekleurt met het licht: deze regenboogvis komt uit het Kutubumeer. Actief en vreedzaam in een groep, voor hard water in een bak vanaf 100 cm.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/hypostomus-plecostomus-gold.jpeg"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/regenboogvis-lacustris.png"
    ],
-   "prijs": "8.40",
+   "prijs": "7.50",
    "voorraad": "InStock",
    "eigenschappen": {
-    "Latijnse naam": "Hypostomus plecostomus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "35 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
+    "Latijnse naam": "Melanotaenia lacustris",
+    "Herkomst": "Oceanië",
+    "Familie": "Melanotaeniidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "22,5 °C",
+    "PH-waarde": "7.0 – 9.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "100 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -7848,31 +7873,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-regenboogvis-lacustris",
-   "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-lacustris",
-   "naam": "Regenboogvis Lacustris",
-   "categorie": "Regenboogvissen",
-   "beschrijving": "Turquoiseblauw met een glans die meekleurt met het licht: deze regenboogvis komt uit het Kutubumeer. Actief en vreedzaam in een groep, voor hard water in een bak vanaf 100 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/regenboogvis-lacustris.png"
-   ],
-   "prijs": "7.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Melanotaenia lacustris",
-    "Herkomst": "Oceanië",
-    "Familie": "Melanotaeniidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "22,5 °C",
-    "PH-waarde": "7.0 – 9.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "100 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -11718,7 +11718,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-27 00:08",
- "avw_opgehaald": "2026-12-27 00:08",
+ "avw_opgehaald": "2026-12-27 12:52",
  "logboek": [
   {
    "datum": "2026-12-23 00:35",
