@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-27 22:45",
+ "opgehaald": "2026-12-28 15:28",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3877,6 +3877,30 @@
    }
   },
   {
+   "id": "avw-siamese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
+   "naam": "Siamese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Crossocheilus langei",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-vuurneon",
    "url": "https://aquariumvissenwinkel.nl/product/vuurneon",
    "naam": "Vuurneon",
@@ -3902,27 +3926,27 @@
    }
   },
   {
-   "id": "avw-siamese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
-   "naam": "Siamese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "id": "avw-slak-turrita",
+   "url": "https://aquariumvissenwinkel.nl/product/slak-turrita",
+   "naam": "Slak Turrita",
+   "categorie": "Slakken",
+   "beschrijving": "Een gestreept huisje en een ijverige algeneter die gezonde planten laat staan: dat is de Slak Turrita. Leg wel een dekruit op het aquarium, want deze nerietslak kruipt graag naar buiten.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Slak-turrita.jpg"
    ],
-   "prijs": "4.00",
+   "prijs": "3.50",
    "voorraad": "InStock",
    "eigenschappen": {
-    "Latijnse naam": "Crossocheilus langei",
+    "Latijnse naam": "Vittina turrita, voorheen Neritina turrita",
     "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
+    "Familie": "Neritidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "7.2 – 8.2",
     "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
+    "Voeding": "Algen, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -3973,30 +3997,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 12 samen"
-   }
-  },
-  {
-   "id": "avw-slak-turrita",
-   "url": "https://aquariumvissenwinkel.nl/product/slak-turrita",
-   "naam": "Slak Turrita",
-   "categorie": "Slakken",
-   "beschrijving": "Een gestreept huisje en een ijverige algeneter die gezonde planten laat staan: dat is de Slak Turrita. Leg wel een dekruit op het aquarium, want deze nerietslak kruipt graag naar buiten.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Slak-turrita.jpg"
-   ],
-   "prijs": "3.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Vittina turrita, voorheen Neritina turrita",
-    "Herkomst": "Azië",
-    "Familie": "Neritidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "7.2 – 8.2",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -4619,6 +4619,30 @@
    }
   },
   {
+   "id": "avw-antennebaarsje",
+   "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
+   "naam": "Antennebaarsje",
+   "categorie": "Dwergcichliden",
+   "beschrijving": "Blauwe glans, een zwarte vlek op de flank en rode ogen: het Antennebaarsje, ook vlinderbaars genoemd, is klein maar kleurrijk. Houd ze als paar in warm, zacht water vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
+   ],
+   "prijs": "8.50",
+   "voorraad": "OutOfStock",
+   "eigenschappen": {
+    "Latijnse naam": "Mikrogeophagus ramirezi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "28 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-stervlekzalm",
    "url": "https://aquariumvissenwinkel.nl/product/stervlekzalm",
    "naam": "Stervlekzalm",
@@ -4641,30 +4665,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-antennebaarsje",
-   "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
-   "naam": "Antennebaarsje",
-   "categorie": "Dwergcichliden",
-   "beschrijving": "Blauwe glans, een zwarte vlek op de flank en rode ogen: het Antennebaarsje, ook vlinderbaars genoemd, is klein maar kleurrijk. Houd ze als paar in warm, zacht water vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
-   ],
-   "prijs": "8.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Mikrogeophagus ramirezi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "28 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -5257,6 +5257,31 @@
    }
   },
   {
+   "id": "avw-slakkenetende-slak",
+   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
+   "naam": "Slakkenetende Slak",
+   "categorie": "Slakken",
+   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
+   ],
+   "prijs": "4.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Anentome helena",
+    "Herkomst": "Azië",
+    "Familie": "Nassariidae",
+    "Lengte": "2 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Carnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "40 cm of groter",
+    "Groep": "Minstens 3 samen"
+   }
+  },
+  {
    "id": "avw-pauwooggrondel",
    "url": "https://aquariumvissenwinkel.nl/product/pauwooggrondel",
    "naam": "Pauwooggrondel",
@@ -5357,31 +5382,6 @@
    }
   },
   {
-   "id": "avw-tetra-colombia",
-   "url": "https://aquariumvissenwinkel.nl/product/tetra-colombia",
-   "naam": "Tetra Colombia",
-   "categorie": "Zalmen",
-   "beschrijving": "Blauwe glans op het lijf en felrode vinnen maken de Tetra Colombia kleurrijk. Een stevige, vreedzame zalm voor een groep van minstens 8 in een aquarium vanaf 90 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Tetra-colombia.jpg"
-   ],
-   "prijs": "3.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hyphessobrycon columbianus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "90 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-oranje-dwerg-kreeft",
    "url": "https://aquariumvissenwinkel.nl/product/oranje-dwerg-kreeft",
    "naam": "Oranje Dwerg Kreeft",
@@ -5406,28 +5406,53 @@
    }
   },
   {
-   "id": "avw-slakkenetende-slak",
-   "url": "https://aquariumvissenwinkel.nl/product/slakkenetende-slak",
-   "naam": "Slakkenetende Slak",
-   "categorie": "Slakken",
-   "beschrijving": "Geel-bruin gestreepte roofslak uit Zuidoost-Azië die kleine slakken zoals posthoorn- en torenslakken opeet. Schelp circa 2 cm, laat planten met rust.",
+   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
+   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
    "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/slakkenetende-slak.png"
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
    ],
-   "prijs": "4.10",
+   "prijs": "20.00",
    "voorraad": "InStock",
    "eigenschappen": {
-    "Latijnse naam": "Anentome helena",
-    "Herkomst": "Azië",
-    "Familie": "Nassariidae",
-    "Lengte": "2 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Carnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Rode muggenlarven, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "40 cm of groter",
-    "Groep": "Minstens 3 samen"
+    "Latijnse naam": "Paracheirodon axelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
+   "id": "avw-tetra-colombia",
+   "url": "https://aquariumvissenwinkel.nl/product/tetra-colombia",
+   "naam": "Tetra Colombia",
+   "categorie": "Zalmen",
+   "beschrijving": "Blauwe glans op het lijf en felrode vinnen maken de Tetra Colombia kleurrijk. Een stevige, vreedzame zalm voor een groep van minstens 8 in een aquarium vanaf 90 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Tetra-colombia.jpg"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hyphessobrycon columbianus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "90 cm of groter",
+    "Groep": "Minstens 8 samen"
    }
   },
   {
@@ -5476,31 +5501,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
-   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
-   ],
-   "prijs": "20.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon axelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -6310,6 +6310,31 @@
    }
   },
   {
+   "id": "avw-amano-garnaal",
+   "url": "https://aquariumvissenwinkel.nl/product/amano-garnaal",
+   "naam": "Amanogarnaal",
+   "categorie": "Garnalen",
+   "beschrijving": "De Amano garnaal is een doorzichtige garnaal met roodbruine stippels uit Japan en Taiwan, die in het aquarium ijverig algen afgraast.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/amano-garnaal.png"
+   ],
+   "prijs": "5.45",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Caridina multidentata",
+    "Herkomst": "Azië",
+    "Familie": "Atyidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.8 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-platy-blauw",
    "url": "https://aquariumvissenwinkel.nl/product/platy-blauw",
    "naam": "Platy Blauw",
@@ -6746,31 +6771,6 @@
     "Voeding": "Granulaat, Algen, Bodemvuil",
     "Waterlaag": "Bodem",
     "Aquarium": "40 cm of groter",
-    "Groep": "Minstens 5 samen"
-   }
-  },
-  {
-   "id": "avw-amano-garnaal",
-   "url": "https://aquariumvissenwinkel.nl/product/amano-garnaal",
-   "naam": "Amanogarnaal",
-   "categorie": "Garnalen",
-   "beschrijving": "De Amano garnaal is een doorzichtige garnaal met roodbruine stippels uit Japan en Taiwan, die in het aquarium ijverig algen afgraast.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/amano-garnaal.png"
-   ],
-   "prijs": "5.45",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Caridina multidentata",
-    "Herkomst": "Azië",
-    "Familie": "Atyidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.8 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
     "Groep": "Minstens 5 samen"
    }
   },
@@ -8799,6 +8799,31 @@
    }
   },
   {
+   "id": "avw-boliviaanse-vlinderbaars",
+   "url": "https://aquariumvissenwinkel.nl/product/boliviaanse-vlinderbaars",
+   "naam": "Boliviaanse Vlinderbaars",
+   "categorie": "Dwergcichliden",
+   "beschrijving": "De Boliviaanse Vlinderbaars is een vreedzame dwergcichlide uit Bolivia met rood omrande vinnen, die als paar in de zandbodem naar voer zoekt.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/boliviaanse-vlinderbaars.png"
+   ],
+   "prijs": "12.99",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Mikrogeophagus altispinosus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "8 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Granulaat, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "100 cm of groter",
+    "Groep": "Minstens 2 samen"
+   }
+  },
+  {
    "id": "avw-maanvis-gold-diamond",
    "url": "https://aquariumvissenwinkel.nl/product/maanvis-gold-diamond",
    "naam": "Maanvis Gold Diamond",
@@ -9279,31 +9304,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Boven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-boliviaanse-vlinderbaars",
-   "url": "https://aquariumvissenwinkel.nl/product/boliviaanse-vlinderbaars",
-   "naam": "Boliviaanse Vlinderbaars",
-   "categorie": "Dwergcichliden",
-   "beschrijving": "De Boliviaanse Vlinderbaars is een vreedzame dwergcichlide uit Bolivia met rood omrande vinnen, die als paar in de zandbodem naar voer zoekt.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/boliviaanse-vlinderbaars.png"
-   ],
-   "prijs": "12.99",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Mikrogeophagus altispinosus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "8 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Granulaat, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "100 cm of groter",
-    "Groep": "Minstens 2 samen"
    }
   },
   {
@@ -11718,8 +11718,26 @@
   }
  ],
  "gd_opgehaald": "2026-12-27 22:45",
- "avw_opgehaald": "2026-12-27 22:45",
+ "avw_opgehaald": "2026-12-28 15:28",
  "logboek": [
+  {
+   "datum": "2026-12-28 15:28",
+   "vorige": "2026-12-27 22:45",
+   "nieuw": [],
+   "verwijderd": [],
+   "uitverkocht": [
+    {
+     "id": "avw-antennebaarsje",
+     "naam": "Antennebaarsje",
+     "latijn": "Mikrogeophagus ramirezi",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2Fantennebaarsje.jpeg&w=640&q=75",
+     "prijs": 8.5
+    }
+   ],
+   "terug": []
+  },
   {
    "datum": "2026-12-23 00:35",
    "vorige": "2026-12-22 13:46",
