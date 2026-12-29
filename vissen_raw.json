@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29 14:38",
+ "opgehaald": "2026-12-29 19:41",
  "gd": [
   {
    "id": "gd-87913619",
@@ -181,19 +181,6 @@
    "specs_tekst": "",
    "fotos": [
     "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/7b073b76badc63301007b544678deaedce6406ca.jpg"
-   ]
-  },
-  {
-   "id": "gd-86731786",
-   "url": "https://www.gdaquarium.nl/a-86731786/aquariumvissen-voorraad/aulonocara-hansbaenschi-red-flash/",
-   "naam": "Aulonocara hansbaenschi red flash",
-   "foto_groot": "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/0652a1f3ba246e31188f8786298e2a1011b94b33.jpg",
-   "prijs_tekst": "",
-   "lijst_tekst": "Aulonocara ‘Hansbaenschi Red Flash’ / Cichlide Algemene informatie Wetenschappelijke naam: Aulonocara sp. “Hansbaenschi Red Flash” Nederlandse naam: Hansbaenschi Red Flash Cichlide Herkomst: Afrika –…",
-   "beschrijving": "Aulonocara ‘Hansbaenschi Red Flash’ / Cichlide\nAlgemene informatie\nWetenschappelijke naam: Aulonocara sp. “Hansbaenschi Red Flash”\nNederlandse naam: Hansbaenschi Red Flash Cichlide\nHerkomst: Afrika – Malawimeer\nLeefgebied: Zandige en rotsachtige gebieden van het Malawimeer; holen en rotsen bieden schuilplaatsen en territoria\nUiterlijk\nGrootte: 12–15 cm\nKleur en patroon:\nMannelijke exemplaren: felblauw tot turquoise lichaam met intense rode of oranje vinaccenten\nVrouwtjes: beige tot lichtgrijs, onopvallend van kleur\nOgen rood of oranje\nMannelijke kleurintensiteit neemt toe tijdens balts\nKenmerken:\nActieve en sierlijke Malawi-cichlide\nTypisch territoriaal gedrag bij mannetjes\nSociaal dominant in groepen\nGeslachtsverschil:\nMannetjes: felgekleurde vinnen en flanken, groter, intensere kleuren\nVrouwtjes: kleiner, minder kleur, niet dominant\nGedrag\nSemi-agressief, vooral territoriaal bij mannetjes\nGeschikt in een haremopstelling: 1 mannetje met 2–4 vrouwtjes\nZwemt voornamelijk in middelste tot onderste waterlagen\nCombineert alleen met andere Malawi-cichliden van vergelijkbare grootte en temperament\nAquariumomstandigheden\nKenmerk\nAanbevolen waarde\nTemperatuur\n24–28 °C\npH-waarde\n7.8–8.6\nHardheid\n10–20 °dGH\nMinimale aquariumgrootte\n200 liter (voor een paar of harem)\nInrichting:\nZandbodem met rotsformaties en holen\nOpen zwemruimte in het midden\nVermijd scherpe decoratie\nMatige stroming\nVoeding\nOmnivoor:\nSpeciaal Malawi-cichlidenvoer (granulaat)\nDiepvriesvoer zoals artemia, mysis en daphnia\nTip: kleine porties meerdere keren per dag!\nKweek\nMondbroederend in het aquarium\nMannelijk bewaakt territorium; vrouwtje broedt eieren en jongen in de mond\nJongen verlaten de mond na 3–4 weken\nJonge Malawi-cichliden voeren met fijngemalen speciaal voer\nDieren worden door ons niet verzonden en kunnen uitsluitend worden afgehaald.",
-   "specs_tekst": "",
-   "fotos": [
-    "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/0652a1f3ba246e31188f8786298e2a1011b94b33.jpg"
    ]
   },
   {
@@ -11689,9 +11676,29 @@
    }
   }
  ],
- "gd_opgehaald": "2026-12-29 02:12",
- "avw_opgehaald": "2026-12-29 14:38",
+ "gd_opgehaald": "2026-12-29 19:41",
+ "avw_opgehaald": "2026-12-29 19:41",
  "logboek": [
+  {
+   "datum": "2026-12-29 19:41",
+   "vorige": "2026-12-29 14:38",
+   "nieuw": [],
+   "verwijderd": [
+    {
+     "id": "gd-86731786",
+     "naam": "Aulonocara hansbaenschi red flash",
+     "latijn": "Aulonocara sp. “Hansbaenschi Red Flash”",
+     "lk": "aulonocara sp",
+     "winkel": "G&D Aquaria",
+     "url": "https://www.gdaquarium.nl/a-86731786/aquariumvissen-voorraad/aulonocara-hansbaenschi-red-flash/",
+     "thumb": "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/article/0652a1f3ba246e31188f8786298e2a1011b94b33.jpg",
+     "prijs": null
+    }
+   ],
+   "uitverkocht": [],
+   "terug": [],
+   "goedkoper": []
+  },
   {
    "datum": "2026-12-28 22:54",
    "vorige": "2026-12-28 15:28",
