@@ -19,6 +19,11 @@ function geldig(sub) {
     sub.keys.p256dh.length < 200 && sub.keys.auth.length < 100;
 }
 
+// Vis-id's van de verlanglijst, voor meldingen over precies die vissen.
+function verlanglijst(wil) {
+  return Array.isArray(wil) ? wil.filter(x => typeof x === "string" && x.length < 300).slice(0, 300) : [];
+}
+
 export default {
   async fetch(request, env) {
     try {
@@ -61,7 +66,8 @@ async function verwerk(request, env) {
       const bestaand = await env.SUBS.list({limit: 1000});
       if (bestaand.keys.length >= MAX_AANMELDINGEN) return antwoord({fout: "vol"}, 507);
       await env.SUBS.put(await sleutel(body.endpoint),
-        JSON.stringify({endpoint: body.endpoint, keys: {p256dh: body.keys.p256dh, auth: body.keys.auth}}));
+        JSON.stringify({endpoint: body.endpoint, keys: {p256dh: body.keys.p256dh, auth: body.keys.auth},
+          wil: verlanglijst(body.wil)}));
       return antwoord({ok: true}, 201);
     }
 

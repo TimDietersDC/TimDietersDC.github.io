@@ -144,13 +144,15 @@ def verschil(vorig, nu):
     b = {v["id"]: v for v in bouw.normaliseer(nu)}
 
     def mini(v):
-        return {k: v.get(k) for k in ("id", "naam", "latijn", "winkel", "url", "thumb", "prijs")}
+        return {k: v.get(k) for k in ("id", "naam", "latijn", "lk", "winkel", "url", "thumb", "prijs")}
 
     w = {
         "nieuw": [mini(v) for i, v in b.items() if i not in a],
         "verwijderd": [mini(v) for i, v in a.items() if i not in b],
         "uitverkocht": [mini(v) for i, v in b.items() if i in a and a[i]["voorraad"] and not v["voorraad"]],
         "terug": [mini(v) for i, v in b.items() if i in a and not a[i]["voorraad"] and v["voorraad"]],
+        "goedkoper": [{**mini(v), "oud": a[i]["prijs"]} for i, v in b.items()
+                      if i in a and v["prijs"] is not None and a[i]["prijs"] is not None and v["prijs"] < a[i]["prijs"]],
     }
     # Een vis die alleen een ander adres kreeg (zelfde winkel, naam en foto) is niet nieuw of verdwenen.
     zelfde = lambda v: (v["winkel"], v["naam"].lower(), v.get("thumb"))
@@ -167,27 +169,52 @@ def verschil(vorig, nu):
     return {"datum": nu["opgehaald"], "vorige": vorig["opgehaald"], **w}
 
 
+KOPJES = [("nieuw", "Nieuw"), ("terug", "Weer op voorraad"), ("goedkoper", "Goedkoper"),
+          ("uitverkocht", "Net uitverkocht"), ("verwijderd", "Verdwenen")]
+
+
 def meldingstekst(w):
     """Maakt titel en tekst voor een pushmelding uit een wijziging (zie verschil)."""
-    kopjes = [("nieuw", "Nieuw"), ("terug", "Weer op voorraad"), ("uitverkocht", "Net uitverkocht"), ("verwijderd", "Verdwenen")]
-    titel = "Vissenlijst: " + ", ".join(f"{len(w[k])} {t.lower()}" for k, t in kopjes if w[k])
+    titel = "Vissenlijst: " + ", ".join(f"{len(w[k])} {t.lower()}" for k, t in KOPJES if w.get(k))
     regels = []
-    for k, t in kopjes:
-        if w[k]:
+    for k, t in KOPJES:
+        if w.get(k):
             namen = [v["naam"] for v in w[k]]
             regels.append(f"{t}: " + ", ".join(namen[:8]) + (f" en nog {len(namen) - 8}" if len(namen) > 8 else ""))
     return titel, "\n".join(regels)
 
 
-def stuur_melding(w):
+def verlanglijst_tekst(w, wil, vissen):
+    """Persoonlijke melding als er iets gebeurt met een vis van de verlanglijst, anders None.
+
+    Een vis telt ook mee als dezelfde soort (Latijnse naam) bij een van de winkels opduikt.
+    """
+    import bouw
+    wil = set(wil or [])
+    soorten = {v["lk"] for v in vissen if v["id"] in wil and bouw.echte_soort(v["lk"])}
+    regels, namen = [], []
+    for k, t in (("terug", "Weer op voorraad"), ("nieuw", "Nieuw"), ("goedkoper", "Goedkoper")):
+        for v in w.get(k) or []:
+            if v["id"] in wil or v.get("lk") in soorten:
+                prijs = f", nu € {v['prijs']:.2f}".replace(".", ",") if v.get("prijs") is not None else ""
+                regels.append(f"{t}: {v['naam']} ({v['winkel']}{prijs})")
+                namen.append(v["naam"])
+    if not regels:
+        return None
+    titel = f"Van je verlanglijst: {namen[0]}" + (f" en nog {len(namen) - 1}" if len(namen) > 1 else "")
+    rest = meldingstekst(w)[0].removeprefix("Vissenlijst: ")
+    return titel, "\n".join(regels[:8] + ["Alle wijzigingen: " + rest])
+
+
+def stuur_melding(w, vissen):
     """Stuurt na een run met wijzigingen een melding: naar de site-abonnees (webpush) en/of via ntfy."""
     titel, tekst = meldingstekst(w)
-    verstuur(titel, tekst)
+    verstuur(titel, tekst, lambda abonnee: verlanglijst_tekst(w, abonnee.get("wil"), vissen))
 
 
-def verstuur(titel, tekst):
+def verstuur(titel, tekst, persoonlijk=None):
     site = os.environ.get("VISSEN_URL", "https://timdietersdc.github.io/")
-    stuur_webpush(titel, tekst, site)
+    stuur_webpush(titel, tekst, site, persoonlijk)
     onderwerp = os.environ.get("NTFY_TOPIC", "").strip()
     if onderwerp:  # optioneel: ook via de ntfy-app
         try:
@@ -200,7 +227,7 @@ def verstuur(titel, tekst):
             print("ntfy-melding versturen mislukt:", e)
 
 
-def stuur_webpush(titel, tekst, site):
+def stuur_webpush(titel, tekst, site, persoonlijk=None):
     """Pushmelding naar iedereen die op de site 'Meldingen' heeft aangezet.
 
     Nodig: push_config.json (adres van de Cloudflare Worker) en de GitHub-secrets
@@ -231,9 +258,10 @@ def stuur_webpush(titel, tekst, site):
         return
     # Pushdiensten eisen een contactadres van de afzender; dit is het anonieme GitHub-adres.
     contact = os.environ.get("VAPID_CONTACT", "mailto:TimDietersDC@users.noreply.github.com")
-    bericht = json.dumps({"title": titel, "body": tekst, "url": site})
     gelukt, verlopen = 0, []
     for abonnee in abonnees:
+        eigen_titel, eigen_tekst = (persoonlijk and persoonlijk(abonnee)) or (titel, tekst)
+        bericht = json.dumps({"title": eigen_titel, "body": eigen_tekst, "url": site})
         try:
             webpush(subscription_info=abonnee, data=bericht, vapid_private_key=sleutel,
                     vapid_claims={"sub": contact}, ttl=24 * 3600)
@@ -333,7 +361,8 @@ def ophalen(alles=False):
         wijziging = verschil(vorig, data)
         if wijziging:
             data["logboek"] = [wijziging] + data["logboek"][:29]
-            stuur_melding(wijziging)
+            import bouw
+            stuur_melding(wijziging, bouw.normaliseer(vorig) + bouw.normaliseer(data))
     RAW.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Klaar in {time.time() - start:.0f}s: {len(gd)} + {len(avw)} producten -> {RAW.name}")
 

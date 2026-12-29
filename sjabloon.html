@@ -169,6 +169,18 @@ details.groep>summary small{font-weight:600;color:var(--zacht);font-size:13px}
 .prijs{white-space:nowrap;font-weight:700;font-size:16px;color:var(--inkt);font-variant-numeric:tabular-nums}
 .leeg{padding:60px 20px;text-align:center;color:var(--zacht)}
 
+.nieuwlabel{position:absolute;left:8px;bottom:8px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:#157a52;color:#fff}
+.op~.nieuwlabel{bottom:36px}
+.elders{font-size:12px;color:var(--zacht);border-top:1px solid var(--rand);padding-top:7px;margin-top:8px}
+.elders b{color:var(--inkt);font-variant-numeric:tabular-nums}
+.ookbij{margin:16px 0}
+.ookbij h3{font-size:13px;margin:0 0 8px;color:var(--zacht)}
+.ookbij button{font:inherit;color:inherit;display:flex;align-items:center;gap:10px;width:100%;text-align:left;cursor:pointer;background:var(--bg);border:1px solid var(--rand);border-radius:12px;padding:6px 12px 6px 6px;margin-bottom:6px}
+.ookbij button:hover{border-color:var(--accent)}
+.ookbij img{width:56px;height:42px;object-fit:cover;border-radius:8px;flex:none}
+.ookbij button span{flex:1;min-width:0;line-height:1.3}
+.ookbij button b{white-space:nowrap}
+
 /* ---------- verlanglijst / heb ik ---------- */
 .acties{display:inline-flex;gap:6px}
 .foto .acties{position:absolute;right:8px;top:8px}
@@ -280,7 +292,8 @@ dt{color:var(--zacht);display:flex;align-items:center;gap:7px}dd{margin:0}
   .merk{width:26px;height:26px;left:6px;top:6px}.merk img{width:20px;height:20px}
   .merk.ander{left:25px;top:9px;width:19px;height:19px}.merk.ander img{width:14px;height:14px}
   .foto .acties{right:6px;top:6px;gap:5px}
-  .op{left:6px;bottom:6px;font-size:10px}
+  .op,.nieuwlabel{left:6px;bottom:6px;font-size:10px}
+  .op~.nieuwlabel{bottom:30px}
   details.groep>summary{font-size:16px;padding:6px 0 10px}
   /* tabel: alleen de belangrijkste kolommen */
   th:nth-child(3),td:nth-child(3),th:nth-child(4),td:nth-child(4),th:nth-child(5),td:nth-child(5),
@@ -336,6 +349,7 @@ dt{color:var(--zacht);display:flex;align-items:center;gap:7px}dd{margin:0}
       <option value="lengte">Lengte</option>
       <option value="winkel">Winkel</option>
       <option value="soort">Soort</option>
+      <option value="nieuw">Nieuwste eerst</option>
     </select>
     <div class="seg"><button id="richting"></button></div>
     <div class="seg" id="weergave">
@@ -407,7 +421,7 @@ function laadVoorkeur() {
     staat.weergave = v.weergave;
     document.querySelectorAll("#weergave button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v.weergave));
   }
-  if (["latijn", "naam", "prijs", "lengte", "winkel", "soort"].includes(v.sorteer)) staat.sorteer = v.sorteer;
+  if (["latijn", "naam", "prijs", "lengte", "winkel", "soort", "nieuw"].includes(v.sorteer)) staat.sorteer = v.sorteer;
   if (typeof v.af === "boolean") staat.af = v.af;
   if (typeof v.groepeer === "boolean") { staat.groepeer = v.groepeer; $("#groepeer").checked = v.groepeer; }
   (Array.isArray(v.ingeklapt) ? v.ingeklapt : []).forEach(x => ingeklapt.add(String(x)));
@@ -439,6 +453,26 @@ VISSEN.forEach(v => {
   v._wereld = h ? (WERELDDELEN.find(([, re]) => re.test(h)) || ["Overig"])[0] : "";
 });
 
+// ---- nieuw: in de afgelopen twee weken voor het eerst gezien (volgens het logboek)
+const NIEUW_DAGEN = 14;
+const dag = d => Date.parse(String(d).slice(0, 10));
+(DATA.logboek || []).forEach(e => {
+  if (dag(DATA.opgehaald) - dag(e.datum) > NIEUW_DAGEN * 864e5) return;
+  const ids = new Set((e.nieuw || []).map(v => v.id));
+  VISSEN.forEach(v => { if (ids.has(v.id) && !v.sinds) v.sinds = e.datum; });   // logboek: nieuwste eerst
+});
+// zelfde Latijnse naam bij de andere winkel
+const perLatijn = new Map();
+VISSEN.forEach(v => { if (v.beide) (perLatijn.get(v.lk) || perLatijn.set(v.lk, []).get(v.lk)).push(v); });
+const elders = v => v.beide ? (perLatijn.get(v.lk) || []).filter(x => x.winkel !== v.winkel) : [];
+function eldersRegel(v) {
+  const l = elders(v);
+  if (!l.length) return "";
+  const prijzen = l.filter(x => x.prijs != null && x.voorraad).map(x => x.prijs);
+  const winkel = l[0].winkel === "G&D Aquaria" ? "G&amp;D" : "Vissenwinkel";
+  return `<div class="elders">Ook bij ${winkel}${prijzen.length ? ` ${prijzen.length > 1 ? "vanaf " : ""}<b>${euro(Math.min(...prijzen))}</b>` : ""}</div>`;
+}
+
 // ---- verlanglijst / heb ik: bewaard in deze browser
 const mijn = {wil: new Set(), heb: new Set()};
 try {
@@ -461,6 +495,7 @@ function wissel(knop) {
     b.classList.toggle("aan", aan); b.setAttribute("aria-pressed", aan); b.title = LIKE[t][aan ? 2 : 1];
   });
   tellers();
+  if (t === "wil") document.dispatchEvent(new Event("verlanglijst"));
   if (staat.lijst) teken();   // lijst is gefilterd op verlanglijst/heb ik: opnieuw opbouwen
 }
 function tellers() {
@@ -486,12 +521,13 @@ function filter() {
     moet.every(w => tekst(v).includes(w)) && !magNiet.some(w => tekst(v).includes(w)));
 }
 function sorteer(lijst) {
-  const k = staat.sorteer === "latijn" ? "lk" : staat.sorteer, r = staat.af ? -1 : 1;
+  const k = staat.sorteer === "latijn" ? "lk" : staat.sorteer === "nieuw" ? "sinds" : staat.sorteer, r = staat.af ? -1 : 1;
   return lijst.sort((a, b) => {
     const x = a[k], y = b[k];
     const leegX = x == null || x === "", leegY = y == null || y === "";
+    if (leegX && leegY) return a.naam.localeCompare(b.naam, "nl");
     if (leegX || leegY) return leegX - leegY;            // lege waarden altijd onderaan
-    const c = typeof x === "number" ? x - y : String(x).localeCompare(String(y), "nl");
+    const c = typeof x === "number" ? x - y : k === "sinds" ? y.localeCompare(x) : String(x).localeCompare(String(y), "nl");
     return (c || a.winkel.localeCompare(b.winkel) || a.naam.localeCompare(b.naam, "nl")) * r;
   });
 }
@@ -501,9 +537,9 @@ function kaart(v, i) {
     ? `<img class="vis" loading="lazy" referrerpolicy="no-referrer" src="${esc(v.thumb)}" alt="">`
     : `<span class="geen">${ic("photo-off", 26)}geen foto</span>`;
   return `<div role="button" tabindex="0" class="kaart ${kort(v.winkel)}${v.voorraad ? "" : " op-is"}" data-i="${i}">
-    <div class="foto">${foto}<span class="merk" title="${esc(v.winkel)}">${icoon(v.winkel) || esc(kort(v.winkel).toUpperCase())}</span>${v.voorraad ? "" : `<span class="op">${ic("shopping-cart-off", 13)}uitverkocht</span>`}${v.beide ? `<span class="merk ander" title="Ook bij ${esc(ander(v.winkel))}">${icoon(ander(v.winkel)) || "+"}</span>` : ""}${likeKnoppen(v)}</div>
+    <div class="foto">${foto}<span class="merk" title="${esc(v.winkel)}">${icoon(v.winkel) || esc(kort(v.winkel).toUpperCase())}</span>${v.voorraad ? "" : `<span class="op">${ic("shopping-cart-off", 13)}uitverkocht</span>`}${v.beide ? `<span class="merk ander" title="Ook bij ${esc(ander(v.winkel))}">${icoon(ander(v.winkel)) || "+"}</span>` : ""}${v.sinds ? `<span class="nieuwlabel">nieuw</span>` : ""}${likeKnoppen(v)}</div>
     <div class="info"><span class="naam">${esc(v.naam)}</span><span class="lat">${esc(v.latijn)}</span>
-    <div class="regel"><span class="prijs">${euro(v.prijs)}</span><span>${v.lengte ? ic("ruler-2", 15) + v.lengte + " cm" : ""}</span></div></div></div>`;
+    <div class="regel"><span class="prijs">${euro(v.prijs)}</span><span>${v.lengte ? ic("ruler-2", 15) + v.lengte + " cm" : ""}</span></div>${eldersRegel(v)}</div></div>`;
 }
 const KOLOMMEN = [["naam","Naam"],["latijn","Latijnse naam"],["soort","Soort"],["winkel","Winkel"],
                   ["prijs","Prijs","num"],["lengte","Lengte","num"],["temp","Temp."],["ph","pH"],["herkomst","Herkomst"]];
@@ -536,7 +572,8 @@ function teken() {
   $("#chips").scrollLeft = schuif;
 
   zichtbaar = sorteer(basis.filter(v => !staat.soorten.size || staat.soorten.has(v.soort)));
-  if (staat.groepeer) {  // groepen bij elkaar, binnen de groep de gekozen volgorde
+  const groepeer = staat.groepeer && staat.sorteer !== "nieuw";
+  if (groepeer) {  // groepen bij elkaar, binnen de groep de gekozen volgorde
     const rang = Object.fromEntries(namen.map((s, i) => [s, i]));
     zichtbaar = zichtbaar.map((v, i) => [v, i]).sort((a, b) => rang[a[0].soort] - rang[b[0].soort] || a[1] - b[1]).map(x => x[0]);
   }
@@ -546,7 +583,7 @@ function teken() {
   $("#teller").innerHTML = `<b>${zichtbaar.length} vissen</b>
     <span class="legenda"><i class="gd"></i>${gd} bij G&amp;D Aquaria</span>
     <span class="legenda"><i class="avw"></i>${zichtbaar.length - gd} bij Aquariumvissenwinkel</span>
-    ${staat.groepeer && !actief && zichtbaar.length ? `<span class="groepknoppen">
+    ${groepeer && !actief && zichtbaar.length ? `<span class="groepknoppen">
       <button class="knopje klein" data-groepen="dicht">${ic("chevrons-up", 15)}Alles inklappen</button>
       <button class="knopje klein" data-groepen="open">${ic("chevrons-down", 15)}Alles uitklappen</button></span>` : ""}`;
 
@@ -557,7 +594,7 @@ function teken() {
   if (!zichtbaar.length) html = `<p class="leeg">${staat.lijst && !mijn[staat.lijst].size
     ? (staat.lijst === "wil" ? "Je verlanglijst is nog leeg. Klik op het hartje bij een vis om hem toe te voegen." : "Je hebt nog geen vissen aangevinkt. Klik op het vinkje bij een vis die je hebt.")
     : "Geen vissen gevonden met deze filters."}</p>`;
-  else if (staat.groepeer) {
+  else if (groepeer) {
     const groepen = new Map();
     metIndex.forEach(r => (groepen.get(r[0].soort) || groepen.set(r[0].soort, []).get(r[0].soort)).push(r));
     html = [...groepen].map(([s, rijen]) =>
@@ -586,6 +623,8 @@ function toon(i, lijst) {
       ${v.titel ? `<div class="sub" style="font-size:13px">${esc(v.titel)}</div>` : ""}
       <dl>${rijen.map(([a, b, i]) => `<dt>${ic(i, 16)}${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
       <div class="mijn">${likeKnoppen(v, true)}</div>
+      ${elders(v).length ? `<div class="ookbij"><h3>Dezelfde soort bij ${esc(ander(v.winkel))}</h3>${elders(v).slice(0, 5).map(x =>
+        `<button data-ander="${esc(x.id)}">${x.thumb ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.thumb)}" alt="">` : ""}<span>${esc(x.naam)}${x.voorraad ? "" : " (uitverkocht)"}</span><b>${euro(x.prijs) || "geen prijs online"}</b></button>`).join("")}${elders(v).length > 5 ? `<small>en nog ${elders(v).length - 5}; zoek op de Latijnse naam om alles te zien</small>` : ""}</div>` : ""}
       <p><a class="knop ${kort(v.winkel)}" href="${esc(v.url)}" target="_blank" rel="noopener">${icoon(v.winkel)}Bekijk bij ${esc(v.winkel)}${ic("external-link", 16)}</a></p>
       ${v.tekst ? `<div class="besch">${esc(v.tekst)}</div>` : ""}</div></div>
     <button class="sluit" aria-label="Sluiten">${ic("x", 20)}</button>
@@ -595,6 +634,11 @@ function toon(i, lijst) {
 $("#dlg").addEventListener("click", e => {
   const lk = e.target.closest("[data-like]");
   if (lk) return wissel(lk);
+  const ga = e.target.closest("[data-ander]");
+  if (ga) {   // naar dezelfde vis bij de andere winkel
+    const x = VISSEN.find(f => f.id === ga.dataset.ander);
+    return x && toon(0, [x, dlgLijst[open]]);
+  }
   if (e.target.matches(".sluit") || e.target === $("#dlg")) $("#dlg").close();
   else if (e.target.matches(".vorige")) toon(open - 1);
   else if (e.target.matches(".volgende")) toon(open + 1);
@@ -710,8 +754,24 @@ const PUSH = /*PUSH*/null || {};
     {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(data)});
   const sleutel = Uint8Array.from(atob(PUSH.vapid.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
 
+  // De Worker bewaart bij de aanmelding je verlanglijst; alleen sturen als die veranderd is.
+  const SYNC = "vissenlijst.gesynct";
+  const gegevens = sub => ({...sub.toJSON(), wil: [...mijn.wil].slice(0, 300)});
+  const onthoud = d => { try { localStorage.setItem(SYNC, JSON.stringify(d.wil)); } catch (e) {} };
+  async function werkBij() {
+    const s = await aanmelding();
+    if (!s) return;
+    const d = gegevens(s);
+    let vorige = null;
+    try { vorige = localStorage.getItem(SYNC); } catch (e) {}
+    if (vorige === JSON.stringify(d.wil)) return;
+    if ((await naarWorker("/subscribe", d)).ok) onthoud(d);
+  }
+  let wacht;
+  document.addEventListener("verlanglijst", () => { clearTimeout(wacht); wacht = setTimeout(() => kan && werkBij().catch(() => {}), 2000); });
+
   knop.hidden = false; teken(false);
-  if (kan) aanmelding().then(s => teken(!!s)).catch(() => {});
+  if (kan) aanmelding().then(s => { teken(!!s); return werkBij(); }).catch(() => {});
   knop.addEventListener("click", async () => {
     if (!kan) {
       return zeg(iOS
@@ -724,6 +784,7 @@ const PUSH = /*PUSH*/null || {};
       if (bestaand) {   // uitzetten
         await naarWorker("/unsubscribe", {endpoint: bestaand.endpoint}).catch(() => {});
         await bestaand.unsubscribe();
+        try { localStorage.removeItem(SYNC); } catch (e) {}
         teken(false); zeg("Meldingen staan uit.");
       } else {          // aanzetten: hier vraagt de browser om toestemming
         if (await Notification.requestPermission() !== "granted")
@@ -731,9 +792,11 @@ const PUSH = /*PUSH*/null || {};
         await navigator.serviceWorker.register("sw.js");
         const reg = await navigator.serviceWorker.ready;
         const nieuw = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: sleutel});
-        const r = await naarWorker("/subscribe", nieuw.toJSON());
+        const d = gegevens(nieuw);
+        const r = await naarWorker("/subscribe", d);
         if (!r.ok) { await nieuw.unsubscribe(); throw new Error("aanmelden mislukt (" + r.status + ")"); }
-        teken(true); zeg("Meldingen staan aan. Je krijgt een bericht zodra het aanbod verandert.");
+        onthoud(d);
+        teken(true); zeg("Meldingen staan aan. Je krijgt een bericht zodra het aanbod verandert, en apart als het om je verlanglijst gaat.");
       }
     } catch (e) {
       zeg("Dat lukte niet: " + e.message);
@@ -745,7 +808,8 @@ const PUSH = /*PUSH*/null || {};
 
 // ---- wijzigingen sinds de vorige keer ophalen
 const KOPJES = [["nieuw", "Nieuw", "#1c9c66", "sparkles", "nieuw"], ["terug", "Weer op voorraad", "#1c8fa6", "circle-check", "terug"],
-                ["uitverkocht", "Net uitverkocht", "#d9732e", "shopping-cart-off", "uitverkocht"], ["verwijderd", "Verdwenen uit het aanbod", "#c0392b", "circle-minus", "verdwenen"]];
+                ["uitverkocht", "Net uitverkocht", "#d9732e", "shopping-cart-off", "uitverkocht"], ["verwijderd", "Verdwenen uit het aanbod", "#c0392b", "circle-minus", "verdwenen"],
+                ["goedkoper", "Goedkoper geworden", "#7048e8", "tag", "goedkoper"]];
 // "2026-11-26 14:59" -> "26 nov, 14:59"
 const mooi = d => {
   const m = /^(\d{4})-(\d\d)-(\d\d)(?: (\d\d:\d\d))?/.exec(d || "");
@@ -756,7 +820,7 @@ function logRegel(e) {
   return KOPJES.filter(([k]) => e[k] && e[k].length).map(([k, titel, kleur, icoontje]) =>
     `<h3><span style="color:${kleur};display:inline-flex">${ic(icoontje, 17)}</span>${titel} (${e[k].length})</h3><div class="strook">` +
     e[k].map(v => {
-      const binnen = `${v.thumb ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(v.thumb)}" alt="">` : ""}<span>${esc(v.naam)}</span><small>${esc(v.winkel)}${v.prijs != null ? " · " + euro(v.prijs) : ""}</small>`;
+      const binnen = `${v.thumb ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(v.thumb)}" alt="">` : ""}<span>${esc(v.naam)}</span><small>${esc(v.winkel)}${v.prijs != null ? " · " + euro(v.prijs) : ""}${v.oud != null ? ` <s>${euro(v.oud)}</s>` : ""}</small>`;
       return k === "verwijderd"
         ? `<a class="mini weg ${kort(v.winkel)}" href="${esc(v.url)}" target="_blank" rel="noopener" title="Staat niet meer in de lijst">${binnen}</a>`
         : `<button class="mini ${kort(v.winkel)}" data-id="${esc(v.id)}">${binnen}</button>`;
