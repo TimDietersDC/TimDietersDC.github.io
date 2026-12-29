@@ -1,0 +1,37 @@
+name: Melding na eigen update
+
+# ververs.bat draait op de pc en heeft de verzendsleutels niet. Zodra hij nieuwe gegevens pusht,
+# vergelijkt GitHub ze met de vorige stand en verstuurt de melding. De dagelijkse run pusht met
+# het GITHUB_TOKEN en start deze workflow daarom niet, dus er komen geen dubbele meldingen.
+on:
+  push:
+    branches: [main]
+    paths: [vissen_raw.json]
+
+permissions:
+  contents: read
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Europe/Amsterdam
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+      PUSH_ADMIN_TOKEN: ${{ secrets.PUSH_ADMIN_TOKEN }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pakket voor pushmeldingen
+        run: pip install --quiet pywebpush
+      - name: Vorige gegevens ophalen
+        env:
+          VORIGE: ${{ github.event.before }}   # de stand van main voor deze push
+        run: |
+          git fetch --quiet --depth=1 origin "$VORIGE"
+          git show "$VORIGE:vissen_raw.json" > "$RUNNER_TEMP/vorige.json"
+      - name: Melding sturen
+        run: python scrape.py --meld-sinds "$RUNNER_TEMP/vorige.json"

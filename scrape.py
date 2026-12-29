@@ -4,6 +4,7 @@ Gebruik:
     python scrape.py            # verversen: prijzen/voorraad + alleen nieuwe G&D-vissen (~1-2 min)
     python scrape.py --alles    # ook alle G&D-beschrijvingen opnieuw ophalen (traag, 15+ min)
     python scrape.py --testmelding   # alleen een proefmelding sturen
+    python scrape.py --meld-sinds oud.json   # alleen melden wat er sinds oud.json veranderd is
     python scrape.py --bouw     # alleen vissen.html opnieuw bouwen uit vissen_raw.json
 """
 import html
@@ -212,6 +213,20 @@ def stuur_melding(w, vissen):
     verstuur(titel, tekst, lambda abonnee: verlanglijst_tekst(w, abonnee.get("wil"), vissen))
 
 
+def meld_sinds(oud_bestand):
+    """Meldt wat er veranderd is sinds een eerdere vissen_raw.json, zonder iets op te halen.
+
+    Voor updates vanaf de pc (ververs.bat): die heeft de verzendsleutels niet, dus stuurt GitHub
+    de melding na de push (zie .github/workflows/melding-na-push.yml).
+    """
+    import bouw
+    vorig = json.loads(Path(oud_bestand).read_text(encoding="utf-8"))
+    nu = json.loads(RAW.read_text(encoding="utf-8"))
+    wijziging = verschil(vorig, nu)
+    if wijziging:
+        stuur_melding(wijziging, bouw.normaliseer(vorig) + bouw.normaliseer(nu))
+
+
 def verstuur(titel, tekst, persoonlijk=None):
     site = os.environ.get("VISSEN_URL", "https://timdietersdc.github.io/")
     stuur_webpush(titel, tekst, site, persoonlijk)
@@ -370,6 +385,9 @@ def ophalen(alles=False):
 if __name__ == "__main__":
     if "--testmelding" in sys.argv:  # alleen een proefmelding sturen, niets ophalen
         verstuur("Vissenlijst: testmelding", "Meldingen werken. Je krijgt bericht als het aanbod verandert.")
+        sys.exit()
+    if "--meld-sinds" in sys.argv:  # niets ophalen en niets bouwen, alleen melden
+        meld_sinds(sys.argv[sys.argv.index("--meld-sinds") + 1])
         sys.exit()
     if "--bouw" not in sys.argv:
         ophalen(alles="--alles" in sys.argv)
