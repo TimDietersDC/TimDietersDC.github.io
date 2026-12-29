@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29 02:12",
+ "opgehaald": "2026-12-29 14:38",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3824,6 +3824,30 @@
    }
   },
   {
+   "id": "avw-siamese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
+   "naam": "Siamese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Crossocheilus langei",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-koperzalm",
    "url": "https://aquariumvissenwinkel.nl/product/koperzalm",
    "naam": "Koperzalm",
@@ -3846,30 +3870,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-siamese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
-   "naam": "Siamese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Crossocheilus langei",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -5058,6 +5058,30 @@
    }
   },
   {
+   "id": "avw-diamant-gourami-pair",
+   "url": "https://aquariumvissenwinkel.nl/product/diamant-gourami-pair",
+   "naam": "Diamant Gourami",
+   "categorie": "Labyrintvissen",
+   "beschrijving": "Een parelmoerglans van talloze lichte stippen maakt deze goerami bijzonder. Een van de vreedzaamste goerami’s, voor een beplant aquarium vanaf 90 cm met schuilplekken.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/diamant-gourami-pair.png"
+   ],
+   "prijs": "5.60",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Trichopodus leerii",
+    "Herkomst": "Azië",
+    "Familie": "Osphronemidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "90 cm of groter"
+   }
+  },
+  {
    "id": "avw-platy-rainbow",
    "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
    "naam": "Platy Rainbow",
@@ -5103,30 +5127,6 @@
     "Voeding": "Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-diamant-gourami-pair",
-   "url": "https://aquariumvissenwinkel.nl/product/diamant-gourami-pair",
-   "naam": "Diamant Gourami",
-   "categorie": "Labyrintvissen",
-   "beschrijving": "Een parelmoerglans van talloze lichte stippen maakt deze goerami bijzonder. Een van de vreedzaamste goerami’s, voor een beplant aquarium vanaf 90 cm met schuilplekken.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/diamant-gourami-pair.png"
-   ],
-   "prijs": "5.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Trichopodus leerii",
-    "Herkomst": "Azië",
-    "Familie": "Osphronemidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "90 cm of groter"
    }
   },
   {
@@ -5722,6 +5722,31 @@
    }
   },
   {
+   "id": "avw-clown-botia",
+   "url": "https://aquariumvissenwinkel.nl/product/clown-botia",
+   "naam": "Clownbotia",
+   "categorie": "Botia's",
+   "beschrijving": "Clownbotia’s vallen op met hun oranje lijf en drie brede zwarte banden. Ze worden groot en leven in een groep van minstens 5, in een aquarium vanaf 180 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Clown-Botia.png"
+   ],
+   "prijs": "23.45",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Chromobotia macracanthus",
+    "Herkomst": "Azië",
+    "Familie": "Botiidae",
+    "Lengte": "35 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "5.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "180 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-goud-gourami",
    "url": "https://aquariumvissenwinkel.nl/product/goud-gourami",
    "naam": "Goud Gourami",
@@ -5890,31 +5915,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-clown-botia",
-   "url": "https://aquariumvissenwinkel.nl/product/clown-botia",
-   "naam": "Clownbotia",
-   "categorie": "Botia's",
-   "beschrijving": "Clownbotia’s vallen op met hun oranje lijf en drie brede zwarte banden. Ze worden groot en leven in een groep van minstens 5, in een aquarium vanaf 180 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Clown-Botia.png"
-   ],
-   "prijs": "23.45",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Chromobotia macracanthus",
-    "Herkomst": "Azië",
-    "Familie": "Botiidae",
-    "Lengte": "35 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "5.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "180 cm of groter",
-    "Groep": "Minstens 5 samen"
    }
   },
   {
@@ -7992,6 +7992,31 @@
     "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat",
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter"
+   }
+  },
+  {
+   "id": "avw-purperkopbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/purperkopbarbeel",
+   "naam": "Purperkopbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Vreedzame scholenvis uit Sri Lanka met donkere dwarsbanden; mannetjes krijgen een purperrode kop. Houd minstens zes stuks in een bak van 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/purperkopbarbeel.png"
+   ],
+   "prijs": "7.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Pethia nigrofasciata, voorheen Puntius nigrofasciatus",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "5.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven, Algen",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -10148,31 +10173,6 @@
    }
   },
   {
-   "id": "avw-purperkopbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/purperkopbarbeel",
-   "naam": "Purperkopbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Vreedzame scholenvis uit Sri Lanka met donkere dwarsbanden; mannetjes krijgen een purperrode kop. Houd minstens zes stuks in een bak van 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/purperkopbarbeel.png"
-   ],
-   "prijs": "7.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Pethia nigrofasciata, voorheen Puntius nigrofasciatus",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "5.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Levend voer, Diepvriesvoer, Granulaat, Rode muggenlarven, Algen",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-papagaai-cichlide-platinum",
    "url": "https://aquariumvissenwinkel.nl/product/papagaai-cichlide-platinum",
    "naam": "Papagaai Cichlide Platinum",
@@ -11690,7 +11690,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-29 02:12",
- "avw_opgehaald": "2026-12-29 02:12",
+ "avw_opgehaald": "2026-12-29 14:38",
  "logboek": [
   {
    "datum": "2026-12-28 22:54",
