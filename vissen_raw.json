@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29 19:41",
+ "opgehaald": "2026-12-30 13:55",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3811,30 +3811,6 @@
    }
   },
   {
-   "id": "avw-siamese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
-   "naam": "Siamese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Crossocheilus langei",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-koperzalm",
    "url": "https://aquariumvissenwinkel.nl/product/koperzalm",
    "naam": "Koperzalm",
@@ -3857,6 +3833,30 @@
     "Waterlaag": "Midden",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-siamese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
+   "naam": "Siamese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Crossocheilus langei",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -4182,6 +4182,31 @@
    }
   },
   {
+   "id": "avw-otocinclus",
+   "url": "https://aquariumvissenwinkel.nl/product/otocinclus",
+   "naam": "Otocinclus",
+   "categorie": "Algeneters",
+   "beschrijving": "Deze kleine zuigmeerval, bekend als Otocinclus, graast algen van ruiten, stenen en bladeren. Houd een groep van minstens 5 in een ingedraaid aquarium vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/otocinclus_affinis.png"
+   ],
+   "prijs": "6.69",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Otocinclus affinis",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "3.5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Granulaat, Planten",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-borstel-harnasmeerval-goud",
    "url": "https://aquariumvissenwinkel.nl/product/borstel-harnasmeerval-goud",
    "naam": "Borstel Harnasmeerval Goud",
@@ -4227,31 +4252,6 @@
     "Voeding": "Algen, Bodemvuil, Granulaat",
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-otocinclus",
-   "url": "https://aquariumvissenwinkel.nl/product/otocinclus",
-   "naam": "Otocinclus",
-   "categorie": "Algeneters",
-   "beschrijving": "Deze kleine zuigmeerval, bekend als Otocinclus, graast algen van ruiten, stenen en bladeren. Houd een groep van minstens 5 in een ingedraaid aquarium vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/otocinclus_affinis.png"
-   ],
-   "prijs": "6.69",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Otocinclus affinis",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "3.5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Granulaat, Planten",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 5 samen"
    }
   },
   {
@@ -4305,6 +4305,31 @@
    }
   },
   {
+   "id": "avw-dwergrasbora",
+   "url": "https://aquariumvissenwinkel.nl/product/dwergrasbora",
+   "naam": "Dwergrasbora",
+   "categorie": "Rasbora",
+   "beschrijving": "Een van de kleinste rasbora’s: roodoranje met een paar donkere vlekjes. Schuw, dus houd er minstens 8 samen in een rustige, beplante bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/58a.jpg"
+   ],
+   "prijs": "2.20",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Boraras maculatus",
+    "Herkomst": "Azië",
+    "Familie": "Danionidae",
+    "Lengte": "2.5 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-diamant-neon-tetra",
    "url": "https://aquariumvissenwinkel.nl/product/diamant-neon-tetra",
    "naam": "Diamant Neon Tetra",
@@ -4331,31 +4356,6 @@
    }
   },
   {
-   "id": "avw-dwergrasbora",
-   "url": "https://aquariumvissenwinkel.nl/product/dwergrasbora",
-   "naam": "Dwergrasbora",
-   "categorie": "Rasbora",
-   "beschrijving": "Een van de kleinste rasbora’s: roodoranje met een paar donkere vlekjes. Schuw, dus houd er minstens 8 samen in een rustige, beplante bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/58a.jpg"
-   ],
-   "prijs": "2.20",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Boraras maculatus",
-    "Herkomst": "Azië",
-    "Familie": "Danionidae",
-    "Lengte": "2.5 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-prachtvin-algeneter",
    "url": "https://aquariumvissenwinkel.nl/product/prachtvin-algeneter",
    "naam": "Prachtvin Algeneter",
@@ -4377,6 +4377,32 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenonder",
     "Aquarium": "120 cm of groter"
+   }
+  },
+  {
+   "id": "avw-corydoras-panda",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-panda",
+   "naam": "Corydoras Panda",
+   "categorie": "Corydoras",
+   "beschrijving": "Zwarte vlekken rond de ogen en op de staartwortel, net een panda. Dit vreedzame bodemvisje scharrelt het liefst met minstens 6 soortgenoten, in een bak vanaf 80 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/ChatGPT-Image-15-jan-2026-09_31_57.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/Corydora-panda-groep.png"
+   ],
+   "prijs": "8.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hoplisoma panda, voorheen Corydoras panda",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "23,5 °C",
+    "PH-waarde": "6.5 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "80 cm of groter",
+    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -4499,32 +4525,6 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 8 samen"
-   }
-  },
-  {
-   "id": "avw-corydoras-panda",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-panda",
-   "naam": "Corydoras Panda",
-   "categorie": "Corydoras",
-   "beschrijving": "Zwarte vlekken rond de ogen en op de staartwortel, net een panda. Dit vreedzame bodemvisje scharrelt het liefst met minstens 6 soortgenoten, in een bak vanaf 80 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/ChatGPT-Image-15-jan-2026-09_31_57.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/01/Corydora-panda-groep.png"
-   ],
-   "prijs": "8.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hoplisoma panda, voorheen Corydoras panda",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "23,5 °C",
-    "PH-waarde": "6.5 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "80 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -6952,6 +6952,30 @@
    }
   },
   {
+   "id": "avw-apistogramma-cacatuoides",
+   "url": "https://aquariumvissenwinkel.nl/product/apistogramma-cacatuoides",
+   "naam": "Apistogramma Cacatuoides",
+   "categorie": "Dwergcichliden",
+   "beschrijving": "Dwergcichlide met lange vinnen, ook wel kakadu-dwergcichlide genoemd. Mannen worden 7,5 cm, vrouwen 5 cm. Past met één koppel in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/apistogramma-cacatuoides.png"
+   ],
+   "prijs": "6.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Apistogramma cacatuoides",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "7.5 cm",
+    "Temperatuur": "26 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Carnivoor",
+    "Voeding": "Diepvriesvoer, Levend voer, Granulaat, Rode muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-vedervin-meerval",
    "url": "https://aquariumvissenwinkel.nl/product/vedervin-meerval",
    "naam": "Vedervin Meerval",
@@ -7268,30 +7292,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-apistogramma-cacatuoides",
-   "url": "https://aquariumvissenwinkel.nl/product/apistogramma-cacatuoides",
-   "naam": "Apistogramma Cacatuoides",
-   "categorie": "Dwergcichliden",
-   "beschrijving": "Dwergcichlide met lange vinnen, ook wel kakadu-dwergcichlide genoemd. Mannen worden 7,5 cm, vrouwen 5 cm. Past met één koppel in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/apistogramma-cacatuoides.png"
-   ],
-   "prijs": "6.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Apistogramma cacatuoides",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "7.5 cm",
-    "Temperatuur": "26 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Carnivoor",
-    "Voeding": "Diepvriesvoer, Levend voer, Granulaat, Rode muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -7686,6 +7686,30 @@
    }
   },
   {
+   "id": "avw-platy-mix-hifin",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-mix-hifin",
+   "naam": "Platy Mix Hifin",
+   "categorie": "Platies",
+   "beschrijving": "Platy’s in gemengde kleuren met een opvallend hoge rugvin. Vreedzaam en makkelijk te houden; zet meer vrouwtjes dan mannetjes in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Platy-mix-hifin.png"
+   ],
+   "prijs": "4.65",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-dwerggourami-cobalt-blue",
    "url": "https://aquariumvissenwinkel.nl/product/dwerggourami-cobalt-blue",
    "naam": "Dwerg Gourami Cobalt Blue",
@@ -7832,6 +7856,30 @@
     "Waterlaag": "Midden",
     "Aquarium": "90 cm of groter",
     "Groep": "Minstens 8 samen"
+   }
+  },
+  {
+   "id": "avw-platy-variatus-mixed",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-variatus-mixed",
+   "naam": "Platy Variatus Mixed",
+   "categorie": "Platies",
+   "beschrijving": "Een kleurige mix van variatus-platy’s, vreedzaam en makkelijk te houden. Reken wel op nakomelingen in een beplant aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-wagtail-1.jpg"
+   ],
+   "prijs": "5.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus variatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -8029,30 +8077,6 @@
     "Waterlaag": "Middenonder",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
-   }
-  },
-  {
-   "id": "avw-platy-variatus-mixed",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-variatus-mixed",
-   "naam": "Platy Variatus Mixed",
-   "categorie": "Platies",
-   "beschrijving": "Een kleurige mix van variatus-platy’s, vreedzaam en makkelijk te houden. Reken wel op nakomelingen in een beplant aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/06/Platy-wagtail-1.jpg"
-   ],
-   "prijs": "5.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus variatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter"
    }
   },
   {
@@ -8455,30 +8479,6 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Platy-panda.png"
    ],
    "prijs": "7.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-platy-mix-hifin",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-mix-hifin",
-   "naam": "Platy Mix Hifin",
-   "categorie": "Platies",
-   "beschrijving": "Platy’s in gemengde kleuren met een opvallend hoge rugvin. Vreedzaam en makkelijk te houden; zet meer vrouwtjes dan mannetjes in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Platy-mix-hifin.png"
-   ],
-   "prijs": "4.65",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -11677,7 +11677,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-29 19:41",
- "avw_opgehaald": "2026-12-29 19:41",
+ "avw_opgehaald": "2026-12-30 13:55",
  "logboek": [
   {
    "datum": "2026-12-29 19:41",
