@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-30 23:41",
+ "opgehaald": "2026-12-31 14:13",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4069,6 +4069,31 @@
    }
   },
   {
+   "id": "avw-rode-minor",
+   "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
+   "naam": "Rode Minor",
+   "categorie": "Tetra's",
+   "beschrijving": "Felrood en energiek, met een pittig randje: in een te kleine groep bijt hij aan vinnen. Kies een grote groep met stevige, snelle medebewoners, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Minor.jpg"
+   ],
+   "prijs": "2.30",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Megalamphodus eques",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 8 samen"
+   }
+  },
+  {
    "id": "avw-gupman-israel-mix",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-israel-mix",
    "naam": "Guppy Man Israel Mix",
@@ -4367,31 +4392,6 @@
    }
   },
   {
-   "id": "avw-rode-minor",
-   "url": "https://aquariumvissenwinkel.nl/product/rode-minor",
-   "naam": "Rode Minor",
-   "categorie": "Tetra's",
-   "beschrijving": "Felrood en energiek, met een pittig randje: in een te kleine groep bijt hij aan vinnen. Kies een grote groep met stevige, snelle medebewoners, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Rode-Minor.jpg"
-   ],
-   "prijs": "2.30",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Megalamphodus eques",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 8 samen"
-   }
-  },
-  {
    "id": "avw-gupman-endler-cobra",
    "url": "https://aquariumvissenwinkel.nl/product/gupman-endler-cobra",
    "naam": "Guppy Man Endler Cobra",
@@ -4563,6 +4563,31 @@
    }
   },
   {
+   "id": "avw-corydoras-paleatus",
+   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
+   "naam": "Corydoras Paleatus",
+   "categorie": "Corydoras",
+   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Callichthyidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.5 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-stervlekzalm",
    "url": "https://aquariumvissenwinkel.nl/product/stervlekzalm",
    "naam": "Stervlekzalm",
@@ -4662,31 +4687,6 @@
    }
   },
   {
-   "id": "avw-corydoras-paleatus",
-   "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
-   "naam": "Corydoras Paleatus",
-   "categorie": "Corydoras",
-   "beschrijving": "Gevlekte marmercorydoras en een van de bekendste pantsermeervallen. Zoekt in een groep rustig de bodem af en past al in een aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Paleatus.png"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hoplisoma paleatum, voorheen Corydoras paleatus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Callichthyidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.5 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
-   }
-  },
-  {
    "id": "avw-corydoras-julii",
    "url": "https://aquariumvissenwinkel.nl/product/corydoras-julii",
    "naam": "Corydoras Julii",
@@ -4762,6 +4762,30 @@
    }
   },
   {
+   "id": "avw-hypostomus-plecostomus",
+   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus",
+   "naam": "Hypostomus Plecostomus",
+   "categorie": "Algeneters",
+   "beschrijving": "De klassieke zuigmeerval: overdag verstopt tussen hout, ’s nachts op zoek naar voer. Hij groeit tot 35 cm en domineert dan de bak, dus reken op een bak vanaf 150 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/hypostomus-plecostomus.png"
+   ],
+   "prijs": "6.40",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hypostomus plecostomus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "35 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-corydora-sterbai",
    "url": "https://aquariumvissenwinkel.nl/product/corydora-sterbai",
    "naam": "Corydoras Sterbai",
@@ -4834,30 +4858,6 @@
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 5 samen"
-   }
-  },
-  {
-   "id": "avw-hypostomus-plecostomus",
-   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus",
-   "naam": "Hypostomus Plecostomus",
-   "categorie": "Algeneters",
-   "beschrijving": "De klassieke zuigmeerval: overdag verstopt tussen hout, ’s nachts op zoek naar voer. Hij groeit tot 35 cm en domineert dan de bak, dus reken op een bak vanaf 150 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/hypostomus-plecostomus.png"
-   ],
-   "prijs": "6.60",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hypostomus plecostomus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "35 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -5038,7 +5038,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
    ],
-   "prijs": "3.40",
+   "prijs": "3.10",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -5277,6 +5277,31 @@
    }
   },
   {
+   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
+   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
+   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
+   "categorie": "Tetra's",
+   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
+   ],
+   "prijs": "20.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Paracheirodon axelrodi",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Acestrorhamphidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "5.5 – 7",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "80 cm of groter"
+   }
+  },
+  {
    "id": "avw-vijfstreepbarbeel",
    "url": "https://aquariumvissenwinkel.nl/product/vijfstreepbarbeel",
    "naam": "Vijfstreepbarbeel",
@@ -5323,31 +5348,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Bodem",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-kardinaal-tetra-voordeelset-10-stuks",
-   "url": "https://aquariumvissenwinkel.nl/product/kardinaal-tetra-voordeelset-10-stuks",
-   "naam": "Kardinaal Tetra Voordeelset 10 Stuks",
-   "categorie": "Tetra's",
-   "beschrijving": "De kardinaaltetra draagt een neonblauwe streep boven een felrode buik. Met deze voordeelset heb je er meteen meerdere, voor een aquarium vanaf 80 cm met licht zuur water.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Kardinaal-Tetra.png",
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/kardinaal_tetra.png"
-   ],
-   "prijs": "20.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Paracheirodon axelrodi",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Acestrorhamphidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "5.5 – 7",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "80 cm of groter"
    }
   },
   {
@@ -5446,6 +5446,30 @@
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter",
     "Groep": "Minstens 8 samen"
+   }
+  },
+  {
+   "id": "avw-zwaarddrager-israel-red-large",
+   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel-red-large",
+   "naam": "Zwaarddrager Israel Red Large",
+   "categorie": "Zwaarddragers",
+   "beschrijving": "Een felrode zwaarddrager uit Israëlische kweek, het mannetje met een zwaard aan de staart. Houd meer vrouwtjes dan mannetjes, in een aquarium vanaf 120 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel-red-L.png"
+   ],
+   "prijs": "3.15",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus hellerii",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "12 cm",
+    "Temperatuur": "24,5 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Middenboven",
+    "Aquarium": "120 cm of groter"
    }
   },
   {
@@ -5629,7 +5653,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Xiphophorus-maculatus-dalmatier-Platy-dalmatier.png"
    ],
-   "prijs": "4.30",
+   "prijs": "3.55",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -5824,7 +5848,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/Congo-zalm.png"
    ],
-   "prijs": "10.00",
+   "prijs": "9.15",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Phenacogrammus interruptus",
@@ -6500,30 +6524,6 @@
    }
   },
   {
-   "id": "avw-zwaarddrager-israel-red-large",
-   "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-israel-red-large",
-   "naam": "Zwaarddrager Israel Red Large",
-   "categorie": "Zwaarddragers",
-   "beschrijving": "Een felrode zwaarddrager uit Israëlische kweek, het mannetje met een zwaard aan de staart. Houd meer vrouwtjes dan mannetjes, in een aquarium vanaf 120 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/Zwaarddrager-israel-red-L.png"
-   ],
-   "prijs": "3.15",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus hellerii",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "12 cm",
-    "Temperatuur": "24,5 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Middenboven",
-    "Aquarium": "120 cm of groter"
-   }
-  },
-  {
    "id": "avw-ballon-molly-lyretail-mix",
    "url": "https://aquariumvissenwinkel.nl/product/ballon-molly-lyretail-mix",
    "naam": "Ballon Molly Lyretail Mix",
@@ -6670,6 +6670,30 @@
    }
   },
   {
+   "id": "avw-gupman-german-yellow",
+   "url": "https://aquariumvissenwinkel.nl/product/gupman-german-yellow",
+   "naam": "Guppy Man German Yellow",
+   "categorie": "Guppen",
+   "beschrijving": "Klassiek geel van kop tot staart. Zoals elke guppyman zit de German Yellow vrouwtjes graag achterna: houd meerdere vrouwtjes per man of een mannengroep, vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-german-yellow.png"
+   ],
+   "prijs": "4.25",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Poecilia reticulata",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "4 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Boven",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-yellow-cherry-garnaal",
    "url": "https://aquariumvissenwinkel.nl/product/yellow-cherry-garnaal",
    "naam": "Yellow Cherry Garnaal",
@@ -6743,30 +6767,6 @@
    }
   },
   {
-   "id": "avw-gupman-german-yellow",
-   "url": "https://aquariumvissenwinkel.nl/product/gupman-german-yellow",
-   "naam": "Guppy Man German Yellow",
-   "categorie": "Guppen",
-   "beschrijving": "Klassiek geel van kop tot staart. Zoals elke guppyman zit de German Yellow vrouwtjes graag achterna: houd meerdere vrouwtjes per man of een mannengroep, vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/gupman-german-yellow.png"
-   ],
-   "prijs": "4.25",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Poecilia reticulata",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "4 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Boven",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
    "id": "avw-roodstaart-labeo",
    "url": "https://aquariumvissenwinkel.nl/product/roodstaart-labeo",
    "naam": "Roodstaart Labeo",
@@ -6823,7 +6823,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/corydoras-pygmaeus-1.png"
    ],
-   "prijs": "5.10",
+   "prijs": "3.75",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Gastrodermus pygmaeus, voorheen Corydoras pygmaeus",
@@ -7165,7 +7165,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/pracht_regen.jpg"
    ],
-   "prijs": "5.60",
+   "prijs": "4.95",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Iriatherina werneri",
@@ -7410,7 +7410,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/ballon-molly-mix.jpeg"
    ],
-   "prijs": "5.75",
+   "prijs": "5.40",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia sphenops",
@@ -7926,7 +7926,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/hypostomus-plecostomus-gold-stripe.jpeg"
    ],
-   "prijs": "8.70",
+   "prijs": "8.00",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hypostomus plecostomus",
@@ -8074,7 +8074,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/hoogvinkarper_zilver_5.png"
    ],
-   "prijs": "4.60",
+   "prijs": "3.95",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia velifera",
@@ -8801,7 +8801,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/poecilia_velifera_silver.png"
    ],
-   "prijs": "4.60",
+   "prijs": "3.95",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia velifera",
@@ -10447,7 +10447,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/platy-goud-wagtail.png"
    ],
-   "prijs": "3.85",
+   "prijs": "3.45",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Xiphophorus maculatus",
@@ -10889,7 +10889,7 @@
    "fotos": [
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/popondetta_furkata.jpg"
    ],
-   "prijs": "6.15",
+   "prijs": "5.65",
    "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pseudomugil furcatus",
@@ -11638,8 +11638,150 @@
   }
  ],
  "gd_opgehaald": "2026-12-30 23:41",
- "avw_opgehaald": "2026-12-30 23:41",
+ "avw_opgehaald": "2026-12-31 14:13",
  "logboek": [
+  {
+   "datum": "2026-12-31 14:13",
+   "vorige": "2026-12-30 23:41",
+   "nieuw": [],
+   "verwijderd": [],
+   "uitverkocht": [],
+   "terug": [],
+   "goedkoper": [
+    {
+     "id": "avw-hypostomus-plecostomus",
+     "naam": "Hypostomus Plecostomus",
+     "latijn": "Hypostomus plecostomus",
+     "lk": "hypostomus plecostomus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F09%2Fhypostomus-plecostomus.png&w=640&q=75",
+     "prijs": 6.4,
+     "oud": 6.6
+    },
+    {
+     "id": "avw-platy-rainbow",
+     "naam": "Platy Rainbow",
+     "latijn": "Xiphophorus maculatus",
+     "lk": "xiphophorus maculatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F02%2FPlaty-Rainbow.jpg&w=640&q=75",
+     "prijs": 3.1,
+     "oud": 3.4
+    },
+    {
+     "id": "avw-platy-dalmatier",
+     "naam": "Platy Dalmatier",
+     "latijn": "Xiphophorus maculatus",
+     "lk": "xiphophorus maculatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/platy-dalmatier",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2025%2F01%2FXiphophorus-maculatus-dalmatier-Platy-dalmatier.png&w=640&q=75",
+     "prijs": 3.55,
+     "oud": 4.3
+    },
+    {
+     "id": "avw-kongozalm",
+     "naam": "Kongozalm",
+     "latijn": "Phenacogrammus interruptus",
+     "lk": "phenacogrammus interruptus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/kongozalm",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2FCongo-zalm.png&w=640&q=75",
+     "prijs": 9.15,
+     "oud": 10.0
+    },
+    {
+     "id": "avw-corydoras-pygmaeus",
+     "naam": "Corydoras Pygmaeus",
+     "latijn": "Gastrodermus pygmaeus, voorheen Corydoras pygmaeus",
+     "lk": "gastrodermus pygmaeus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/corydoras-pygmaeus",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Fcorydoras-pygmaeus-1.png&w=640&q=75",
+     "prijs": 3.75,
+     "oud": 5.1
+    },
+    {
+     "id": "avw-pracht-regenboogvis",
+     "naam": "Pracht Regenboogvis",
+     "latijn": "Iriatherina werneri",
+     "lk": "iriatherina werneri",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/pracht-regenboogvis",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2Fpracht_regen.jpg&w=640&q=75",
+     "prijs": 4.95,
+     "oud": 5.6
+    },
+    {
+     "id": "avw-ballon-molly-mix",
+     "naam": "Ballon Molly Mix",
+     "latijn": "Poecilia sphenops",
+     "lk": "poecilia sphenops",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/ballon-molly-mix",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F09%2Fballon-molly-mix.jpeg&w=640&q=75",
+     "prijs": 5.4,
+     "oud": 5.75
+    },
+    {
+     "id": "avw-hypostomus-plecostomus-gold-stripe",
+     "naam": "Hypostomus Plecostomus Gold Stripe",
+     "latijn": "Hypostomus plecostomus",
+     "lk": "hypostomus plecostomus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus-gold-stripe",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2Fhypostomus-plecostomus-gold-stripe.jpeg&w=640&q=75",
+     "prijs": 8.0,
+     "oud": 8.7
+    },
+    {
+     "id": "avw-hoogvinkarper-zilver",
+     "naam": "Hoogvinkarper Zilver",
+     "latijn": "Poecilia velifera",
+     "lk": "poecilia velifera",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-zilver",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fhoogvinkarper_zilver_5.png&w=640&q=75",
+     "prijs": 3.95,
+     "oud": 4.6
+    },
+    {
+     "id": "avw-hoogvinkarper-zilver-sluier",
+     "naam": "Hoogvinkarper Zilver Sluier",
+     "latijn": "Poecilia velifera",
+     "lk": "poecilia velifera",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/hoogvinkarper-zilver-sluier",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fpoecilia_velifera_silver.png&w=640&q=75",
+     "prijs": 3.95,
+     "oud": 4.6
+    },
+    {
+     "id": "avw-platy-goud-wagtail",
+     "naam": "Platy Goud Wagtail",
+     "latijn": "Xiphophorus maculatus",
+     "lk": "xiphophorus maculatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/platy-goud-wagtail",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F09%2Fplaty-goud-wagtail.png&w=640&q=75",
+     "prijs": 3.45,
+     "oud": 3.85
+    },
+    {
+     "id": "avw-blauwoog-regenboogvis",
+     "naam": "Blauwoog Regenboogvis",
+     "latijn": "Pseudomugil furcatus",
+     "lk": "pseudomugil furcatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/blauwoog-regenboogvis",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fpopondetta_furkata.jpg&w=640&q=75",
+     "prijs": 5.65,
+     "oud": 6.15
+    }
+   ]
+  },
   {
    "datum": "2026-12-30 23:41",
    "vorige": "2026-12-30 13:55",
