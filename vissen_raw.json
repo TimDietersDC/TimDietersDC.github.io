@@ -1,5 +1,5 @@
 {
- "opgehaald": "2027-01-01 14:44",
+ "opgehaald": "2027-01-01 22:13",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3039,19 +3039,6 @@
     "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/baadf64733fdca83b101ae06ef1b1822c4bc8826.jpg",
     "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/7c17eb38ec94aa1c21e45ea5dac9dec06b3298e1.jpg",
     "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/e1a316f501a72e8d3f99608df0d7d8a313b5cb46.jpg"
-   ]
-  },
-  {
-   "id": "gd-28233887",
-   "url": "https://www.gdaquarium.nl/a-28233887/aquariumvissen-voorraad/thayeria-boehlkei-hockeystick/",
-   "naam": "thayeria boehlkei / Hockeystick",
-   "foto_groot": "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/cfe83d00b6b14164020780032722461135e8c9b8.jpg",
-   "prijs_tekst": "",
-   "lijst_tekst": "Thayeria boehlkei Handelsnaam: Hockeystick Nederlandse naam: Hockeystick tetra Herkomst: Zuid-Amerika – Amazonebekken (Peru, Brazilië) Biotoop: Zoetwater, langzaam stromende rivieren en zijriviertjes met planten, hout en…",
-   "beschrijving": "Thayeria boehlkei\nHandelsnaam: Hockeystick\nNederlandse naam: Hockeystick tetra\nHerkomst: Zuid-Amerika – Amazonebekken (Peru, Brazilië)\nBiotoop: Zoetwater, langzaam stromende rivieren en zijriviertjes met planten, hout en rotsen\nUiterlijk\nMaximale grootte: 5–6 cm\nKleur en tekening:Slank, lateraal afgeplat lichaam\nZilverkleurig tot lichtgroen lichaam met opvallende diagonale zwarte streep van oog naar staartbasis (“hockeystick”)\nVinnen doorzichtig tot lichtgetint\nKenmerken:Actieve zwemmers, schoolvis\nVreedzaam en geschikt voor gezelschapsaquaria\nSierlijke en constante beweging\nGedrag\nVreedzaam en sociaal; beste gehouden in groepen van 6–12 exemplaren\nMiddel- en bovenwaterbewoner\nSchoolvis, vertoont harmonieuze groepspatronen\nIdeaal voor goed beplante aquaria\nAquariumomstandigheden\nKenmerk\nAanbevolen waarde\nTemperatuur\n23–28 °C\npH-waarde\n6,0–7,5\nHardheid\n2–12 °dGH\nMinimale aquariumgrootte\n≥80 liter\nInrichting:Zand- of fijn grindbodem\nPlanten en hout voor schuilplaatsen\nMatige stroming en goede beluchting\nVoeding\nOmnivoor\nVlokken- en pelletsvoer\nDiepvries\nTip: kleine porties meerdere keren per dag\nKweek\nRelatief eenvoudig; eieren worden op planten afgezet\nOuders beschermen de eieren niet\nWordt voornamelijk gehouden als sierlijke schoolvis\nDieren worden niet verzonden en kunnen uitsluitend worden afgehaald.",
-   "specs_tekst": "",
-   "fotos": [
-    "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/full/cfe83d00b6b14164020780032722461135e8c9b8.jpg"
    ]
   },
   {
@@ -11637,9 +11624,29 @@
    }
   }
  ],
- "gd_opgehaald": "2026-12-30 23:41",
- "avw_opgehaald": "2027-01-01 14:44",
+ "gd_opgehaald": "2027-01-01 22:13",
+ "avw_opgehaald": "2027-01-01 22:13",
  "logboek": [
+  {
+   "datum": "2027-01-01 22:13",
+   "vorige": "2027-01-01 14:44",
+   "nieuw": [],
+   "verwijderd": [
+    {
+     "id": "gd-28233887",
+     "naam": "Hockeystick",
+     "latijn": "thayeria boehlkei",
+     "lk": "thayeria boehlkei",
+     "winkel": "G&D Aquaria",
+     "url": "https://www.gdaquarium.nl/a-28233887/aquariumvissen-voorraad/thayeria-boehlkei-hockeystick/",
+     "thumb": "https://cdn.myonlinestore.eu/93c794e2-6be1-11e9-a722-44a8421b9960/image/cache/article/cfe83d00b6b14164020780032722461135e8c9b8.jpg",
+     "prijs": null
+    }
+   ],
+   "uitverkocht": [],
+   "terug": [],
+   "goedkoper": []
+  },
   {
    "datum": "2026-12-31 14:13",
    "vorige": "2026-12-30 23:41",
