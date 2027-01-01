@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-31 14:13",
+ "opgehaald": "2027-01-01 14:44",
  "gd": [
   {
    "id": "gd-87913619",
@@ -4563,6 +4563,31 @@
    }
   },
   {
+   "id": "avw-kersenbarbeel",
+   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel",
+   "naam": "Kersenbarbeel",
+   "categorie": "Barbelen",
+   "beschrijving": "Mannetjes van deze kersenbarbeel kleuren kersenrood, vrouwtjes blijven bruiner. Zeer vreedzaam en graag in een groep, in een beplant aquarium vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sherry-barbeel.jpg"
+   ],
+   "prijs": "2.50",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.0 – 6.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 6 samen"
+   }
+  },
+  {
    "id": "avw-corydoras-paleatus",
    "url": "https://aquariumvissenwinkel.nl/product/corydoras-paleatus",
    "naam": "Corydoras Paleatus",
@@ -4659,31 +4684,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Middenboven",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-kersenbarbeel",
-   "url": "https://aquariumvissenwinkel.nl/product/kersenbarbeel",
-   "naam": "Kersenbarbeel",
-   "categorie": "Barbelen",
-   "beschrijving": "Mannetjes van deze kersenbarbeel kleuren kersenrood, vrouwtjes blijven bruiner. Zeer vreedzaam en graag in een groep, in een beplant aquarium vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Sherry-barbeel.jpg"
-   ],
-   "prijs": "2.50",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Rohanella titteya, voorheen Puntius titteya",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.0 – 6.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 6 samen"
    }
   },
   {
@@ -7354,6 +7354,30 @@
    }
   },
   {
+   "id": "avw-sleutelgatcichlide",
+   "url": "https://aquariumvissenwinkel.nl/product/sleutelgatcichlide",
+   "naam": "Sleutelgatcichlide",
+   "categorie": "Cichliden",
+   "beschrijving": "Een donkere vlek op de flank en een band door het oog geven deze schuwe cichlide zijn naam. Houd een paar met rustige scholenvisjes, in een bak vanaf 150 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Sleutelgatcichlide.jpg"
+   ],
+   "prijs": "6.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Cleithracara maronii",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Cichlidae",
+    "Lengte": "9 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "7.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Granulaat",
+    "Waterlaag": "Midden",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-zwaarddrager-pineapple",
    "url": "https://aquariumvissenwinkel.nl/product/zwaarddrager-pineapple",
    "naam": "Zwaarddrager Pineapple",
@@ -7470,30 +7494,6 @@
     "Dieet": "Herbivoor",
     "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
-   "id": "avw-sleutelgatcichlide",
-   "url": "https://aquariumvissenwinkel.nl/product/sleutelgatcichlide",
-   "naam": "Sleutelgatcichlide",
-   "categorie": "Cichliden",
-   "beschrijving": "Een donkere vlek op de flank en een band door het oog geven deze schuwe cichlide zijn naam. Houd een paar met rustige scholenvisjes, in een bak vanaf 150 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Sleutelgatcichlide.jpg"
-   ],
-   "prijs": "6.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Cleithracara maronii",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Cichlidae",
-    "Lengte": "9 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "7.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Granulaat",
-    "Waterlaag": "Midden",
     "Aquarium": "150 cm of groter"
    }
   },
@@ -11638,7 +11638,7 @@
   }
  ],
  "gd_opgehaald": "2026-12-30 23:41",
- "avw_opgehaald": "2026-12-31 14:13",
+ "avw_opgehaald": "2027-01-01 14:44",
  "logboek": [
   {
    "datum": "2026-12-31 14:13",
