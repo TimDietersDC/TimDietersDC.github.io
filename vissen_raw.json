@@ -1,5 +1,5 @@
 {
- "opgehaald": "2027-01-01 22:13",
+ "opgehaald": "2027-01-02 13:21",
  "gd": [
   {
    "id": "gd-87913619",
@@ -3784,30 +3784,6 @@
    }
   },
   {
-   "id": "avw-siamese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
-   "naam": "Siamese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
-   ],
-   "prijs": "4.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Crossocheilus langei",
-    "Herkomst": "Azië",
-    "Familie": "Cyprinidae",
-    "Lengte": "15 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-vuurneon",
    "url": "https://aquariumvissenwinkel.nl/product/vuurneon",
    "naam": "Vuurneon",
@@ -3830,6 +3806,30 @@
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter",
     "Groep": "Minstens 6 samen"
+   }
+  },
+  {
+   "id": "avw-siamese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/siamese-algeneter",
+   "naam": "Siamese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een actieve, stroomminnende algeneter met een zwarte lengtestreep tot in de staart. Samen met soortgenoten minder schuw, dus houd hem in een groep in een ruim aquarium.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter.jpg"
+   ],
+   "prijs": "4.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Crossocheilus langei",
+    "Herkomst": "Azië",
+    "Familie": "Cyprinidae",
+    "Lengte": "15 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -4139,7 +4139,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2025/01/chinese-danio-lf.jpg"
    ],
    "prijs": "2.40",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Tanichthys albonubes",
     "Herkomst": "Azië",
@@ -4535,7 +4535,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/antennebaarsje.jpeg"
    ],
    "prijs": "8.50",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Mikrogeophagus ramirezi",
     "Herkomst": "Zuid-Amerika",
@@ -4832,7 +4832,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Roodneus-garnaal.jpg"
    ],
    "prijs": "4.95",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Caridina gracilirostris",
     "Herkomst": "Azië",
@@ -4945,6 +4945,30 @@
    }
   },
   {
+   "id": "avw-platy-rainbow",
+   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
+   "naam": "Platy Rainbow",
+   "categorie": "Platies",
+   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
+   ],
+   "prijs": "3.10",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Xiphophorus maculatus",
+    "Herkomst": "Midden-Amerika",
+    "Familie": "Poeciliidae",
+    "Lengte": "6 cm",
+    "Temperatuur": "23 °C",
+    "PH-waarde": "7.0 – 8.0",
+    "Dieet": "Omnivoor",
+    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
+    "Waterlaag": "Midden",
+    "Aquarium": "60 cm of groter"
+   }
+  },
+  {
    "id": "avw-knight-goby",
    "url": "https://aquariumvissenwinkel.nl/product/knight-goby",
    "naam": "Knight Goby",
@@ -5017,30 +5041,6 @@
    }
   },
   {
-   "id": "avw-platy-rainbow",
-   "url": "https://aquariumvissenwinkel.nl/product/platy-rainbow",
-   "naam": "Platy Rainbow",
-   "categorie": "Platies",
-   "beschrijving": "Levendbarende platy in een bonte mix van kleuren. Zeer vreedzaam en makkelijk in de omgang; houd meer vrouwtjes dan mannen in een bak vanaf 60 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Platy-Rainbow.jpg"
-   ],
-   "prijs": "3.10",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Xiphophorus maculatus",
-    "Herkomst": "Midden-Amerika",
-    "Familie": "Poeciliidae",
-    "Lengte": "6 cm",
-    "Temperatuur": "23 °C",
-    "PH-waarde": "7.0 – 8.0",
-    "Dieet": "Omnivoor",
-    "Voeding": "Bodemvuil, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
-    "Waterlaag": "Midden",
-    "Aquarium": "60 cm of groter"
-   }
-  },
-  {
    "id": "avw-tandkarper",
    "url": "https://aquariumvissenwinkel.nl/product/tandkarper",
    "naam": "Tandkarper Gardneri",
@@ -5099,7 +5099,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Regenboogzalm-Boesemani.jpg"
    ],
    "prijs": "12.99",
-   "voorraad": "InStock",
+   "voorraad": "OutOfStock",
    "eigenschappen": {
     "Latijnse naam": "Melanotaenia boesemani",
     "Herkomst": "Oceanië",
@@ -5779,6 +5779,31 @@
    }
   },
   {
+   "id": "avw-amano-garnaal",
+   "url": "https://aquariumvissenwinkel.nl/product/amano-garnaal",
+   "naam": "Amanogarnaal",
+   "categorie": "Garnalen",
+   "beschrijving": "De Amano garnaal is een doorzichtige garnaal met roodbruine stippels uit Japan en Taiwan, die in het aquarium ijverig algen afgraast.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/amano-garnaal.png"
+   ],
+   "prijs": "5.45",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Caridina multidentata",
+    "Herkomst": "Azië",
+    "Familie": "Atyidae",
+    "Lengte": "5 cm",
+    "Temperatuur": "22 °C",
+    "PH-waarde": "6.8 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Granulaat",
+    "Waterlaag": "Bodem",
+    "Aquarium": "60 cm of groter",
+    "Groep": "Minstens 5 samen"
+   }
+  },
+  {
    "id": "avw-platy-wagtail",
    "url": "https://aquariumvissenwinkel.nl/product/platy-wagtail",
    "naam": "Platy Wagtail",
@@ -5877,30 +5902,6 @@
    }
   },
   {
-   "id": "avw-chinese-algeneter",
-   "url": "https://aquariumvissenwinkel.nl/product/chinese-algeneter",
-   "naam": "Chinese Algeneter",
-   "categorie": "Algeneters",
-   "beschrijving": "Een stevige algeneter met zuigmond die tot 25 cm groeit. Oudere dieren worden territoriaal en zuigen soms aan andere vissen, dus kies een bak vanaf 150 cm.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter-Gyrinocheilus-aymonieri.jpg"
-   ],
-   "prijs": "2.85",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Gyrinocheilus aymonieri",
-    "Herkomst": "Azië",
-    "Familie": "Gyrinocheilidae",
-    "Lengte": "25 cm",
-    "Temperatuur": "25 °C",
-    "PH-waarde": "6.0 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Middenonder",
-    "Aquarium": "150 cm of groter"
-   }
-  },
-  {
    "id": "avw-neon-tetra-voordeelset-10-stuks",
    "url": "https://aquariumvissenwinkel.nl/product/neon-tetra-voordeelset-10-stuks",
    "naam": "Neon Tetra Voordeelset 10 Stuks",
@@ -5922,6 +5923,30 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Middenboven",
     "Aquarium": "80 cm of groter"
+   }
+  },
+  {
+   "id": "avw-chinese-algeneter",
+   "url": "https://aquariumvissenwinkel.nl/product/chinese-algeneter",
+   "naam": "Chinese Algeneter",
+   "categorie": "Algeneters",
+   "beschrijving": "Een stevige algeneter met zuigmond die tot 25 cm groeit. Oudere dieren worden territoriaal en zuigen soms aan andere vissen, dus kies een bak vanaf 150 cm.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/Siamese-Algeneter-Gyrinocheilus-aymonieri.jpg"
+   ],
+   "prijs": "2.85",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Gyrinocheilus aymonieri",
+    "Herkomst": "Azië",
+    "Familie": "Gyrinocheilidae",
+    "Lengte": "25 cm",
+    "Temperatuur": "25 °C",
+    "PH-waarde": "6.0 – 7.5",
+    "Dieet": "Omnivoor",
+    "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Middenonder",
+    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -6238,31 +6263,6 @@
     "Voeding": "Algen, Diepvriesvoer, Granulaat, Levend voer, Rode muggenlarven, Zwarte muggenlarven",
     "Waterlaag": "Midden",
     "Aquarium": "60 cm of groter"
-   }
-  },
-  {
-   "id": "avw-amano-garnaal",
-   "url": "https://aquariumvissenwinkel.nl/product/amano-garnaal",
-   "naam": "Amanogarnaal",
-   "categorie": "Garnalen",
-   "beschrijving": "De Amano garnaal is een doorzichtige garnaal met roodbruine stippels uit Japan en Taiwan, die in het aquarium ijverig algen afgraast.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/amano-garnaal.png"
-   ],
-   "prijs": "5.45",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Caridina multidentata",
-    "Herkomst": "Azië",
-    "Familie": "Atyidae",
-    "Lengte": "5 cm",
-    "Temperatuur": "22 °C",
-    "PH-waarde": "6.8 – 7.5",
-    "Dieet": "Omnivoor",
-    "Voeding": "Algen, Granulaat",
-    "Waterlaag": "Bodem",
-    "Aquarium": "60 cm of groter",
-    "Groep": "Minstens 5 samen"
    }
   },
   {
@@ -6860,7 +6860,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/leopard-angelfish-photo-300x225_6.jpg"
    ],
    "prijs": "11.75",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Pterophyllum scalare",
     "Herkomst": "Zuid-Amerika",
@@ -7658,6 +7658,30 @@
    }
   },
   {
+   "id": "avw-hypostomus-plecostomus-gold-stripe",
+   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus-gold-stripe",
+   "naam": "Hypostomus Plecostomus Gold Stripe",
+   "categorie": "Algeneters",
+   "beschrijving": "Een grote harnasmeerval die tot 35 cm kan worden en ’s nachts actief is. Volwassen neemt hij de bak flink in beslag, dus reken op een aquarium vanaf 150 cm met hout.",
+   "fotos": [
+    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/hypostomus-plecostomus-gold-stripe.jpeg"
+   ],
+   "prijs": "8.00",
+   "voorraad": "InStock",
+   "eigenschappen": {
+    "Latijnse naam": "Hypostomus plecostomus",
+    "Herkomst": "Zuid-Amerika",
+    "Familie": "Loricariidae",
+    "Lengte": "35 cm",
+    "Temperatuur": "24 °C",
+    "PH-waarde": "6.5 – 8.0",
+    "Dieet": "Herbivoor",
+    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
+    "Waterlaag": "Bodem",
+    "Aquarium": "150 cm of groter"
+   }
+  },
+  {
    "id": "avw-dwerggourami-cobalt-blue",
    "url": "https://aquariumvissenwinkel.nl/product/dwerggourami-cobalt-blue",
    "naam": "Dwerg Gourami Cobalt Blue",
@@ -7902,30 +7926,6 @@
     "Voeding": "Diepvriesvoer, Granulaat, Levend voer",
     "Waterlaag": "Midden",
     "Aquarium": "120 cm of groter"
-   }
-  },
-  {
-   "id": "avw-hypostomus-plecostomus-gold-stripe",
-   "url": "https://aquariumvissenwinkel.nl/product/hypostomus-plecostomus-gold-stripe",
-   "naam": "Hypostomus Plecostomus Gold Stripe",
-   "categorie": "Algeneters",
-   "beschrijving": "Een grote harnasmeerval die tot 35 cm kan worden en ’s nachts actief is. Volwassen neemt hij de bak flink in beslag, dus reken op een aquarium vanaf 150 cm met hout.",
-   "fotos": [
-    "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/hypostomus-plecostomus-gold-stripe.jpeg"
-   ],
-   "prijs": "8.00",
-   "voorraad": "InStock",
-   "eigenschappen": {
-    "Latijnse naam": "Hypostomus plecostomus",
-    "Herkomst": "Zuid-Amerika",
-    "Familie": "Loricariidae",
-    "Lengte": "35 cm",
-    "Temperatuur": "24 °C",
-    "PH-waarde": "6.5 – 8.0",
-    "Dieet": "Herbivoor",
-    "Voeding": "Algen, Bodemvuil, Diepvriesvoer, Granulaat, Levend voer",
-    "Waterlaag": "Bodem",
-    "Aquarium": "150 cm of groter"
    }
   },
   {
@@ -8329,7 +8329,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/tweevlekbarbeel.png"
    ],
    "prijs": "5.00",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Plesiopuntius bimaculatus, voorheen Puntius bimaculatus",
     "Herkomst": "Azië",
@@ -8498,7 +8498,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/green_pairs_1.png"
    ],
    "prijs": "9.40",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Poecilia velifera",
     "Herkomst": "Midden-Amerika",
@@ -9248,7 +9248,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/11/Zwart-mesvisje-in-beplant-aquarium.png"
    ],
    "prijs": "32.50",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Gnathonemus petersii",
     "Herkomst": "Afrika",
@@ -9345,7 +9345,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/neolamprologus_multifasciatus_01.jpg"
    ],
    "prijs": "10.80",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Neolamprologus multifasciatus",
     "Herkomst": "Afrika",
@@ -10337,7 +10337,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/zweepstaartmeerval-parva.png"
    ],
    "prijs": "16.35",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Rineloricaria parva",
     "Herkomst": "Zuid-Amerika",
@@ -10386,7 +10386,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/rode-rio-diamant.jpeg"
    ],
    "prijs": "1.75",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hyphessobrycon flammeus",
     "Herkomst": "Zuid-Amerika",
@@ -10703,7 +10703,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/05/zilver-gourami.jpg"
    ],
    "prijs": "7.45",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Trichopodus microlepis",
     "Herkomst": "Azië",
@@ -10974,7 +10974,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/10/kleurgarnaal.png"
    ],
    "prijs": "3.00",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Neocaridina davidi, voorheen Neocaridina heteropoda",
     "Herkomst": "Azië",
@@ -10998,7 +10998,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2026/09/var-white-garnaal.png"
    ],
    "prijs": "7.15",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Neocaridina zhangjiajiensis",
     "Herkomst": "Azië",
@@ -11095,7 +11095,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/peck.png"
    ],
    "prijs": "18.50",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Peckoltia sp. (L103)",
     "Herkomst": "Zuid-Amerika",
@@ -11143,7 +11143,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/dwerg_glas_wels.png"
    ],
    "prijs": "8.25",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hyalobagrus flavus",
     "Herkomst": "Azië",
@@ -11217,7 +11217,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/20101008235243.jpg"
    ],
    "prijs": "8.85",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Garra rufa",
     "Herkomst": "Azië",
@@ -11242,7 +11242,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/03/devario_sondhii.jpg"
    ],
    "prijs": "3.55",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Devario sondhii",
     "Herkomst": "Azië",
@@ -11511,7 +11511,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/02/Corydoras-Axelrodi.png"
    ],
    "prijs": "11.30",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Hoplisoma axelrodi, voorheen Corydoras axelrodi",
     "Herkomst": "Zuid-Amerika",
@@ -11609,7 +11609,7 @@
     "https://backend.aquariumvissenwinkel.nl/wp-content/uploads/2013/04/Weeraal-goud.jpg"
    ],
    "prijs": "21.60",
-   "voorraad": "OutOfStock",
+   "voorraad": "InStock",
    "eigenschappen": {
     "Latijnse naam": "Misgurnus anguillicaudatus",
     "Herkomst": "Azië",
@@ -11625,8 +11625,219 @@
   }
  ],
  "gd_opgehaald": "2027-01-01 22:13",
- "avw_opgehaald": "2027-01-01 22:13",
+ "avw_opgehaald": "2027-01-02 13:21",
  "logboek": [
+  {
+   "datum": "2027-01-02 13:21",
+   "vorige": "2027-01-01 22:13",
+   "nieuw": [],
+   "verwijderd": [],
+   "uitverkocht": [
+    {
+     "id": "avw-regenboogvis-boesemani",
+     "naam": "Regenboogvis Boesemani",
+     "latijn": "Melanotaenia boesemani",
+     "lk": "melanotaenia boesemani",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/regenboogvis-boesemani",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2FRegenboogzalm-Boesemani.jpg&w=640&q=75",
+     "prijs": 12.99
+    }
+   ],
+   "terug": [
+    {
+     "id": "avw-chinese-danio-lf",
+     "naam": "Chinese Danio Lf",
+     "latijn": "Tanichthys albonubes",
+     "lk": "tanichthys albonubes",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/chinese-danio-lf",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2025%2F01%2Fchinese-danio-lf.jpg&w=640&q=75",
+     "prijs": 2.4
+    },
+    {
+     "id": "avw-antennebaarsje",
+     "naam": "Antennebaarsje",
+     "latijn": "Mikrogeophagus ramirezi",
+     "lk": "mikrogeophagus ramirezi",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/antennebaarsje",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2Fantennebaarsje.jpeg&w=640&q=75",
+     "prijs": 8.5
+    },
+    {
+     "id": "avw-roodneus-garnaal",
+     "naam": "Roodneus Garnaal",
+     "latijn": "Caridina gracilirostris",
+     "lk": "caridina gracilirostris",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/roodneus-garnaal",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2FRoodneus-garnaal.jpg&w=640&q=75",
+     "prijs": 4.95
+    },
+    {
+     "id": "avw-maanvis-leopard",
+     "naam": "Maanvis Leopard",
+     "latijn": "Pterophyllum scalare",
+     "lk": "pterophyllum scalare",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/maanvis-leopard",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fleopard-angelfish-photo-300x225_6.jpg&w=640&q=75",
+     "prijs": 11.75
+    },
+    {
+     "id": "avw-tweevlekbarbeel",
+     "naam": "Tweevlekbarbeel",
+     "latijn": "Plesiopuntius bimaculatus, voorheen Puntius bimaculatus",
+     "lk": "plesiopuntius bimaculatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/tweevlekbarbeel",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Ftweevlekbarbeel.png&w=640&q=75",
+     "prijs": 5.0
+    },
+    {
+     "id": "avw-hoogvin-karper-groen",
+     "naam": "Hoogvinkarper Groen",
+     "latijn": "Poecilia velifera",
+     "lk": "poecilia velifera",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/hoogvin-karper-groen",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fgreen_pairs_1.png&w=640&q=75",
+     "prijs": 9.4
+    },
+    {
+     "id": "avw-olifantvis",
+     "naam": "Olifantvis",
+     "latijn": "Gnathonemus petersii",
+     "lk": "gnathonemus petersii",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/olifantvis",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F11%2FZwart-mesvisje-in-beplant-aquarium.png&w=640&q=75",
+     "prijs": 32.5
+    },
+    {
+     "id": "avw-lamprologus-multifasciatus",
+     "naam": "Lamprologus Multifasciatus",
+     "latijn": "Neolamprologus multifasciatus",
+     "lk": "neolamprologus multifasciatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/lamprologus-multifasciatus",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2Fneolamprologus_multifasciatus_01.jpg&w=640&q=75",
+     "prijs": 10.8
+    },
+    {
+     "id": "avw-zweepstaartmeerval-parva",
+     "naam": "Zweepstaartmeerval Parva",
+     "latijn": "Rineloricaria parva",
+     "lk": "rineloricaria parva",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/zweepstaartmeerval-parva",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Fzweepstaartmeerval-parva.png&w=640&q=75",
+     "prijs": 16.35
+    },
+    {
+     "id": "avw-rode-rio-diamant",
+     "naam": "Rode Rio Diamant",
+     "latijn": "Hyphessobrycon flammeus",
+     "lk": "hyphessobrycon flammeus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/rode-rio-diamant",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F09%2Frode-rio-diamant.jpeg&w=640&q=75",
+     "prijs": 1.75
+    },
+    {
+     "id": "avw-zilver-gourami",
+     "naam": "Maanlicht Gourami",
+     "latijn": "Trichopodus microlepis",
+     "lk": "trichopodus microlepis",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/zilver-gourami",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F05%2Fzilver-gourami.jpg&w=640&q=75",
+     "prijs": 7.45
+    },
+    {
+     "id": "avw-kleurgarnaal",
+     "naam": "Kleurgarnaal",
+     "latijn": "Neocaridina davidi, voorheen Neocaridina heteropoda",
+     "lk": "neocaridina davidi",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/kleurgarnaal",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Fkleurgarnaal.png&w=640&q=75",
+     "prijs": 3.0
+    },
+    {
+     "id": "avw-var-white-garnaal",
+     "naam": "Var White Garnaal",
+     "latijn": "Neocaridina zhangjiajiensis",
+     "lk": "neocaridina zhangjiajiensis",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/var-white-garnaal",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2026%2F09%2Fvar-white-garnaal.png&w=640&q=75",
+     "prijs": 7.15
+    },
+    {
+     "id": "avw-l103-peckoltia",
+     "naam": "L103 Peckoltia",
+     "latijn": "Peckoltia sp. (L103)",
+     "lk": "peckoltia sp",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/l103-peckoltia",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2Fpeck.png&w=640&q=75",
+     "prijs": 18.5
+    },
+    {
+     "id": "avw-dwerg-glaswels",
+     "naam": "Dwerg Glaswels",
+     "latijn": "Hyalobagrus flavus",
+     "lk": "hyalobagrus flavus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/dwerg-glaswels",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2Fdwerg_glas_wels.png&w=640&q=75",
+     "prijs": 8.25
+    },
+    {
+     "id": "avw-knabbelvisje",
+     "naam": "Knabbelvisje",
+     "latijn": "Garra rufa",
+     "lk": "garra rufa",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/knabbelvisje",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2F20101008235243.jpg&w=640&q=75",
+     "prijs": 8.85
+    },
+    {
+     "id": "avw-devario-sondhii",
+     "naam": "Devario Sondhii",
+     "latijn": "Devario sondhii",
+     "lk": "devario sondhii",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/devario-sondhii",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F03%2Fdevario_sondhii.jpg&w=640&q=75",
+     "prijs": 3.55
+    },
+    {
+     "id": "avw-corydora-axelrodi",
+     "naam": "Corydoras Axelrodi",
+     "latijn": "Hoplisoma axelrodi, voorheen Corydoras axelrodi",
+     "lk": "hoplisoma axelrodi",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/corydora-axelrodi",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F02%2FCorydoras-Axelrodi.png&w=640&q=75",
+     "prijs": 11.3
+    },
+    {
+     "id": "avw-weeraal",
+     "naam": "Weeraal Goud",
+     "latijn": "Misgurnus anguillicaudatus",
+     "lk": "misgurnus anguillicaudatus",
+     "winkel": "Aquariumvissenwinkel",
+     "url": "https://aquariumvissenwinkel.nl/product/weeraal",
+     "thumb": "https://aquariumvissenwinkel.nl/_next/image?url=https%3A%2F%2Fbackend.aquariumvissenwinkel.nl%2Fwp-content%2Fuploads%2F2013%2F04%2FWeeraal-goud.jpg&w=640&q=75",
+     "prijs": 21.6
+    }
+   ],
+   "goedkoper": []
+  },
   {
    "datum": "2027-01-01 22:13",
    "vorige": "2027-01-01 14:44",
